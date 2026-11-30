@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-11-30T01:52:59.143Z",
+  "Updated": "2026-11-30T11:06:59.654Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -10,160 +10,30 @@
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "events": [
         {
-          "id": "401879229",
-          "name": "Liverpool at Everton",
-          "date": "2026-11-29T12:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
+          "id": "401879221",
+          "name": "Ipswich Town at Coventry City",
+          "date": "2026-12-01T20:00Z",
+          "status": "Scheduled",
+          "detail": "Tue, December 1st at 3:00 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Everton",
-            "short": "Everton",
-            "abbreviation": "EVE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-            "score": "1",
-            "winner": false
-          },
-          "away": {
-            "name": "Liverpool",
-            "short": "Liverpool",
-            "abbreviation": "LIV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-            "score": "1",
-            "winner": false
-          },
-          "venue": "Hill Dickinson Stadium"
-        },
-        {
-          "id": "401879231",
-          "name": "Newcastle United at Brighton & Hove Albion",
-          "date": "2026-11-29T14:05Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Brighton & Hove Albion",
-            "short": "Brighton",
-            "abbreviation": "BHA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+            "name": "Coventry City",
+            "short": "Coventry",
+            "abbreviation": "COV",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
             "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Newcastle United",
-            "short": "Newcastle",
-            "abbreviation": "NEW",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-            "score": "1",
-            "winner": true
-          },
-          "venue": "American Express Stadium"
-        },
-        {
-          "id": "401879230",
-          "name": "Hull City at Crystal Palace",
-          "date": "2026-11-29T14:05Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Crystal Palace",
-            "short": "C Palace",
-            "abbreviation": "CRY",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-            "score": "2",
-            "winner": false
-          },
-          "away": {
-            "name": "Hull City",
-            "short": "Hull",
-            "abbreviation": "HUL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-            "score": "3",
-            "winner": true
-          },
-          "venue": "Selhurst Park"
-        },
-        {
-          "id": "401879228",
-          "name": "AFC Bournemouth at Fulham",
-          "date": "2026-11-29T14:05Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Fulham",
-            "short": "Fulham",
-            "abbreviation": "FUL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-            "score": "1",
-            "winner": false
-          },
-          "away": {
-            "name": "AFC Bournemouth",
-            "short": "Bournemouth",
-            "abbreviation": "BOU",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-            "score": "2",
-            "winner": true
-          },
-          "venue": "Craven Cottage"
-        },
-        {
-          "id": "401879224",
-          "name": "Tottenham Hotspur at Sunderland",
-          "date": "2026-11-29T14:05Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Sunderland",
-            "short": "Sunderland",
-            "abbreviation": "SUN",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+            "name": "Ipswich Town",
+            "short": "Ipswich",
+            "abbreviation": "IPS",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
             "score": "0",
             "winner": false
           },
-          "away": {
-            "name": "Tottenham Hotspur",
-            "short": "Spurs",
-            "abbreviation": "TOT",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-            "score": "2",
-            "winner": true
-          },
-          "venue": "Stadium of Light"
-        },
-        {
-          "id": "401878753",
-          "name": "Manchester City at Arsenal",
-          "date": "2026-11-29T16:30Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Arsenal",
-            "short": "Arsenal",
-            "abbreviation": "ARS",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-            "score": "2",
-            "winner": false
-          },
-          "away": {
-            "name": "Manchester City",
-            "short": "Man City",
-            "abbreviation": "MNC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-            "score": "2",
-            "winner": false
-          },
-          "venue": "Emirates Stadium"
+          "venue": "Coventry Building Society Arena"
         }
       ]
     },
@@ -176,108 +46,30 @@
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "events": [
         {
-          "id": "401882787",
-          "name": "Osasuna at Valencia",
-          "date": "2026-11-29T13:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
+          "id": "401882792",
+          "name": "Getafe at Espanyol",
+          "date": "2026-11-30T20:00Z",
+          "status": "Scheduled",
+          "detail": "Mon, November 30th at 3:00 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Valencia",
-            "short": "Valencia",
-            "abbreviation": "VAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-            "score": "1",
+            "name": "Espanyol",
+            "short": "Espanyol",
+            "abbreviation": "ESP",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+            "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Osasuna",
-            "short": "Osasuna",
-            "abbreviation": "OSA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-            "score": "1",
+            "name": "Getafe",
+            "short": "Getafe",
+            "abbreviation": "GET",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+            "score": "0",
             "winner": false
           },
-          "venue": "Mestalla Stadium"
-        },
-        {
-          "id": "401882794",
-          "name": "Barcelona at Deportivo",
-          "date": "2026-11-29T15:15Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Deportivo",
-            "short": "Deportivo",
-            "abbreviation": "DEP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-            "score": "1",
-            "winner": false
-          },
-          "away": {
-            "name": "Barcelona",
-            "short": "Barcelona",
-            "abbreviation": "BAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-            "score": "5",
-            "winner": true
-          },
-          "venue": "Riazor"
-        },
-        {
-          "id": "401882795",
-          "name": "Villarreal at Celta Vigo",
-          "date": "2026-11-29T17:30Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Celta Vigo",
-            "short": "Celta Vigo",
-            "abbreviation": "CEL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-            "score": "1",
-            "winner": false
-          },
-          "away": {
-            "name": "Villarreal",
-            "short": "Villarreal",
-            "abbreviation": "VIL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-            "score": "2",
-            "winner": true
-          },
-          "venue": "Balaidos"
-        },
-        {
-          "id": "401882788",
-          "name": "Sevilla at Real Sociedad",
-          "date": "2026-11-29T20:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Real Sociedad",
-            "short": "Real Sociedad",
-            "abbreviation": "RSO",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-            "score": "2",
-            "winner": false
-          },
-          "away": {
-            "name": "Sevilla",
-            "short": "Sevilla",
-            "abbreviation": "SEV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-            "score": "4",
-            "winner": true
-          },
-          "venue": "Reale Arena"
+          "venue": "RCDE Stadium"
         }
       ]
     },
@@ -686,30 +478,160 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
       "events": [
         {
-          "id": "401873086",
-          "name": "Las Vegas Raiders at Cleveland Browns",
-          "date": "2026-11-30T01:20Z",
-          "status": "In Progress",
-          "detail": "3:17 - 1st Quarter",
-          "state": "in",
+          "id": "401873094",
+          "name": "Carolina Panthers at Tampa Bay Buccaneers",
+          "date": "2026-12-01T01:15Z",
+          "status": "Scheduled",
+          "detail": "Mon, November 30th at 8:15 PM EST",
+          "state": "pre",
           "completed": false,
           "home": {
-            "name": "Cleveland Browns",
-            "short": "Browns",
-            "abbreviation": "CLE",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+            "name": "Tampa Bay Buccaneers",
+            "short": "Buccaneers",
+            "abbreviation": "TB",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
             "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Las Vegas Raiders",
-            "short": "Raiders",
-            "abbreviation": "LV",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+            "name": "Carolina Panthers",
+            "short": "Panthers",
+            "abbreviation": "CAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
             "score": "0",
             "winner": false
           },
-          "venue": "Huntington Bank Field"
+          "venue": "Raymond James Stadium"
+        },
+        {
+          "id": "401873079",
+          "name": "Green Bay Packers at Los Angeles Rams",
+          "date": "2026-11-26T01:00Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Los Angeles Rams",
+            "short": "Rams",
+            "abbreviation": "LAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+            "score": "26",
+            "winner": true
+          },
+          "away": {
+            "name": "Green Bay Packers",
+            "short": "Packers",
+            "abbreviation": "GB",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+            "score": "13",
+            "winner": false
+          },
+          "venue": "SoFi Stadium"
+        },
+        {
+          "id": "401873081",
+          "name": "Chicago Bears at Detroit Lions",
+          "date": "2026-11-26T18:00Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Detroit Lions",
+            "short": "Lions",
+            "abbreviation": "DET",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+            "score": "35",
+            "winner": false
+          },
+          "away": {
+            "name": "Chicago Bears",
+            "short": "Bears",
+            "abbreviation": "CHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+            "score": "39",
+            "winner": true
+          },
+          "venue": "Ford Field"
+        },
+        {
+          "id": "401873080",
+          "name": "Philadelphia Eagles at Dallas Cowboys",
+          "date": "2026-11-26T21:30Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Dallas Cowboys",
+            "short": "Cowboys",
+            "abbreviation": "DAL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+            "score": "38",
+            "winner": false
+          },
+          "away": {
+            "name": "Philadelphia Eagles",
+            "short": "Eagles",
+            "abbreviation": "PHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+            "score": "39",
+            "winner": true
+          },
+          "venue": "AT&T Stadium"
+        },
+        {
+          "id": "401873082",
+          "name": "Kansas City Chiefs at Buffalo Bills",
+          "date": "2026-11-27T01:20Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Buffalo Bills",
+            "short": "Bills",
+            "abbreviation": "BUF",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+            "score": "13",
+            "winner": true
+          },
+          "away": {
+            "name": "Kansas City Chiefs",
+            "short": "Chiefs",
+            "abbreviation": "KC",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+            "score": "10",
+            "winner": false
+          },
+          "venue": "Highmark Stadium"
+        },
+        {
+          "id": "401873083",
+          "name": "Denver Broncos at Pittsburgh Steelers",
+          "date": "2026-11-27T20:00Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Pittsburgh Steelers",
+            "short": "Steelers",
+            "abbreviation": "PIT",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+            "score": "27",
+            "winner": true
+          },
+          "away": {
+            "name": "Denver Broncos",
+            "short": "Broncos",
+            "abbreviation": "DEN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+            "score": "5",
+            "winner": false
+          },
+          "venue": "Acrisure Stadium"
         },
         {
           "id": "401873087",
@@ -946,160 +868,30 @@
           "venue": "Levi's Stadium"
         },
         {
-          "id": "401873079",
-          "name": "Green Bay Packers at Los Angeles Rams",
-          "date": "2026-11-26T01:00Z",
+          "id": "401873086",
+          "name": "Las Vegas Raiders at Cleveland Browns",
+          "date": "2026-11-30T01:20Z",
           "status": "Final",
           "detail": "Final",
           "state": "post",
           "completed": true,
           "home": {
-            "name": "Los Angeles Rams",
-            "short": "Rams",
-            "abbreviation": "LAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-            "score": "26",
-            "winner": true
-          },
-          "away": {
-            "name": "Green Bay Packers",
-            "short": "Packers",
-            "abbreviation": "GB",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+            "name": "Cleveland Browns",
+            "short": "Browns",
+            "abbreviation": "CLE",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
             "score": "13",
             "winner": false
           },
-          "venue": "SoFi Stadium"
-        },
-        {
-          "id": "401873081",
-          "name": "Chicago Bears at Detroit Lions",
-          "date": "2026-11-26T18:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Detroit Lions",
-            "short": "Lions",
-            "abbreviation": "DET",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-            "score": "35",
-            "winner": false
-          },
           "away": {
-            "name": "Chicago Bears",
-            "short": "Bears",
-            "abbreviation": "CHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-            "score": "39",
+            "name": "Las Vegas Raiders",
+            "short": "Raiders",
+            "abbreviation": "LV",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+            "score": "16",
             "winner": true
           },
-          "venue": "Ford Field"
-        },
-        {
-          "id": "401873080",
-          "name": "Philadelphia Eagles at Dallas Cowboys",
-          "date": "2026-11-26T21:30Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Dallas Cowboys",
-            "short": "Cowboys",
-            "abbreviation": "DAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-            "score": "38",
-            "winner": false
-          },
-          "away": {
-            "name": "Philadelphia Eagles",
-            "short": "Eagles",
-            "abbreviation": "PHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-            "score": "39",
-            "winner": true
-          },
-          "venue": "AT&T Stadium"
-        },
-        {
-          "id": "401873082",
-          "name": "Kansas City Chiefs at Buffalo Bills",
-          "date": "2026-11-27T01:20Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Buffalo Bills",
-            "short": "Bills",
-            "abbreviation": "BUF",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-            "score": "13",
-            "winner": true
-          },
-          "away": {
-            "name": "Kansas City Chiefs",
-            "short": "Chiefs",
-            "abbreviation": "KC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-            "score": "10",
-            "winner": false
-          },
-          "venue": "Highmark Stadium"
-        },
-        {
-          "id": "401873083",
-          "name": "Denver Broncos at Pittsburgh Steelers",
-          "date": "2026-11-27T20:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Pittsburgh Steelers",
-            "short": "Steelers",
-            "abbreviation": "PIT",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-            "score": "27",
-            "winner": true
-          },
-          "away": {
-            "name": "Denver Broncos",
-            "short": "Broncos",
-            "abbreviation": "DEN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-            "score": "5",
-            "winner": false
-          },
-          "venue": "Acrisure Stadium"
-        },
-        {
-          "id": "401873094",
-          "name": "Carolina Panthers at Tampa Bay Buccaneers",
-          "date": "2026-12-01T01:15Z",
-          "status": "Scheduled",
-          "detail": "Mon, November 30th at 8:15 PM EST",
-          "state": "pre",
-          "completed": false,
-          "home": {
-            "name": "Tampa Bay Buccaneers",
-            "short": "Buccaneers",
-            "abbreviation": "TB",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "Carolina Panthers",
-            "short": "Panthers",
-            "abbreviation": "CAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-            "score": "0",
-            "winner": false
-          },
-          "venue": "Raymond James Stadium"
+          "venue": "Huntington Bank Field"
         }
       ]
     },
@@ -1297,17 +1089,17 @@
           "id": "401910058",
           "name": "New Orleans Pelicans at Portland Trail Blazers",
           "date": "2026-11-29T23:00Z",
-          "status": "In Progress",
-          "detail": "0.1 - 4th Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Portland Trail Blazers",
             "short": "Trail Blazers",
             "abbreviation": "POR",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
             "score": "112",
-            "winner": false
+            "winner": true
           },
           "away": {
             "name": "New Orleans Pelicans",
@@ -1323,24 +1115,24 @@
           "id": "401910059",
           "name": "LA Clippers at Golden State Warriors",
           "date": "2026-11-30T01:30Z",
-          "status": "In Progress",
-          "detail": "5:52 - 1st Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Golden State Warriors",
             "short": "Warriors",
             "abbreviation": "GS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-            "score": "11",
-            "winner": false
+            "score": "105",
+            "winner": true
           },
           "away": {
             "name": "LA Clippers",
             "short": "Clippers",
             "abbreviation": "LAC",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-            "score": "18",
+            "score": "103",
             "winner": false
           },
           "venue": "Chase Center"
@@ -1349,16 +1141,16 @@
           "id": "401910060",
           "name": "Minnesota Timberwolves at Sacramento Kings",
           "date": "2026-11-30T02:00Z",
-          "status": "Scheduled",
-          "detail": "Sun, November 29th at 9:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Sacramento Kings",
             "short": "Kings",
             "abbreviation": "SAC",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-            "score": "0",
+            "score": "98",
             "winner": false
           },
           "away": {
@@ -1366,8 +1158,8 @@
             "short": "Timberwolves",
             "abbreviation": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-            "score": "0",
-            "winner": false
+            "score": "116",
+            "winner": true
           },
           "venue": "Golden 1 Center"
         }
