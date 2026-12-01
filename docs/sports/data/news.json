@@ -1,420 +1,181 @@
 {
-  "Updated": "2026-11-30T11:06:59.172Z",
+  "Updated": "2026-12-01T00:15:51.796Z",
   "Value": [
     {
-      "Title": "Rugby-New Zealand's Jordie Barrett named World Player of the Year",
-      "Abstract": "Nov 30 (Reuters) - New Zealand centre Jordie Barrett has been named World Rugby’s men's Player of the Year, becoming the seventh All Black to claim the award, the ruling body said on Monday. The 29-year-old played in 12 tests in 2026 and earned the award ahead of France winger Louis Bielle-Biarrey and South Africa prop Ox Nche and hooker Malcolm Marx, who won it last year. \"Jordie is an",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2ixMtg",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2ixMtg",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2ixMtg",
-      "PublishedDateTime": "2026-11-30T11:05:03Z",
+      "Title": "Some Premier League clubs not ready for regulator, study finds",
+      "Abstract": "Some Premier League clubs are not yet ready to comply with the Independent Football Regulator’s licensing regime, according to a new survey published today. The Fair Game Index used publicly available information to assess clubs’ compliance with the IFR’s framework ahead of licences being issued for the first time next year. It found that only [...]",
+      "Url": "https://www.cityam.com/some-premier-league-clubs-not-ready-for-regulator-study-finds/",
+      "ArticleUrl": "https://www.cityam.com/some-premier-league-clubs-not-ready-for-regulator-study-finds/",
+      "ExternalUrl": "https://www.cityam.com/some-premier-league-clubs-not-ready-for-regulator-study-finds/",
+      "PublishedDateTime": "2026-12-01T00:01:00Z",
+      "Provider": {
+        "Name": "City AM",
+        "DisplayName": "City AM"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izrUG.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "New stamps celebrate top football clubs",
+      "Abstract": "New stamps celebrate top football clubs - Royal Mail worked closely with clubs to curate a selection of images that capture their history.",
+      "Url": "https://www.independent.co.uk/news/business/royal-mail-bobby-robson-arsenal-manchester-city-newcastle-b3094252.html",
+      "ArticleUrl": "https://www.independent.co.uk/news/business/royal-mail-bobby-robson-arsenal-manchester-city-newcastle-b3094252.html",
+      "ExternalUrl": "https://www.independent.co.uk/news/business/royal-mail-bobby-robson-arsenal-manchester-city-newcastle-b3094252.html",
+      "PublishedDateTime": "2026-12-01T00:01:00Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izYq1.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Colts cheerleaders steal the show in hilarious costumes the Cowboys would likely ban",
+      "Abstract": "An unexpected performance during an NFL game sparked a rather amusing comparison with one of the league's most famous cheerleading squads.. On Sunday, November 29, the Indianapolis Colts and New York Giants faced off in Week 12 at Lucas Oil Stadium. Although New York came away with a 34-30 victory, Indianapolis' cheerleaders also found a way to grab the crowd's attention. With Thanksgiving just three days behind them, the squad took the field...",
+      "Url": "https://www.marca.com/en/nfl/indianapolis-colts/2026/12/01/colts-cheerleaders-steal-the-show-in-hilarious-costumes-the-cowboys-would-likely-ban.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/indianapolis-colts/2026/12/01/colts-cheerleaders-steal-the-show-in-hilarious-costumes-the-cowboys-would-likely-ban.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/indianapolis-colts/2026/12/01/colts-cheerleaders-steal-the-show-in-hilarious-costumes-the-cowboys-would-likely-ban.html",
+      "PublishedDateTime": "2026-12-01T00:00:15Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Tyreek Hill isn’t the only option for Patrick Mahomes as Chiefs revisit offseason target",
+      "Abstract": "Kansas City already upgraded its receiving corps, but Patrick Mahomes could soon get another offensive weapon for the playoff push.. The Kansas City Chiefs already strengthened their wide receiver room by acquiring Josh Downs before the NFL trade deadline in early November, but adding another offensive weapon could be an appealing option for a team with championship aspirations. One name that has resurfaced on Kansas City’s radar is Jauan...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/01/tyreek-hill-isn-t-the-only-option-for-patrick-mahomes-as-chiefs-revisit-offseason-target.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/01/tyreek-hill-isn-t-the-only-option-for-patrick-mahomes-as-chiefs-revisit-offseason-target.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/01/tyreek-hill-isn-t-the-only-option-for-patrick-mahomes-as-chiefs-revisit-offseason-target.html",
+      "PublishedDateTime": "2026-11-30T23:55:47Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Restaurant loved by Princess Diana will stay OPEN after winning noise dispute against neighbours",
+      "Abstract": "La Famiglia, situated just off the King's Road in Chelsea, is known for its alfresco dining and has welcomed famous clientele including Princess Diana and a young William",
+      "Url": "https://www.dailymail.com/news/article-16333513/Family-run-restaurant-loved-Princess-Diana-stay-OPEN-winning-noise-dispute-against-tech-millionaire-neighbours-complained-20-times-two-years.html",
+      "ArticleUrl": "https://www.dailymail.com/news/article-16333513/Family-run-restaurant-loved-Princess-Diana-stay-OPEN-winning-noise-dispute-against-tech-millionaire-neighbours-complained-20-times-two-years.html",
+      "ExternalUrl": "https://www.dailymail.com/news/article-16333513/Family-run-restaurant-loved-Princess-Diana-stay-OPEN-winning-noise-dispute-against-tech-millionaire-neighbours-complained-20-times-two-years.html",
+      "PublishedDateTime": "2026-12-01T00:02:08Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izYpF.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "New stamps celebrate top football clubs",
+      "Abstract": "Royal Mail worked closely with clubs to curate a selection of images that capture their history.",
+      "Url": "https://content.api.pressassociation.io/v1/item/bdfab338-8d17-4dcc-b47d-cbfc01df047f",
+      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/bdfab338-8d17-4dcc-b47d-cbfc01df047f",
+      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/bdfab338-8d17-4dcc-b47d-cbfc01df047f",
+      "PublishedDateTime": "2026-12-01T00:01:00Z",
+      "Provider": {
+        "Name": "Press Association",
+        "DisplayName": "Press Association"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izEjM.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Pat McAfee is left speechless after ESPN journalist sent Aaron Rodgers heartfelt message",
+      "Abstract": "The moment stood out because Rodgers has received considerable criticism after bashing his former head coach, Mike McCarthy. Aaron Rodgers has become one of the most controversial figures in the NFL after publicly criticizing Pittsburgh Steelers head coach Mike McCarthy. But while much of the sports world has questioned the four-time MVP’s decision to air his grievances, one ESPN journalist made it clear that he is standing by his friend. During...",
+      "Url": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/01/pat-mcafee-is-left-speechless-after-espn-journalist-sent-aaron-rodgers-heartfelt-message.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/01/pat-mcafee-is-left-speechless-after-espn-journalist-sent-aaron-rodgers-heartfelt-message.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/01/pat-mcafee-is-left-speechless-after-espn-journalist-sent-aaron-rodgers-heartfelt-message.html",
+      "PublishedDateTime": "2026-11-30T23:49:20Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izGKq.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Cricket-India 150 for one as rain halts play in second test v New Zealand",
+      "Abstract": "Dec 1 (Reuters) - India were 150 for one, 268 runs from their victory target, when rain halted play early on day five of the second and final test against New Zealand in Christchurch on Tuesday. • Opener KL Rahul was 62 not out and number three Devdutt Padikkal was on 59 at Hagley Oval when rain stopped play just before the drinks break in the first session. • India resumed on 115 for one in the",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2izIZY",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2izIZY",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2izIZY",
+      "PublishedDateTime": "2026-11-30T23:23:28Z",
       "Provider": {
         "Name": "Reuters",
         "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ix8oD.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Rugby"
-      ],
-      "Sport": "Rugby",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Ex Rangers favourite leaves French football stunned after scoring five goals in remarkable 38-minute spell",
-      "Abstract": "The 25-year-old had managed just one league goal this season before producing an extraordinary five-goal haul",
-      "Url": "https://www.glasgowworld.com/sport/football/rangers/ex-rangers-favourite-leaves-french-football-stunned-after-scoring-five-goals-in-remarkable-38-minute-spell-9381915",
-      "ArticleUrl": "https://www.glasgowworld.com/sport/football/rangers/ex-rangers-favourite-leaves-french-football-stunned-after-scoring-five-goals-in-remarkable-38-minute-spell-9381915",
-      "ExternalUrl": "https://www.glasgowworld.com/sport/football/rangers/ex-rangers-favourite-leaves-french-football-stunned-after-scoring-five-goals-in-remarkable-38-minute-spell-9381915",
-      "PublishedDateTime": "2026-11-30T10:49:38Z",
-      "Provider": {
-        "Name": "GlasgowWorld",
-        "DisplayName": "GlasgowWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ix0Jt.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "AC Milan confident of agreeing new Alphadjo Cisse contract despite growing Premier League interest",
-      "Abstract": "AC Milan are moving quickly to hand Alphadjo Cisse a new contract as Premier League clubs circle the prolific young forward. After an explosive start under Ruben Amorim that has seen him outpace Kylian Mbappe and Erling Haaland in a key scoring metric, the Rossoneri are eager to secure his long-term future.",
-      "Url": "https://www.goal.com/en-gb/news/ac-milan-alphadjo-cisse-new-contract-premier-league-interest/blt667134b50ab78e28?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/ac-milan-alphadjo-cisse-new-contract-premier-league-interest/blt667134b50ab78e28?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/ac-milan-alphadjo-cisse-new-contract-premier-league-interest/blt667134b50ab78e28?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-11-30T11:01:45Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ix31o.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "'Stop doing that!' - Gary Neville tells Mauricio Pochettino to end Man Utd 'painful' ritual after humiliating Brentford defeat",
-      "Abstract": "Manchester United legend Gary Neville has hit out at a specific post-match ritual that he believes is causing unnecessary \"pain\" for the club's struggling players and fans. The former captain was left unimpressed by the scenes at Old Trafford following the latest Premier League disaster for the Red Devils.",
-      "Url": "https://www.goal.com/en-gb/news/gary-neville-mauricio-pochettino-man-utd-brentford-defeat/blt3e96e0a7199dc728?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/gary-neville-mauricio-pochettino-man-utd-brentford-defeat/blt3e96e0a7199dc728?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/gary-neville-mauricio-pochettino-man-utd-brentford-defeat/blt3e96e0a7199dc728?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-11-30T10:59:29Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixik8.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "National media make David Moyes point after Everton derby draw - 'Follows every result'",
-      "Abstract": "How the national media reacted to the 1-1 draw between Everton and Liverpool in the 249th Merseyside derby",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-david-moyes-34984919",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-david-moyes-34984919",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-make-david-moyes-34984919",
-      "PublishedDateTime": "2026-11-30T11:03:52Z",
-      "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixb9h.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "National media react to Liverpool draw with Everton as 'inevitable outcome' reached",
-      "Abstract": "A look at how the national media reacted to Liverpool's 1-1 draw with Everton in the 249th Merseyside derby",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-react-liverpool-draw-34985023",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-react-liverpool-draw-34985023",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-react-liverpool-draw-34985023",
-      "PublishedDateTime": "2026-11-30T10:41:25Z",
-      "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ix0Aj.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Belfast football club scores £600 Power NI donation",
-      "Abstract": "",
-      "Url": "https://www.newsletter.co.uk/your-world/belfast-football-club-scores-ps600-power-ni-donation-9381943",
-      "ArticleUrl": "https://www.newsletter.co.uk/your-world/belfast-football-club-scores-ps600-power-ni-donation-9381943",
-      "ExternalUrl": "https://www.newsletter.co.uk/your-world/belfast-football-club-scores-ps600-power-ni-donation-9381943",
-      "PublishedDateTime": "2026-11-30T10:55:18Z",
-      "Provider": {
-        "Name": "News Letter",
-        "DisplayName": "News Letter"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixpDC.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Three ex-Premier League officials agree on Viktor Gyokeres handball after Man City complaint",
-      "Abstract": "Manchester City were left furious after being denied a last-gasp penalty for a handball by Viktor Gyokeres in their 2-2 draw with Arsenal and have been backed up by two former officials",
-      "Url": "https://www.mirror.co.uk/sport/football/news/viktor-gyokeres-handball-verdict-arsenal-37928245",
-      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/viktor-gyokeres-handball-verdict-arsenal-37928245",
-      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/viktor-gyokeres-handball-verdict-arsenal-37928245",
-      "PublishedDateTime": "2026-11-30T10:44:16Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixdmn.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Premier League ‘expected goals’ tables 2026-27: Arsenal SEVENTH for xG, are Man Utd really relegation bad?",
-      "Abstract": "Mauricio Pochettino has his work cut out.",
-      "Url": "https://www.planetfootball.com/premier-league/2026-27-premier-league-xg-tables-man-utd-3rd-chelsea-12th-newcastle-bottom",
-      "ArticleUrl": "https://www.planetfootball.com/premier-league/2026-27-premier-league-xg-tables-man-utd-3rd-chelsea-12th-newcastle-bottom",
-      "ExternalUrl": "https://www.planetfootball.com/premier-league/2026-27-premier-league-xg-tables-man-utd-3rd-chelsea-12th-newcastle-bottom",
-      "PublishedDateTime": "2026-11-30T10:22:00Z",
-      "Provider": {
-        "Name": "Planet Football",
-        "DisplayName": "Planet Football"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i2qJT.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Chelsea XI vs Crystal Palace: Confirmed team news and predicted lineup",
-      "Abstract": "Chelsea XI vs Crystal Palace: Confirmed team news, predicted lineup, injury latest for Premier League - Blues in desperate need of a lift after three successive defeats",
-      "Url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-crystal-palace-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1306984.html",
-      "ArticleUrl": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-crystal-palace-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1306984.html",
-      "ExternalUrl": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-crystal-palace-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1306984.html",
-      "PublishedDateTime": "2026-11-30T10:36:43Z",
-      "Provider": {
-        "Name": "Evening Standard",
-        "DisplayName": "Evening Standard"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwGAV.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Predicted final Premier League table - where Brighton, Newcastle and Tottenham will finish",
-      "Abstract": "All he reaction from Brighton's 1-0 Premier League home defeat to Newcastle United",
-      "Url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/predicted-final-premier-league-table-where-brighton-newcastle-and-tottenham-will-finish-9381808",
-      "ArticleUrl": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/predicted-final-premier-league-table-where-brighton-newcastle-and-tottenham-will-finish-9381808",
-      "ExternalUrl": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/predicted-final-premier-league-table-where-brighton-newcastle-and-tottenham-will-finish-9381808",
-      "PublishedDateTime": "2026-11-30T10:36:20Z",
-      "Provider": {
-        "Name": "SussexWorld",
-        "DisplayName": "SussexWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixrIo.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Schick celebrates 100th Bundesliga goal as Leverkusen stun Dortmund",
-      "Abstract": "Patrik Schick celebrated his 100th Bundesliga goal and a new Bayer Leverkusen club record after inspiring Sunday's 2-1 comeback victory over unbeaten leaders Borussia Dortmund. The 30-year-old Czech striker admitted the triumph at Signal Iduna Park \"tastes incredibly sweet\" as Die Werkself closed within two points of the summit.",
-      "Url": "https://www.goal.com/en-gb/news/patrik-schick-100th-bundesliga-goal-club-record-bayer-leverkusen-borussia-dortmund/bltda3dd34355752f77?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/patrik-schick-100th-bundesliga-goal-club-record-bayer-leverkusen-borussia-dortmund/bltda3dd34355752f77?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/patrik-schick-100th-bundesliga-goal-club-record-bayer-leverkusen-borussia-dortmund/bltda3dd34355752f77?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-11-30T10:29:55Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixrNh.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Doncaster teenager earns elite US college American Football scholarship two years after taking up sport",
-      "Abstract": "Zak Pye took matters into his own hands after being rejected by the NFL Academy, staying up until 3 am to pitch himself to American coaches.",
-      "Url": "https://www.doncasterfreepress.co.uk/sport/other-sport/doncaster-teenager-earns-elite-us-college-american-football-scholarship-two-years-after-taking-up-sport-9381784",
-      "ArticleUrl": "https://www.doncasterfreepress.co.uk/sport/other-sport/doncaster-teenager-earns-elite-us-college-american-football-scholarship-two-years-after-taking-up-sport-9381784",
-      "ExternalUrl": "https://www.doncasterfreepress.co.uk/sport/other-sport/doncaster-teenager-earns-elite-us-college-american-football-scholarship-two-years-after-taking-up-sport-9381784",
-      "PublishedDateTime": "2026-11-30T10:24:49Z",
-      "Provider": {
-        "Name": "Doncaster Free Press",
-        "DisplayName": "Doncaster Free Press"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwDZK.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "'Crossed the line' - NFL star accuses rival of insulting his wife",
-      "Abstract": "",
-      "Url": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261130-930-72502/",
-      "ArticleUrl": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261130-930-72502/",
-      "ExternalUrl": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261130-930-72502/",
-      "PublishedDateTime": "2026-11-30T10:10:52Z",
-      "Provider": {
-        "Name": "DPA International",
-        "DisplayName": "DPA International"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwJ7n.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Kobe Bryant's wife releases statement on 'not wanting LeBron James at NBA icon's funeral'",
-      "Abstract": "Vanessa Bryant has responded to claims that she kept LeBron James from attending Kobe Bryant's 2020 Celebration of Life.",
-      "Url": "https://www.express.co.uk/sport/nba/2270371/Kobe-Bryant-wife-Vanessa-LeBron-James-funeral-tbk-2270371",
-      "ArticleUrl": "https://www.express.co.uk/sport/nba/2270371/Kobe-Bryant-wife-Vanessa-LeBron-James-funeral-tbk-2270371",
-      "ExternalUrl": "https://www.express.co.uk/sport/nba/2270371/Kobe-Bryant-wife-Vanessa-LeBron-James-funeral-tbk-2270371",
-      "PublishedDateTime": "2026-11-30T10:02:00Z",
-      "Provider": {
-        "Name": "Daily Express",
-        "DisplayName": "Daily Express"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ix4Nh.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Everton's Kiernan Dewsbury-Hall Hailed For Career Best Football",
-      "Abstract": "Conor Coady has stated that Everton's Kiernan Dewsbury-Hall is playing the best football of his career, with an England call-up within reach.",
-      "Url": "https://insidefutbol.com/2026/11/30/best-football-of-his-career-ex-pl-star-impressed-with-everton-man/733864/",
-      "ArticleUrl": "https://insidefutbol.com/2026/11/30/best-football-of-his-career-ex-pl-star-impressed-with-everton-man/733864/",
-      "ExternalUrl": "https://insidefutbol.com/2026/11/30/best-football-of-his-career-ex-pl-star-impressed-with-everton-man/733864/",
-      "PublishedDateTime": "2026-11-30T09:52:57Z",
-      "Provider": {
-        "Name": "Inside Futbol",
-        "DisplayName": "Inside Futbol"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwX2P.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Sports bar 'with a twist' to replace Poundland store in £350k revamp",
-      "Abstract": "Activities at Hideout include interactive football and cricket, street curling, augmented reality darts, tech target gun shooting and karaoke",
-      "Url": "https://www.birminghammail.co.uk/news/midlands-news/sports-bar-with-twist-replace-34984549",
-      "ArticleUrl": "https://www.birminghammail.co.uk/news/midlands-news/sports-bar-with-twist-replace-34984549",
-      "ExternalUrl": "https://www.birminghammail.co.uk/news/midlands-news/sports-bar-with-twist-replace-34984549",
-      "PublishedDateTime": "2026-11-30T09:54:37Z",
-      "Provider": {
-        "Name": "Birmingham Live",
-        "DisplayName": "Birmingham Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ix7CB.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iA86d.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -427,19 +188,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "What's on the box today? A rundown of every match on TV.",
-      "Abstract": "Check here for all of today's televised games. Football Date Matchday Game TV Tue 16/01 14:00 AFCON 2024 Burkina Faso vs Mauritania Tue 16/01 17:00 AFCON 2024 Tunisia vs Namibia Tue 16/01 19:45 The FA Cup 23/24 Bristol City vs West Ham Tue 16/01 19:45 Serie A 2023/24 Juventus vs Sassuolo Tue 16/01 20:00 AFCON 2024 Mali vs South Africa Click here for our Football TV Guide.",
-      "Url": "https://www.playmakerstats.com/news/what-s-on-the-box-today-a-rundown-of-every-match-on-tv/516518",
-      "ArticleUrl": "https://www.playmakerstats.com/news/what-s-on-the-box-today-a-rundown-of-every-match-on-tv/516518",
-      "ExternalUrl": "https://www.playmakerstats.com/news/what-s-on-the-box-today-a-rundown-of-every-match-on-tv/516518",
-      "PublishedDateTime": "2026-11-30T10:00:04Z",
+      "Title": "DJ Pete Tong shares sad news his mum has died as tributes pour in from famous pals",
+      "Abstract": "Radio 1 DJ Pete Tong has revealed the sad news that his mum Doreen has passed away - as tributes from friends, family and his famous pals poured in from around the globe",
+      "Url": "https://www.mirror.co.uk/3am/celebrity-news/pete-tong-mum-dead-tribute-37931003",
+      "ArticleUrl": "https://www.mirror.co.uk/3am/celebrity-news/pete-tong-mum-dead-tribute-37931003",
+      "ExternalUrl": "https://www.mirror.co.uk/3am/celebrity-news/pete-tong-mum-dead-tribute-37931003",
+      "PublishedDateTime": "2026-11-30T23:21:05Z",
       "Provider": {
-        "Name": "playmakerstats.com",
-        "DisplayName": "playmakerstats.com"
+        "Name": "Mirror",
+        "DisplayName": "Mirror"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1ZTMdP.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izJ15.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Mbappe spares Madrid's blushes at Girona but Trent falls flat",
+      "Abstract": "Real Madrid came from behind but were unable to get over the line in a frustrating 1-1 draw with a well-drilled Girona. Kylian Mbappe's second half penalty cancelled out a well-worked opener from the La Liga strugglers, yet Madrid couldn't find a second - and stay one point off the top in La Liga in another twist to the title race.",
+      "Url": "https://www.goal.com/en-gb/lists/real-madrid-player-ratings-vs-girona-kylian-mbappe-spares-los-blancos-blushes-but-trent-alexander-arnold-and-arda-guler-fall-flat-as-barcelona-seize-initiative-in-la-liga-title-race/bltd8c0aa2922097f45?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ArticleUrl": "https://www.goal.com/en-gb/lists/real-madrid-player-ratings-vs-girona-kylian-mbappe-spares-los-blancos-blushes-but-trent-alexander-arnold-and-arda-guler-fall-flat-as-barcelona-seize-initiative-in-la-liga-title-race/bltd8c0aa2922097f45?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ExternalUrl": "https://www.goal.com/en-gb/lists/real-madrid-player-ratings-vs-girona-kylian-mbappe-spares-los-blancos-blushes-but-trent-alexander-arnold-and-arda-guler-fall-flat-as-barcelona-seize-initiative-in-la-liga-title-race/bltd8c0aa2922097f45?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "PublishedDateTime": "2025-11-30T20:01:57Z",
+      "Provider": {
+        "Name": "GOAL",
+        "DisplayName": "GOAL"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RrFtv.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -452,19 +238,144 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
-      "Abstract": "Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with Elliot Anderson claiming that the Premier League champions are being “protected” by the officials. Kai Havertz cancelled out Erling Haaland’s opener in a bad-tempered first half before Enzo Fernández restored City’s advantage three minutes after the break. There was...",
-      "Url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-      "PublishedDateTime": "2026-11-29T21:20:44Z",
+      "Title": "Man City FFP: Cherki pushed to Liverpool by Lyon ally after Premier League relegation",
+      "Abstract": "Could Rayan Cherki be persuaded to Liverpool if Manchester City are relegated from the Premier League?",
+      "Url": "https://www.football365.com/news/man-city-ffp-cherki-liverpool-lyon-ally-premier-league-relegation",
+      "ArticleUrl": "https://www.football365.com/news/man-city-ffp-cherki-liverpool-lyon-ally-premier-league-relegation",
+      "ExternalUrl": "https://www.football365.com/news/man-city-ffp-cherki-liverpool-lyon-ally-premier-league-relegation",
+      "PublishedDateTime": "2026-11-30T22:54:21Z",
+      "Provider": {
+        "Name": "Football365",
+        "DisplayName": "Football365"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2incPb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Pochettino calls upon Man United to 'stop being toxic' after head coach's lap of shame was critcised",
+      "Abstract": "CHRIS WHEELER: Pochettino has suffered back-to-back 4-0 defeats against Liverpool and Brentford in his first two Premier League games, leaving United deep in the relegation zone.",
+      "Url": "https://www.dailymail.com/sport/football/article-16333193/Mauricio-Pochettino-Man-United-lap-shame-Brentford-defeat-angered-Gary-Neville.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16333193/Mauricio-Pochettino-Man-United-lap-shame-Brentford-defeat-angered-Gary-Neville.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16333193/Mauricio-Pochettino-Man-United-lap-shame-Brentford-defeat-angered-Gary-Neville.html",
+      "PublishedDateTime": "2026-11-30T23:16:55Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izr8U.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Talent Luca Williams-Barnett rewarded for patience with Tottenham appearance",
+      "Abstract": "The 18-year-old made his Premier League debut in the 2-0 win over Crystal Palace.",
+      "Url": "https://www.irishnews.com/sport/soccer/talent-luca-williams-barnett-rewarded-for-patience-with-tottenham-appearance-7LIWMQYDUJMBXIWWXU7TW52634/",
+      "ArticleUrl": "https://www.irishnews.com/sport/soccer/talent-luca-williams-barnett-rewarded-for-patience-with-tottenham-appearance-7LIWMQYDUJMBXIWWXU7TW52634/",
+      "ExternalUrl": "https://www.irishnews.com/sport/soccer/talent-luca-williams-barnett-rewarded-for-patience-with-tottenham-appearance-7LIWMQYDUJMBXIWWXU7TW52634/",
+      "PublishedDateTime": "2026-10-31T21:20:59Z",
+      "Provider": {
+        "Name": "The Irish News",
+        "DisplayName": "The Irish News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2guAqj.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man Utd scouts monitor 16-goal South American sensation ahead of potential transfer",
+      "Abstract": "Manchester United are reportedly keeping a close eye on Palmeiras striker Jose Manuel ‘Flaco’ Lopez, with the Argentine international emerging as a potential attacking target following an impressive spell in Brazilian football.",
+      "Url": "https://www.yardbarker.com/soccer/articles/man_utd_scouts_monitor_16_goal_south_american_sensation_ahead_of_potential_transfer/s1_15953_44643650",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_utd_scouts_monitor_16_goal_south_american_sensation_ahead_of_potential_transfer/s1_15953_44643650",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_utd_scouts_monitor_16_goal_south_american_sensation_ahead_of_potential_transfer/s1_15953_44643650",
+      "PublishedDateTime": "2026-11-30T23:40:46Z",
+      "Provider": {
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izrGm.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Manchester United step up scouting of Argentine prospect after Copa Libertadores triumph",
+      "Abstract": "Manchester United are reportedly increasing their interest in Palmeiras right-back Agustin Giay, with several Premier League clubs keeping tabs on the Argentine defender after his impressive performances in the Copa Libertadores.",
+      "Url": "https://www.yardbarker.com/soccer/articles/manchester_united_step_up_scouting_of_argentine_prospect_after_copa_libertadores_triumph/s1_15953_44643651",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/manchester_united_step_up_scouting_of_argentine_prospect_after_copa_libertadores_triumph/s1_15953_44643651",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/manchester_united_step_up_scouting_of_argentine_prospect_after_copa_libertadores_triumph/s1_15953_44643651",
+      "PublishedDateTime": "2026-11-30T23:40:36Z",
+      "Provider": {
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izGDu.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
+      "Abstract": "Lounging in his chair and chewing gum like this was no big deal, carton of milk to his right, bottle of Coca-Cola to his left, Yassir Zabiri was asked how many goals he was going to get this season. It was summer in Santander and he was an unknown 21-year-old loanee who had not scored at his last club, didn’t speak Spanish and had been in the city for less than a week, presented by a club who hadn’t been in the first division for 14 years and...",
+      "Url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+      "PublishedDateTime": "2026-11-30T18:31:18Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwyrS.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iyQun.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -477,19 +388,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Liam Mandeville on the Spireites’ surge and forging a proper team spirit before the Christmas bash",
-      "Abstract": "“It’s one of the rare things in football where you get the full camp really happy”",
-      "Url": "https://www.derbyshiretimes.co.uk/sport/football/chesterfield-fc/chesterfield-man-on-forging-a-proper-team-spirit-before-the-christmas-do-9379386",
-      "ArticleUrl": "https://www.derbyshiretimes.co.uk/sport/football/chesterfield-fc/chesterfield-man-on-forging-a-proper-team-spirit-before-the-christmas-do-9379386",
-      "ExternalUrl": "https://www.derbyshiretimes.co.uk/sport/football/chesterfield-fc/chesterfield-man-on-forging-a-proper-team-spirit-before-the-christmas-do-9379386",
-      "PublishedDateTime": "2026-11-30T09:21:34Z",
+      "Title": "Man United scouts deliver positive verdict on 21-year-old Ligue 1-based talent",
+      "Abstract": "Manchester United are reportedly considering a surprise move for Rennes defender Mahamadou Nagida as INEOS step up their efforts to strengthen the left-back position ahead of the January transfer window.",
+      "Url": "https://www.yardbarker.com/soccer/articles/man_united_scouts_deliver_positive_verdict_on_21_year_old_ligue_1_based_talent/s1_15953_44643649",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_united_scouts_deliver_positive_verdict_on_21_year_old_ligue_1_based_talent/s1_15953_44643649",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_united_scouts_deliver_positive_verdict_on_21_year_old_ligue_1_based_talent/s1_15953_44643649",
+      "PublishedDateTime": "2026-11-30T23:07:03Z",
       "Provider": {
-        "Name": "Derbyshire Times",
-        "DisplayName": "Derbyshire Times"
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2inIhg.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izIRt.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -502,19 +413,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Pep Guardiola delivers emphatic verdict on Spanish football: \"Nobody plays football better\"",
-      "Abstract": "Pep Guardiola has lifted titles in La Liga, the Bundesliga and the Premier League, and on Romario’s YouTube show he told the former striker that one of those three countries plays football better than anyone else.",
-      "Url": "https://lentedesportiva.com/pep-guardiola-delivers-emphatic-verdict-on-spanish-football-nobody-plays-football-better/?utm_source=msn&utm_medium=syndication",
-      "ArticleUrl": "https://lentedesportiva.com/pep-guardiola-delivers-emphatic-verdict-on-spanish-football-nobody-plays-football-better/?utm_source=msn&utm_medium=syndication",
-      "ExternalUrl": "https://lentedesportiva.com/pep-guardiola-delivers-emphatic-verdict-on-spanish-football-nobody-plays-football-better/?utm_source=msn&utm_medium=syndication",
-      "PublishedDateTime": "2026-11-30T09:14:00Z",
+      "Title": "Liverpool, Man Utd and Chelsea prepare transfer battle for €20m Dutch prodigy",
+      "Abstract": "Liverpool, Manchester United and Chelsea are reportedly preparing to compete for the signature of highly-rated FC Twente defender Ruud Nijstad, with the Premier League trio potentially offering more attractive financial packages than Barcelona.",
+      "Url": "https://www.yardbarker.com/soccer/articles/liverpool_man_utd_and_chelsea_prepare_transfer_battle_for_20m_dutch_prodigy/s1_15953_44643647",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/liverpool_man_utd_and_chelsea_prepare_transfer_battle_for_20m_dutch_prodigy/s1_15953_44643647",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/liverpool_man_utd_and_chelsea_prepare_transfer_battle_for_20m_dutch_prodigy/s1_15953_44643647",
+      "PublishedDateTime": "2026-11-30T23:06:58Z",
       "Provider": {
-        "Name": "Lente Desportiva",
-        "DisplayName": "Lente Desportiva"
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwAmU.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2fOdLz.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -527,19 +438,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Why Kyle Shanahan is the greatest offensive architect of his era",
-      "Abstract": "In the Super Bowl era, five head coaches have been enshrined in the Pro Football Hall of Fame despite never winning the NFL championship: Sid Gillman, Bud Grant, Marv Levy, George Allen, and Don Coryell. Not that Kyle Shanahan of the San Francisco 49ers will never win a Super Bowl – he’s been to two as a head coach, losing at the end of the 2019 and 2023 seasons, both to the Kansas City Chiefs – but if he ends his career without lifting the...",
-      "Url": "https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era",
-      "ArticleUrl": "https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era",
-      "ExternalUrl": "https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era",
-      "PublishedDateTime": "2026-11-30T08:30:32Z",
+      "Title": "Arsenal face major transfer battle for midfielder as Real Madrid hold €80m advantage",
+      "Abstract": "Nico Paz reportedly wants to return to Real Madrid, with the Spanish giants remaining his preferred destination despite growing interest from Arsenal and several Premier League clubs.",
+      "Url": "https://www.yardbarker.com/soccer/articles/arsenal_face_major_transfer_battle_for_midfielder_as_real_madrid_hold_80m_advantage/s1_15953_44643648",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/arsenal_face_major_transfer_battle_for_midfielder_as_real_madrid_hold_80m_advantage/s1_15953_44643648",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/arsenal_face_major_transfer_battle_for_midfielder_as_real_madrid_hold_80m_advantage/s1_15953_44643648",
+      "PublishedDateTime": "2026-11-30T23:06:59Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwHYa.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hnX3g.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Denver Broncos coach Jamar Cain dies aged 46 as tributes pour in from across NFL",
+      "Abstract": "The Denver Broncos said in a statement released on Monday that they are 'shocked and devastated' after defensive line coach Jamar Cain died 'suddenly' at the age of 46",
+      "Url": "https://www.mirror.co.uk/sport/other-sports/american-sports/denver-broncos-coach-jamar-cain-37930977",
+      "ArticleUrl": "https://www.mirror.co.uk/sport/other-sports/american-sports/denver-broncos-coach-jamar-cain-37930977",
+      "ExternalUrl": "https://www.mirror.co.uk/sport/other-sports/american-sports/denver-broncos-coach-jamar-cain-37930977",
+      "PublishedDateTime": "2026-11-30T22:31:09Z",
+      "Provider": {
+        "Name": "Mirror",
+        "DisplayName": "Mirror"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izhgE.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -552,19 +488,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Hansi Flick delivers worrying Frenkie de Jong injury update after Barcelona thrash Deportivo",
-      "Abstract": "Barcelona's emphatic 5-1 Liga victory over Deportivo at Riazor was overshadowed by a worrying second-half injury to Frenkie de Jong. Hansi Flick confirmed the Dutch midfielder has suffered a calf problem, leaving the club anxiously awaiting medical tests ahead of a gruelling run of home fixtures.",
-      "Url": "https://www.goal.com/en-gb/news/barcelona-frenkie-de-jong-calf-injury-hansi-flick-deportivo/bltbc950219f09a91d1?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/barcelona-frenkie-de-jong-calf-injury-hansi-flick-deportivo/bltbc950219f09a91d1?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/barcelona-frenkie-de-jong-calf-injury-hansi-flick-deportivo/bltbc950219f09a91d1?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-11-30T08:30:45Z",
+      "Title": "Woman in legal battle to get NDA she signed with ex-Premier League star quashed",
+      "Abstract": "Non-profit group Good Law Project is helping the woman to bring a High Court claim so she can gain access to the non-disclosure agreements. She claims she faced legal threats",
+      "Url": "https://www.dailystar.co.uk/news/latest-news/woman-legal-battle-nda-signed-37930515",
+      "ArticleUrl": "https://www.dailystar.co.uk/news/latest-news/woman-legal-battle-nda-signed-37930515",
+      "ExternalUrl": "https://www.dailystar.co.uk/news/latest-news/woman-legal-battle-nda-signed-37930515",
+      "PublishedDateTime": "2026-11-30T22:02:11Z",
       "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
+        "Name": "Daily Star",
+        "DisplayName": "Daily Star"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwuTu.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iyZ7A.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -577,44 +513,37 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Tennis-From injury setbacks to Davis Cup hero, Musetti ends year on a high",
-      "Abstract": "By Shrivathsa Sridhar Nov 30 (Reuters) - Ten months after being cut down by injury in the Australian Open quarter-finals, Lorenzo Musetti ended a bruising season as the toast of Italy, mobbed by his teammates after spearheading their triumphant Davis Cup defence in Bologna on Sunday. With five-times Grand Slam champion Jannik Sinner absent following knee surgery, Musetti won all five of his",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2ivQm0",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2ivQm0",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2ivQm0",
-      "PublishedDateTime": "2026-11-30T07:56:22Z",
+      "Title": "No Italian scorers: it's the first time in history",
+      "Abstract": "Matchday 13 of Serie A 2026/27 will go down in history for a record that may seem paradoxical, but instead reflects a dominant reality of our league",
+      "Url": "https://www.gazzetta.it/en/football/italian-football/serie-a/30-11-2026/no-italian-scorers-first-history-but-this-is-serie.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/30-11-2026/no-italian-scorers-first-history-but-this-is-serie.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/30-11-2026/no-italian-scorers-first-history-but-this-is-serie.shtml",
+      "PublishedDateTime": "2026-11-30T22:46:20Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
       },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ivSUu.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
+      "Images": [],
       "Categories": [
-        "Tennis"
+        "Football"
       ],
-      "Sport": "Tennis",
+      "Sport": "Football",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Hansi Flick hails Raphinha's 'hunger' after Brazilian nets third hat-trick of the season in Barcelona's 5-1 win over Deportivo",
-      "Abstract": "Hansi Flick was left in awe of Raphinha's relentless goalscoring form after the Brazilian fired a second-half treble in Barcelona's 5-1 victory over Deportivo on Sunday. The 29-year-old's remarkable positional transformation has propelled him to astonishing numbers, helping the Catalan club tighten their grip on top spot in Liga.",
-      "Url": "https://www.goal.com/en-gb/news/hansi-flick-raphinha-perfect-hat-trick-barcelona-deportivo-la-liga/bltc8439459fc2f9790?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/hansi-flick-raphinha-perfect-hat-trick-barcelona-deportivo-la-liga/bltc8439459fc2f9790?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/hansi-flick-raphinha-perfect-hat-trick-barcelona-deportivo-la-liga/bltc8439459fc2f9790?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-11-30T08:03:48Z",
+      "Title": "VAR is not going to go away and it may have just done Manchester City a favour",
+      "Abstract": "“The monkey’s out of the bottle, man.” “That’s not, like, even an expression.” “Pandora doesn’t go back in the box. He only comes out.” Sitting up through the wee dark hours of Sunday night into Monday morning, poring over live battlefield updates, each fresh, non‑definitive, re-definitive angle of Victor Gyökeres’s un-handball in the final seconds of Arsenal against Manchester City, it was tempting to recall Noël Coward’s famous quote about the...",
+      "Url": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+      "PublishedDateTime": "2026-11-30T21:00:40Z",
       "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iwpV8.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izAuo.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
