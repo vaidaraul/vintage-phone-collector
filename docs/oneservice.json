@@ -1,19 +1,151 @@
 {
   "Value": [
     {
-      "Title": "6 Underground: Netflix fined £350.000 for Michelangelo’s David joke",
-      "Abstract": "6 Underground: Netflix fined £350.000 for joke about Michelangelo’s David -",
-      "Url": "https://www.independent.co.uk/bulletin/culture/netflix-6-underground-sued-michelangelo-david-b3094457.html",
-      "ArticleUrl": "https://www.independent.co.uk/bulletin/culture/netflix-6-underground-sued-michelangelo-david-b3094457.html",
-      "ExternalUrl": "https://www.independent.co.uk/bulletin/culture/netflix-6-underground-sued-michelangelo-david-b3094457.html",
-      "PublishedDateTime": "2026-12-01T15:51:00Z",
+      "Title": "Hartlepool pensioner completes charity skydive at the age of 79",
+      "Abstract": "A Hartlepool pensioner who celebrates his 80th birthday this month has completed a 14,000-foot skydive to raise more than £1,500 in support of specialist care services.",
+      "Url": "https://www.hartlepoolmail.co.uk/news/people/hartlepool-pensioner-completes-charity-skydive-at-the-age-of-79-9388162",
+      "ArticleUrl": "https://www.hartlepoolmail.co.uk/news/people/hartlepool-pensioner-completes-charity-skydive-at-the-age-of-79-9388162",
+      "ExternalUrl": "https://www.hartlepoolmail.co.uk/news/people/hartlepool-pensioner-completes-charity-skydive-at-the-age-of-79-9388162",
+      "PublishedDateTime": "2026-12-02T13:17:34Z",
+      "Provider": {
+        "Name": "Hartlepool Mail",
+        "DisplayName": "Hartlepool Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHX6b.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Lucy Powell’s worst moments",
+      "Abstract": "",
+      "Url": "https://spectator.com/article/lucy-powells-worst-moments/?edition=us",
+      "ArticleUrl": "https://spectator.com/article/lucy-powells-worst-moments/?edition=us",
+      "ExternalUrl": "https://spectator.com/article/lucy-powells-worst-moments/?edition=us",
+      "PublishedDateTime": "2026-12-01T11:03:59Z",
+      "Provider": {
+        "Name": "The Spectator",
+        "DisplayName": "The Spectator"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iIhen.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Cameron shines at Onward reception",
+      "Abstract": "",
+      "Url": "https://spectator.com/article/cameron-shines-at-onward-reception/?edition=us",
+      "ArticleUrl": "https://spectator.com/article/cameron-shines-at-onward-reception/?edition=us",
+      "ExternalUrl": "https://spectator.com/article/cameron-shines-at-onward-reception/?edition=us",
+      "PublishedDateTime": "2026-12-01T14:33:45Z",
+      "Provider": {
+        "Name": "The Spectator",
+        "DisplayName": "The Spectator"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iI2bE.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Meghan just gave the game away - now we know what she and Harry are really up to",
+      "Abstract": "The Duchess of Sussex is set to host the Perfect Playlist show on Magic Radio.",
+      "Url": "https://www.express.co.uk/news/uk/2270859/meghan-markle-prince-harry-queen-camilla-king-charles-prince-william-2270859",
+      "ArticleUrl": "https://www.express.co.uk/news/uk/2270859/meghan-markle-prince-harry-queen-camilla-king-charles-prince-william-2270859",
+      "ExternalUrl": "https://www.express.co.uk/news/uk/2270859/meghan-markle-prince-harry-queen-camilla-king-charles-prince-william-2270859",
+      "PublishedDateTime": "2026-12-02T14:00:00Z",
+      "Provider": {
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHIwW.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Fashion Trust Arabia helps emerging Arab designers reach global markets",
+      "Abstract": "The worlds of fashion, film and sport came together for a star-studded evening in Doha, where 21 emerging designers competed for funding, mentorship and international exposure. View on euronews",
+      "Url": "https://www.euronews.com/2026/12/02/fashion-trust-arabia-helps-emerging-arab-designers-reach-global-markets?utm_source=microsoft&utm_campaign=feeds_culture&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2026/12/02/fashion-trust-arabia-helps-emerging-arab-designers-reach-global-markets?utm_source=microsoft&utm_campaign=feeds_culture&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2026/12/02/fashion-trust-arabia-helps-emerging-arab-designers-reach-global-markets?utm_source=microsoft&utm_campaign=feeds_culture&utm_medium=referral",
+      "PublishedDateTime": "2026-12-02T13:54:40Z",
+      "Provider": {
+        "Name": "Euronews (English)",
+        "DisplayName": "Euronews (English)"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iIeQh.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "British aircraft maker collapses into administration as 125 jobs lost",
+      "Abstract": "Administrators are now pursuing an orderly wind-down of the company while exploring opportunities to sell parts of the business.",
+      "Url": "https://www.express.co.uk/news/uk/2271036/british-aircraft-administration-jobs-lost-2271036",
+      "ArticleUrl": "https://www.express.co.uk/news/uk/2271036/british-aircraft-administration-jobs-lost-2271036",
+      "ExternalUrl": "https://www.express.co.uk/news/uk/2271036/british-aircraft-administration-jobs-lost-2271036",
+      "PublishedDateTime": "2026-12-02T13:43:00Z",
+      "Provider": {
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iI4Qw.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "BBC confirms thematic review into coverage of Israeli-Palestinian conflict",
+      "Abstract": "BBC confirms thematic review into coverage of Israeli-Palestinian conflict - Sir Jonathan Stephens, a former civil servant at the Department for Culture, Media and Sport, will chair the independent review.",
+      "Url": "https://www.independent.co.uk/news/uk/home-news/bbc-palestinian-israeli-gaza-lebanon-b3095451.html",
+      "ArticleUrl": "https://www.independent.co.uk/news/uk/home-news/bbc-palestinian-israeli-gaza-lebanon-b3095451.html",
+      "ExternalUrl": "https://www.independent.co.uk/news/uk/home-news/bbc-palestinian-israeli-gaza-lebanon-b3095451.html",
+      "PublishedDateTime": "2026-12-02T13:54:00Z",
       "Provider": {
         "Name": "The Independent",
         "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iBN8P.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iIeQT.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -23,19 +155,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Sheffield buildings set to turn red for World AIDS day as city marks 30 years of HIV treatment",
-      "Abstract": "Sheffield buildings to glow red for World AIDS Day as city marks 30 years of HIV treatment",
-      "Url": "https://www.thestar.co.uk/whats-on/sheffield-buildings-set-to-turn-red-for-world-aids-day-as-city-marks-30-years-of-hiv-treatment-9386097",
-      "ArticleUrl": "https://www.thestar.co.uk/whats-on/sheffield-buildings-set-to-turn-red-for-world-aids-day-as-city-marks-30-years-of-hiv-treatment-9386097",
-      "ExternalUrl": "https://www.thestar.co.uk/whats-on/sheffield-buildings-set-to-turn-red-for-world-aids-day-as-city-marks-30-years-of-hiv-treatment-9386097",
-      "PublishedDateTime": "2026-12-01T16:22:39Z",
+      "Title": "Badenoch accuses Burnham of ‘evil’ educational reforms in PMQs clash",
+      "Abstract": "Badenoch accuses Burnham of ‘evil’ educational reforms in heated PMQs clash - The prime minister criticised the Tory leader’s ‘petty, personal attack’ and insisted his government was bringing in reforms that would help all pupils",
+      "Url": "https://www.independent.co.uk/news/uk/politics/burnham-badenoch-pmqs-educational-reforms-national-curriculum-b3095386.html",
+      "ArticleUrl": "https://www.independent.co.uk/news/uk/politics/burnham-badenoch-pmqs-educational-reforms-national-curriculum-b3095386.html",
+      "ExternalUrl": "https://www.independent.co.uk/news/uk/politics/burnham-badenoch-pmqs-educational-reforms-national-curriculum-b3095386.html",
+      "PublishedDateTime": "2026-12-02T14:00:46Z",
       "Provider": {
-        "Name": "Sheffield Star",
-        "DisplayName": "Sheffield Star"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2fL7jt.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHL9C.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -45,63 +177,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Teagasc upland farm purchase confirmed by Irish Minister Martin Heydon",
-      "Abstract": "Teagasc has signed contracts to purchase a 278-hectare upland farm in Derrintin, Leenane to support its livestock and environment, research and knowledge transfer programmes.",
-      "Url": "https://www.farminglife.com/country-and-farming/teagasc-upland-farm-purchase-confirmed-by-irish-minister-martin-heydon-9386150",
-      "ArticleUrl": "https://www.farminglife.com/country-and-farming/teagasc-upland-farm-purchase-confirmed-by-irish-minister-martin-heydon-9386150",
-      "ExternalUrl": "https://www.farminglife.com/country-and-farming/teagasc-upland-farm-purchase-confirmed-by-irish-minister-martin-heydon-9386150",
-      "PublishedDateTime": "2026-12-01T16:22:42Z",
-      "Provider": {
-        "Name": "Farming Life",
-        "DisplayName": "Farming Life"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDKuy.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Family’s appeal after Luton woman’s death from asbestos-related cancer",
-      "Abstract": "\"Linda was a hard-working woman who spent many years simply getting on with her job and providing for her family”",
-      "Url": "https://www.lutontoday.co.uk/news/familys-appeal-after-luton-womans-death-from-asbestos-related-cancer-9385237",
-      "ArticleUrl": "https://www.lutontoday.co.uk/news/familys-appeal-after-luton-womans-death-from-asbestos-related-cancer-9385237",
-      "ExternalUrl": "https://www.lutontoday.co.uk/news/familys-appeal-after-luton-womans-death-from-asbestos-related-cancer-9385237",
-      "PublishedDateTime": "2026-12-01T15:40:27Z",
-      "Provider": {
-        "Name": "Luton Today",
-        "DisplayName": "Luton Today"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDWKA.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "The new Apple PRODUCT (RED) line includes red accessories but a non-red AirPods Max 2",
-      "Abstract": "Apple has continued its partnership with PRODUCT (RED), but the AirPods Max 2 version is a little half-hearted",
-      "Url": "https://www.techradar.com/audio/earbuds-airpods/apple-has-finally-unveiled-its-hotly-anticipated-product-red-airpods-max-2-headphones-and-sadly-theyre-not-actually-red",
-      "ArticleUrl": "https://www.techradar.com/audio/earbuds-airpods/apple-has-finally-unveiled-its-hotly-anticipated-product-red-airpods-max-2-headphones-and-sadly-theyre-not-actually-red",
-      "ExternalUrl": "https://www.techradar.com/audio/earbuds-airpods/apple-has-finally-unveiled-its-hotly-anticipated-product-red-airpods-max-2-headphones-and-sadly-theyre-not-actually-red",
-      "PublishedDateTime": "2026-12-01T13:33:12Z",
+      "Title": "Windscribe launches a new open-source tool to bypass VPN blocks",
+      "Abstract": "Windscribe has released Hydra, a Linux tool that routes encrypted WireGuard and AmneziaWG traffic through your own server to evade IP-based VPN blocks.",
+      "Url": "https://www.techradar.com/vpn/vpn-privacy-security/twice-the-privacy-half-the-roadblocks-windscribe-launches-a-new-open-source-tool-to-bypass-vpn-blocks",
+      "ArticleUrl": "https://www.techradar.com/vpn/vpn-privacy-security/twice-the-privacy-half-the-roadblocks-windscribe-launches-a-new-open-source-tool-to-bypass-vpn-blocks",
+      "ExternalUrl": "https://www.techradar.com/vpn/vpn-privacy-security/twice-the-privacy-half-the-roadblocks-windscribe-launches-a-new-open-source-tool-to-bypass-vpn-blocks",
+      "PublishedDateTime": "2026-12-02T11:23:20Z",
       "Provider": {
         "Name": "TechRadar",
         "DisplayName": "TechRadar"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDiFU.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iEmJt.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -111,19 +199,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Developers warn of withdrawal from Grangemouth without accelerated government support",
-      "Abstract": "A developer involved in plans for the former Grangemouth refinery has warned that it may have to look elsewhere unless the UK and Scottish governments move faster to create the conditions for investment at the site.",
-      "Url": "https://www.falkirkherald.co.uk/news/politics/developers-warn-of-withdrawal-from-grangemouth-without-accelerated-government-support-9385957",
-      "ArticleUrl": "https://www.falkirkherald.co.uk/news/politics/developers-warn-of-withdrawal-from-grangemouth-without-accelerated-government-support-9385957",
-      "ExternalUrl": "https://www.falkirkherald.co.uk/news/politics/developers-warn-of-withdrawal-from-grangemouth-without-accelerated-government-support-9385957",
-      "PublishedDateTime": "2026-12-01T15:42:40Z",
+      "Title": "Pfeffernusse: the German Christmas cookies dusted in powdered sugar that disappear by the handful",
+      "Abstract": "Pfeffernusse (pronounced FEF-er-noo-suh, meaning “pepper nuts”) are small, dense German Christmas cookies built around a serious spice blend. They look unassuming, round, slightly cracked, coated in powdered sugar, but the first bite delivers a warmth that gingerbread cutouts rarely match. Black pepper is not a background note here. It is the defining flavor, sharpened by … Read more",
+      "Url": "https://gastrofun.net/article/pfeffernusse-the-german-christmas-cookies-dusted-in-powdered-sugar-that-disappear-by-the-handful/",
+      "ArticleUrl": "https://gastrofun.net/article/pfeffernusse-the-german-christmas-cookies-dusted-in-powdered-sugar-that-disappear-by-the-handful/",
+      "ExternalUrl": "https://gastrofun.net/article/pfeffernusse-the-german-christmas-cookies-dusted-in-powdered-sugar-that-disappear-by-the-handful/",
+      "PublishedDateTime": "2026-12-02T13:27:16Z",
       "Provider": {
-        "Name": "Falkirk Herald",
-        "DisplayName": "Falkirk Herald"
+        "Name": "GastroFun.net",
+        "DisplayName": "GastroFun.net"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDg9K.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHFcA.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -133,19 +221,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "British ambassador’s Kyiv home hit by shrapnel from Russian attack",
-      "Abstract": "British ambassador’s Kyiv home hit by shrapnel from Russian attack",
-      "Url": "https://www.telegraph.co.uk/news/2026/12/01/russian-attack-kyiv-british-ambassador/",
-      "ArticleUrl": "https://www.telegraph.co.uk/news/2026/12/01/russian-attack-kyiv-british-ambassador/",
-      "ExternalUrl": "https://www.telegraph.co.uk/news/2026/12/01/russian-attack-kyiv-british-ambassador/",
-      "PublishedDateTime": "2026-12-01T12:40:32Z",
+      "Title": "Exclusive: David Beckham on football, fashion and eating like a local in Qatar",
+      "Abstract": "In an exclusive interview with Euronews, the former England captain shares his favourite places in Qatar, reflects on two very different World Cups and discusses his love of fashion and Formula 1. View on euronews",
+      "Url": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
+      "PublishedDateTime": "2026-12-02T13:59:57Z",
       "Provider": {
-        "Name": "The Telegraph",
-        "DisplayName": "The Telegraph"
+        "Name": "Euronews",
+        "DisplayName": "Euronews"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iD0hW.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iBTsD.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -155,107 +243,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Shunning booze this Christmas? Experts reveal how to make non-alcoholic drinks taste more realistic",
-      "Abstract": "Scientists say there's an easy way to make non-alcoholic drinks taste more realistic - and it could already be lurking in your spice rack.",
-      "Url": "https://www.dailymail.com/sciencetech/article-16335485/Shunning-booze-festive-season-non-alcoholic.html",
-      "ArticleUrl": "https://www.dailymail.com/sciencetech/article-16335485/Shunning-booze-festive-season-non-alcoholic.html",
-      "ExternalUrl": "https://www.dailymail.com/sciencetech/article-16335485/Shunning-booze-festive-season-non-alcoholic.html",
-      "PublishedDateTime": "2026-12-01T16:00:46Z",
+      "Title": "Exclusive: David Beckham on football, fashion and eating like a local in Qatar",
+      "Abstract": "In an exclusive interview with Euronews, the former England captain shares his favourite places in Qatar, reflects on two very different World Cups and discusses his love of fashion and Formula 1. View on euronews",
+      "Url": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
+      "PublishedDateTime": "2026-12-02T13:59:57Z",
       "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
+        "Name": "Euronews (English)",
+        "DisplayName": "Euronews (English)"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDI4w.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Netanyahu’s attempt to cling onto power as coalition announced",
-      "Abstract": "Inside Netanyahu’s desperate attempt to cling onto power as Eisenkot announces coalition - IN FOCUS: Experts tell Maira Butt that Israel’s longest-serving prime minister will ‘not go quietly and with dignity’ as Eisenkot spurns his offer of a rotating leadership",
-      "Url": "https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-eisenkot-israel-election-leader-b3094497.html",
-      "ArticleUrl": "https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-eisenkot-israel-election-leader-b3094497.html",
-      "ExternalUrl": "https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-eisenkot-israel-election-leader-b3094497.html",
-      "PublishedDateTime": "2026-12-01T16:23:44Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDRZ3.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Alonso vows to stand by Fofana after Chelsea fans turned on defender",
-      "Abstract": "Xabi Alonso vows to stand by Wesley Fofana after Chelsea fans told defender ‘you’re not welcome here’ - Wesley Fofana was booed by his own fans during Chelsea’s 3-2 loss at Nottingham Forest last week",
-      "Url": "https://www.independent.co.uk/sport/football/xabi-alonso-wesley-fofana-chelsea-fans-boos-b3094785.html",
-      "ArticleUrl": "https://www.independent.co.uk/sport/football/xabi-alonso-wesley-fofana-chelsea-fans-boos-b3094785.html",
-      "ExternalUrl": "https://www.independent.co.uk/sport/football/xabi-alonso-wesley-fofana-chelsea-fans-boos-b3094785.html",
-      "PublishedDateTime": "2026-12-01T16:22:15Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iE4vP.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "FAA contractor at center of nationwide airport chaos reveals what triggered mass flight grounding",
-      "Abstract": "The cause of the rare nationwide ground stop that impacted more than one million flyers on November 13 has allegedly been discovered.",
-      "Url": "https://www.dailymail.com/sciencetech/article-16336047/faa-nationwide-ground-stop-cause.html",
-      "ArticleUrl": "https://www.dailymail.com/sciencetech/article-16336047/faa-nationwide-ground-stop-cause.html",
-      "ExternalUrl": "https://www.dailymail.com/sciencetech/article-16336047/faa-nationwide-ground-stop-cause.html",
-      "PublishedDateTime": "2026-12-01T14:49:07Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iCLC6.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "'Heroes of the Storm' interview — Blizzard's MOBA is well and truly back",
-      "Abstract": "Today, Blizzard announced that classic PC MOBA Heroes of the Storm is getting a dedicated team. I interviewed the dev team to get hints on the future.",
-      "Url": "https://www.windowscentral.com/gaming/blizzard/heroes-of-the-storm-interview-hots-is-well-and-truly-back",
-      "ArticleUrl": "https://www.windowscentral.com/gaming/blizzard/heroes-of-the-storm-interview-hots-is-well-and-truly-back",
-      "ExternalUrl": "https://www.windowscentral.com/gaming/blizzard/heroes-of-the-storm-interview-hots-is-well-and-truly-back",
-      "PublishedDateTime": "2026-12-01T14:00:00Z",
-      "Provider": {
-        "Name": "Windows Central",
-        "DisplayName": "Windows Central"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iE2bb.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iBTsD.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
