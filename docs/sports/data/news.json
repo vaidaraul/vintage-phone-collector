@@ -1,120 +1,120 @@
 {
-  "Updated": "2026-12-02T14:03:26.696Z",
+  "Updated": "2026-12-03T16:46:56.563Z",
   "Value": [
     {
-      "Title": "Exclusive: David Beckham on football, fashion and eating like a local in Qatar",
-      "Abstract": "In an exclusive interview with Euronews, the former England captain shares his favourite places in Qatar, reflects on two very different World Cups and discusses his love of fashion and Formula 1. View on euronews",
-      "Url": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "ArticleUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "ExternalUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "PublishedDateTime": "2026-12-02T13:59:57Z",
+      "Title": "Hastings MP calls for better football facilities for young players",
+      "Abstract": "MP Helena Dollimore has teamed up with Hastings United and local football teams to call for all-weather football pitches.",
+      "Url": "https://www.sussexexpress.co.uk/news/people/hastings-mp-calls-for-better-football-facilities-for-young-players-9387543",
+      "ArticleUrl": "https://www.sussexexpress.co.uk/news/people/hastings-mp-calls-for-better-football-facilities-for-young-players-9387543",
+      "ExternalUrl": "https://www.sussexexpress.co.uk/news/people/hastings-mp-calls-for-better-football-facilities-for-young-players-9387543",
+      "PublishedDateTime": "2026-12-02T11:10:42Z",
+      "Provider": {
+        "Name": "SussexWorld",
+        "DisplayName": "SussexWorld"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHQJq.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Italy bids farewell to tennis legend Nicola Pietrangeli",
+      "Abstract": "Italy pays tribute to Nicola Pietrangeli with a public viewing and a private funeral attended by figures from sport, politics and entertainment. View on euronews",
+      "Url": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "PublishedDateTime": "2025-12-03T15:09:19Z",
+      "Provider": {
+        "Name": "Euronews (English)",
+        "DisplayName": "Euronews (English)"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RDIcb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Italy bids farewell to tennis legend Nicola Pietrangeli",
+      "Abstract": "Italy pays tribute to Nicola Pietrangeli with a public viewing and a private funeral attended by figures from sport, politics and entertainment. View on euronews",
+      "Url": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_news&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_news&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_news&utm_medium=referral",
+      "PublishedDateTime": "2025-12-03T15:09:19Z",
+      "Provider": {
+        "Name": "Euronews (English)",
+        "DisplayName": "Euronews (English)"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RDIcb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Liverpool’s £125m man Bradley Barcola delivers when it matters most as Reds close gap on Arsenal",
+      "Abstract": "Bradley Barcola scored his first Premier League goal for Liverpool and it’s a stoppage-time winner against Sunderland, securing a dramatic 2-1 victory at Anfield on Wednesday night.",
+      "Url": "https://www.yardbarker.com/soccer/articles/liverpools_125m_man_bradley_barcola_delivers_when_it_matters_most_as_reds_close_gap_on_arsenal/s1_15953_44655993",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/liverpools_125m_man_bradley_barcola_delivers_when_it_matters_most_as_reds_close_gap_on_arsenal/s1_15953_44655993",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/liverpools_125m_man_bradley_barcola_delivers_when_it_matters_most_as_reds_close_gap_on_arsenal/s1_15953_44655993",
+      "PublishedDateTime": "2026-12-03T15:58:52Z",
+      "Provider": {
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNaJj.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Italy bids farewell to tennis legend Nicola Pietrangeli",
+      "Abstract": "Italy pays tribute to Nicola Pietrangeli with a public viewing and a private funeral attended by figures from sport, politics and entertainment. View on euronews",
+      "Url": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "PublishedDateTime": "2025-12-03T15:09:19Z",
       "Provider": {
         "Name": "Euronews",
         "DisplayName": "Euronews"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iBTsD.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Exclusive: David Beckham on football, fashion and eating like a local in Qatar",
-      "Abstract": "In an exclusive interview with Euronews, the former England captain shares his favourite places in Qatar, reflects on two very different World Cups and discusses his love of fashion and Formula 1. View on euronews",
-      "Url": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "ArticleUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "ExternalUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "PublishedDateTime": "2026-12-02T13:59:57Z",
-      "Provider": {
-        "Name": "Euronews (English)",
-        "DisplayName": "Euronews (English)"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iBTsD.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Football stars lead emotional tributes to Doncaster mum killed in road crash",
-      "Abstract": "Tributes have begun pouring in for the former Doncaster pub landlady after the crash",
-      "Url": "https://www.doncasterfreepress.co.uk/news/football-stars-lead-emotional-tributes-to-doncaster-mum-killed-in-road-crash-9384366",
-      "ArticleUrl": "https://www.doncasterfreepress.co.uk/news/football-stars-lead-emotional-tributes-to-doncaster-mum-killed-in-road-crash-9384366",
-      "ExternalUrl": "https://www.doncasterfreepress.co.uk/news/football-stars-lead-emotional-tributes-to-doncaster-mum-killed-in-road-crash-9384366",
-      "PublishedDateTime": "2026-12-02T13:57:05Z",
-      "Provider": {
-        "Name": "Doncaster Free Press",
-        "DisplayName": "Doncaster Free Press"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iI2ls.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Exclusive: David Beckham on football, fashion and eating like a local in Qatar",
-      "Abstract": "In an exclusive interview with Euronews, the former England captain shares his favourite places in Qatar, reflects on two very different World Cups and discusses his love of fashion and Formula 1. View on euronews",
-      "Url": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "ArticleUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "ExternalUrl": "https://www.euronews.com/2026/12/01/david-beckham-shares-his-favourite-places-to-eat-in-qatar-and-chats-football-and-fashion?utm_source=microsoft&utm_campaign=feeds_travel&utm_medium=referral",
-      "PublishedDateTime": "2026-12-02T13:59:57Z",
-      "Provider": {
-        "Name": "Euronews (English)",
-        "DisplayName": "Euronews (English)"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iBTsD.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "WTA star leaves Austrian tennis chief ‘very unhappy’ after ‘still Russian’ comment",
-      "Abstract": "“I am also personally very unhappy about Potapova’s candidacy in St. Petersburg.\"",
-      "Url": "https://www.tennis365.com/tennis-news/wta-star-leaves-austrian-tennis-chief-very-unhappy-after-still-russian-comment",
-      "ArticleUrl": "https://www.tennis365.com/tennis-news/wta-star-leaves-austrian-tennis-chief-very-unhappy-after-still-russian-comment",
-      "ExternalUrl": "https://www.tennis365.com/tennis-news/wta-star-leaves-austrian-tennis-chief-very-unhappy-after-still-russian-comment",
-      "PublishedDateTime": "2026-12-01T17:30:55Z",
-      "Provider": {
-        "Name": "Tennis365",
-        "DisplayName": "Tennis365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDGPB.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RDIcb.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -127,44 +127,69 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Fans and players clash at EFL match",
-      "Abstract": "A 10-year-old boy was removed from a League Two match after reports a player was racially abused - with fans and players clashing after the whistle.",
-      "Url": "https://news.sky.com/story/boy-10-removed-from-stadium-after-reported-racial-abuse-as-fans-and-players-clash-13619018",
-      "ArticleUrl": "https://news.sky.com/story/boy-10-removed-from-stadium-after-reported-racial-abuse-as-fans-and-players-clash-13619018",
-      "ExternalUrl": "https://news.sky.com/story/boy-10-removed-from-stadium-after-reported-racial-abuse-as-fans-and-players-clash-13619018",
-      "PublishedDateTime": "2026-12-02T13:37:00Z",
+      "Title": "Italy bids farewell to tennis legend Nicola Pietrangeli",
+      "Abstract": "Italy pays tribute to Nicola Pietrangeli with a public viewing and a private funeral attended by figures from sport, politics and entertainment. View on euronews",
+      "Url": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "PublishedDateTime": "2025-12-03T15:09:19Z",
       "Provider": {
-        "Name": "Sky News",
-        "DisplayName": "Sky News"
+        "Name": "Euronews (English)",
+        "DisplayName": "Euronews (English)"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHxse.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RDIcb.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Premier League"
+        "Tennis"
       ],
-      "Sport": "Premier League",
+      "Sport": "Tennis",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Football is hard - Alex Miller’s Sheffield Wednesday column",
-      "Abstract": "Sheffield Wednesday are in a battle, but it was always going to be this way, writes Alex Miller.",
-      "Url": "https://www.thestar.co.uk/sport/football/sheffield-wednesday/sheffield-wednesday-oxford-united-9387966",
-      "ArticleUrl": "https://www.thestar.co.uk/sport/football/sheffield-wednesday/sheffield-wednesday-oxford-united-9387966",
-      "ExternalUrl": "https://www.thestar.co.uk/sport/football/sheffield-wednesday/sheffield-wednesday-oxford-united-9387966",
-      "PublishedDateTime": "2026-12-02T13:49:28Z",
+      "Title": "Italy bids farewell to tennis legend Nicola Pietrangeli",
+      "Abstract": "Italy pays tribute to Nicola Pietrangeli with a public viewing and a private funeral attended by figures from sport, politics and entertainment. View on euronews",
+      "Url": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_news&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_news&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_news&utm_medium=referral",
+      "PublishedDateTime": "2025-12-03T15:09:19Z",
       "Provider": {
-        "Name": "Sheffield Star",
-        "DisplayName": "Sheffield Star"
+        "Name": "Euronews",
+        "DisplayName": "Euronews"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHNDc.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RDIcb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Soccer-Clubs in Germany's top two divisions back 50+1 ownership rule, says Bundesliga",
+      "Abstract": "BERLIN, Dec 3 (Reuters) - The clubs in Germany's top two divisions have overwhelmingly voted in favour of maintaining the Bundesliga's 50+1 ownership rule that blocks major investors from taking over control of teams, the Bundesliga Group said on Thursday. The clubs were meeting to discuss how to iron out differences with teams that have an exemption to the rule such as Volkswagen-owned VfL",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2iNGYA",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iNGYA",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iNGYA",
+      "PublishedDateTime": "2026-12-03T15:48:54Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNkEh.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -177,19 +202,69 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Fantasy football forward tips: tier-by-tier guide for Matchday 14",
-      "Abstract": "From must-starts to players to avoid in the fourteenth round of fixtures: here is the complete guide for your attack",
-      "Url": "https://www.gazzetta.it/en/football/fantanews/advice-fantasy-football/striker-tips/02-12-2026/fantasy-football-forwards-2026-27-tier-by-tier-guide-for-matchday-14.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/fantanews/advice-fantasy-football/striker-tips/02-12-2026/fantasy-football-forwards-2026-27-tier-by-tier-guide-for-matchday-14.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/fantanews/advice-fantasy-football/striker-tips/02-12-2026/fantasy-football-forwards-2026-27-tier-by-tier-guide-for-matchday-14.shtml",
-      "PublishedDateTime": "2026-12-02T13:33:06Z",
+      "Title": "Italy bids farewell to tennis legend Nicola Pietrangeli",
+      "Abstract": "Italy pays tribute to Nicola Pietrangeli with a public viewing and a private funeral attended by figures from sport, politics and entertainment. View on euronews",
+      "Url": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2025/12/03/italy-bids-farewell-to-tennis-legend-nicola-pietrangeli?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "PublishedDateTime": "2025-12-03T15:09:19Z",
       "Provider": {
-        "Name": "La Gazzetta dello Sport EN",
-        "DisplayName": "La Gazzetta dello Sport EN"
+        "Name": "Euronews",
+        "DisplayName": "Euronews"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHZGa.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RDIcb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "An NBA Star Built The Ultimate Mercedes 600 SEC",
+      "Abstract": "Kristaps Porzingis wanted a red Mercedes coupe with a rare Koenig widebody kit. When nobody could find one, he had it built.",
+      "Url": "https://www.motor1.com/news/817527/mercedes-sec-koenig-v12-nba/",
+      "ArticleUrl": "https://www.motor1.com/news/817527/mercedes-sec-koenig-v12-nba/",
+      "ExternalUrl": "https://www.motor1.com/news/817527/mercedes-sec-koenig-v12-nba/",
+      "PublishedDateTime": "2026-12-02T15:00:00Z",
+      "Provider": {
+        "Name": "motor1.com",
+        "DisplayName": "motor1.com"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNkBJ.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Chris Davies reveals what referee said about James Beadle red card after Birmingham City appeal",
+      "Abstract": "Birmingham City's appeal against James Beadle's red card has been rejected by the Football Association",
+      "Url": "https://www.birminghammail.co.uk/sport/football/football-news/chris-davies-reveals-what-referee-35006332",
+      "ArticleUrl": "https://www.birminghammail.co.uk/sport/football/football-news/chris-davies-reveals-what-referee-35006332",
+      "ExternalUrl": "https://www.birminghammail.co.uk/sport/football/football-news/chris-davies-reveals-what-referee-35006332",
+      "PublishedDateTime": "2026-12-03T16:30:00Z",
+      "Provider": {
+        "Name": "Birmingham Live",
+        "DisplayName": "Birmingham Live"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iyUvZ.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -202,44 +277,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Jake Paul urges Donald Trump to block Dana White-backed boxing bill",
-      "Abstract": "The sport’s biggest crossover draw is publicly asking the US president to block a bipartisan reform package, warning that its new UFC-style league framework could cap fighters at 18 per cent of revenue.",
-      "Url": "https://lentedesportiva.com/jake-paul-urges-donald-trump-to-block-dana-white-backed-boxing-bill/?utm_source=msn&utm_medium=syndication",
-      "ArticleUrl": "https://lentedesportiva.com/jake-paul-urges-donald-trump-to-block-dana-white-backed-boxing-bill/?utm_source=msn&utm_medium=syndication",
-      "ExternalUrl": "https://lentedesportiva.com/jake-paul-urges-donald-trump-to-block-dana-white-backed-boxing-bill/?utm_source=msn&utm_medium=syndication",
-      "PublishedDateTime": "2026-12-02T13:20:00Z",
+      "Title": "Simeone has still never beaten Barcelona in La Liga at Camp Nou aftter 15 years",
+      "Abstract": "Diego Simeone’s Atlético Madrid lost 2-1 at Camp Nou on Wednesday, stretching his La Liga record at the ground to 17 matches without a win in 15 years in charge, seven months after he had led the same side to a Champions League first-leg win at the same stadium.",
+      "Url": "https://lentedesportiva.com/simeone-has-still-never-beaten-barcelona-in-la-liga-at-camp-nou-aftter-15-years/?utm_source=msn&utm_medium=syndication",
+      "ArticleUrl": "https://lentedesportiva.com/simeone-has-still-never-beaten-barcelona-in-la-liga-at-camp-nou-aftter-15-years/?utm_source=msn&utm_medium=syndication",
+      "ExternalUrl": "https://lentedesportiva.com/simeone-has-still-never-beaten-barcelona-in-la-liga-at-camp-nou-aftter-15-years/?utm_source=msn&utm_medium=syndication",
+      "PublishedDateTime": "2026-12-03T16:00:00Z",
       "Provider": {
         "Name": "Lente Desportiva",
         "DisplayName": "Lente Desportiva"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iI7bO.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Boxing"
-      ],
-      "Sport": "Boxing",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Liverpool at centre of another Premier League U-turn after Howard Webb made to justify call",
-      "Abstract": "Manchester United defender Leny Yoro was sent off in his side's 4-0 defeat at Liverpool only for the red card to be controversially overturned by the FA",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-man-utd-premier-league-34998703",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-man-utd-premier-league-34998703",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-man-utd-premier-league-34998703",
-      "PublishedDateTime": "2026-12-02T12:20:44Z",
-      "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHHDl.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNzrz.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -252,119 +302,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Liverpool give Slot two more matches as Ederson, Semenyo January transfer updates emerge",
-      "Abstract": "Arne Slot's job is reportedly 'still on the line' at Anfield with Liverpool giving him the next two matches against Sunderland and Leeds to impress.",
-      "Url": "https://www.football365.com/news/liverpool-give-slot-two-matches-january-transfer-updates-ederson-semenyo",
-      "ArticleUrl": "https://www.football365.com/news/liverpool-give-slot-two-matches-january-transfer-updates-ederson-semenyo",
-      "ExternalUrl": "https://www.football365.com/news/liverpool-give-slot-two-matches-january-transfer-updates-ederson-semenyo",
-      "PublishedDateTime": "2025-12-02T08:25:32Z",
+      "Title": "Travis Kelce risks NFL punishment as he takes aim at referees over Chiefs controversy",
+      "Abstract": "The Kansas City Chiefs' defeat to the Buffalo Bills on Thanksgiving drew controversy over a divisive late call, which saw a Rashee Rice catch ruled incomplete in the fourth quarter.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16339377/travis-kelce-chiefs-nfl-referee-controversy.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16339377/travis-kelce-chiefs-nfl-referee-controversy.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16339377/travis-kelce-chiefs-nfl-referee-controversy.html",
+      "PublishedDateTime": "2026-12-03T16:09:18Z",
       "Provider": {
-        "Name": "Football365",
-        "DisplayName": "Football365"
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Q6Si7.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Manchester’s historic Campfield market halls to host indoor Christmas markets this December",
-      "Abstract": "Manchester's historic Campfield market halls are set to host their first ever Christmas markets this December, following a successful first year that has seen more than £1 million spent with independent traders and makers.",
-      "Url": "https://www.manchesterworld.uk/your-world/manchesters-historic-campfield-market-halls-to-host-indoor-christmas-markets-this-december-9387732",
-      "ArticleUrl": "https://www.manchesterworld.uk/your-world/manchesters-historic-campfield-market-halls-to-host-indoor-christmas-markets-this-december-9387732",
-      "ExternalUrl": "https://www.manchesterworld.uk/your-world/manchesters-historic-campfield-market-halls-to-host-indoor-christmas-markets-this-december-9387732",
-      "PublishedDateTime": "2026-12-02T13:17:12Z",
-      "Provider": {
-        "Name": "ManchesterWorld",
-        "DisplayName": "ManchesterWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iIe3s.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Hawick make history by becoming first Borders national league rugby club to appoint female president",
-      "Abstract": "Hawick have made history by becoming the first of the Borders’ seven national league rugby clubs to appoint a female president.",
-      "Url": "https://www.thesouthernreporter.co.uk/sport/rugby-union/hawick-make-history-by-becoming-first-borders-national-league-rugby-club-to-appoint-female-president-9387273",
-      "ArticleUrl": "https://www.thesouthernreporter.co.uk/sport/rugby-union/hawick-make-history-by-becoming-first-borders-national-league-rugby-club-to-appoint-female-president-9387273",
-      "ExternalUrl": "https://www.thesouthernreporter.co.uk/sport/rugby-union/hawick-make-history-by-becoming-first-borders-national-league-rugby-club-to-appoint-female-president-9387273",
-      "PublishedDateTime": "2026-12-02T10:10:44Z",
-      "Provider": {
-        "Name": "The Southern Reporter",
-        "DisplayName": "The Southern Reporter"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iGIbC.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Rugby"
-      ],
-      "Sport": "Rugby",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "‘You felt 10 foot high’ - Legend Roy Coyle forever ‘the master’ for player-turned-boss Stephen Baxter",
-      "Abstract": "The great and good within our Irish League football family will gather this afternoon at Belfast’s Knock Methodist Church to honour Roy Coyle – a final goodbye to a towering figure when decades of sporting dominance will be celebrated over those few emotional afternoon hours.",
-      "Url": "https://www.newsletter.co.uk/sport/football/northern-ireland/you-felt-10-foot-high-legend-roy-coyle-forever-the-master-for-irish-league-player-turned-boss-stephen-baxter-9381301",
-      "ArticleUrl": "https://www.newsletter.co.uk/sport/football/northern-ireland/you-felt-10-foot-high-legend-roy-coyle-forever-the-master-for-irish-league-player-turned-boss-stephen-baxter-9381301",
-      "ExternalUrl": "https://www.newsletter.co.uk/sport/football/northern-ireland/you-felt-10-foot-high-legend-roy-coyle-forever-the-master-for-irish-league-player-turned-boss-stephen-baxter-9381301",
-      "PublishedDateTime": "2026-12-02T13:16:34Z",
-      "Provider": {
-        "Name": "News Letter",
-        "DisplayName": "News Letter"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iAZvO.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Another Copa América in the US proves world soccer’s priority is money, not growth",
-      "Abstract": "When some South American national team captain lifts the Copa América trophy in the summer of 2028, he will probably do so in a leviathan NFL stadium. Same as when the bulky silver cup was hoisted aloft in 2024 and in 2016. It defies the imagination that it won’t somehow be Lionel Messi doing so, even though he will be 41 by then, has recently retired from Argentina duty, and his lawyers are sending cease-and-desist letters to the federation for...",
-      "Url": "https://www.theguardian.com/football/2026/dec/02/another-copa-america-in-the-us-proves-world-soccers-priority-is-money-not-growth",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/02/another-copa-america-in-the-us-proves-world-soccers-priority-is-money-not-growth",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/02/another-copa-america-in-the-us-proves-world-soccers-priority-is-money-not-growth",
-      "PublishedDateTime": "2026-12-02T13:25:14Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iI7aZ.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNHfh.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -377,44 +327,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Tennis match ends in chaos as screaming star squares up to opponent on court",
-      "Abstract": "A row broke out at an ATP tennis tournament when one winning player started screaming.",
-      "Url": "https://www.express.co.uk/sport/tennis/2270974/tennis-match-chaos-screaming-row-samir-hamza-reguig-2270974",
-      "ArticleUrl": "https://www.express.co.uk/sport/tennis/2270974/tennis-match-chaos-screaming-row-samir-hamza-reguig-2270974",
-      "ExternalUrl": "https://www.express.co.uk/sport/tennis/2270974/tennis-match-chaos-screaming-row-samir-hamza-reguig-2270974",
-      "PublishedDateTime": "2026-12-02T10:13:00Z",
+      "Title": "Revealed: Man United face staggering '£350m loss of revenue' if relegated from the Premier League",
+      "Abstract": "Maguire, the host of the podcast The Price of Football, has estimated that Man United would face a revenue loss of between £300million to £350million if they fail to beat the drop.",
+      "Url": "https://www.dailymail.com/sport/football/article-16342353/Man-United-face-staggering-350m-loss-revenue-relegated-Premier-League.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16342353/Man-United-face-staggering-350m-loss-revenue-relegated-Premier-League.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16342353/Man-United-face-staggering-350m-loss-revenue-relegated-Premier-League.html",
+      "PublishedDateTime": "2026-12-03T15:08:17Z",
       "Provider": {
-        "Name": "Daily Express",
-        "DisplayName": "Daily Express"
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHbKW.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "All the London events to be hit by two Tube strikes before Christmas",
-      "Abstract": "Tube strikes: All the London events to be hit by two 24-hour walkouts just before Christmas - Premier League games, Christmas shopping, and festive concerts are all set to be disrupted by the walkouts",
-      "Url": "https://www.standard.co.uk/news/london/tube-strike-london-christmas-travel-events-b1307369.html",
-      "ArticleUrl": "https://www.standard.co.uk/news/london/tube-strike-london-christmas-travel-events-b1307369.html",
-      "ExternalUrl": "https://www.standard.co.uk/news/london/tube-strike-london-christmas-travel-events-b1307369.html",
-      "PublishedDateTime": "2026-12-02T13:31:05Z",
-      "Provider": {
-        "Name": "Evening Standard",
-        "DisplayName": "Evening Standard"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHvv2.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNx6Z.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -427,19 +352,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Recommended fantasy football defenders: tier breakdown for matchday 14",
-      "Abstract": "From top picks to players to avoid in the fourteenth round of the league: here is the complete guide for defence",
-      "Url": "https://www.gazzetta.it/en/football/fantanews/advice-fantasy-football/defenders-tips/02-12-2026/fantasy-football-defenders-2026-27-tier-breakdown-for-matchday-14.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/fantanews/advice-fantasy-football/defenders-tips/02-12-2026/fantasy-football-defenders-2026-27-tier-breakdown-for-matchday-14.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/fantanews/advice-fantasy-football/defenders-tips/02-12-2026/fantasy-football-defenders-2026-27-tier-breakdown-for-matchday-14.shtml",
-      "PublishedDateTime": "2026-12-02T13:32:48Z",
+      "Title": "'I sold drugs after losing football dream but found purpose with homeless players'",
+      "Abstract": "When Yacine Djalti didn't make it at Liverpool FC, his life spiralled. After spending time in prison, a homeless football team helped him see he still has everything to play for",
+      "Url": "https://www.mirror.co.uk/news/uk-news/i-sold-drugs-after-losing-37936897",
+      "ArticleUrl": "https://www.mirror.co.uk/news/uk-news/i-sold-drugs-after-losing-37936897",
+      "ExternalUrl": "https://www.mirror.co.uk/news/uk-news/i-sold-drugs-after-losing-37936897",
+      "PublishedDateTime": "2026-12-03T15:21:11Z",
       "Provider": {
-        "Name": "La Gazzetta dello Sport EN",
-        "DisplayName": "La Gazzetta dello Sport EN"
+        "Name": "Mirror",
+        "DisplayName": "Mirror"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ifeqe.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNBzM.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -452,103 +377,78 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "What’s wrong with Josh Allen, and can the Bills fix it?",
-      "Abstract": "By most measures, the Buffalo Bills are in great shape. Their 10-1 record is the AFC’s best, and only the NFC’s San Francisco 49ers can match them in that department. James Cook is one of the NFL’s most productive running backs. The receiver group, led by Khalil Shakir, is good enough, if not truly transcendent. The defense under first-year coordinator Jim Leonhard has shown significant improvement in the second half of the season, jumping from...",
-      "Url": "https://www.theguardian.com/sport/2026/dec/02/josh-allen-buffalo-bills-nfl",
-      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/02/josh-allen-buffalo-bills-nfl",
-      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/02/josh-allen-buffalo-bills-nfl",
-      "PublishedDateTime": "2026-12-02T09:30:27Z",
+      "Title": "Micah Richards talks up Liverpool as potential title challengers – if they can put together sequence of wins",
+      "Abstract": "Micah Richards has claimed that Liverpool could be capable of challenging for the Premier League title this season if they can put together a sequence of wins to close in on leaders Arsenal.",
+      "Url": "https://www.yardbarker.com/soccer/articles/micah_richards_talks_up_liverpool_as_potential_title_challengers_if_they_can_put_together_sequence_of_wins/s1_15959_44657255",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/micah_richards_talks_up_liverpool_as_potential_title_challengers_if_they_can_put_together_sequence_of_wins/s1_15959_44657255",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/micah_richards_talks_up_liverpool_as_potential_title_challengers_if_they_can_put_together_sequence_of_wins/s1_15959_44657255",
+      "PublishedDateTime": "2026-12-03T16:00:12Z",
+      "Provider": {
+        "Name": "Empire of the Kop",
+        "DisplayName": "Empire of the Kop"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNEwr.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Football team made up of bereaved fathers and founded by Midlothian man seeks to keep children’s memories alive",
+      "Abstract": "A new documentary, Forever Loved, is set to stream on BBC Scotland's A View From the Terrace on Friday, December 4, at 10.30pm.",
+      "Url": "https://www.edinburghnews.scotsman.com/news/scottish-football-team-bereaved-fathers-keeps-memories-children-alive-9435575",
+      "ArticleUrl": "https://www.edinburghnews.scotsman.com/news/scottish-football-team-bereaved-fathers-keeps-memories-children-alive-9435575",
+      "ExternalUrl": "https://www.edinburghnews.scotsman.com/news/scottish-football-team-bereaved-fathers-keeps-memories-children-alive-9435575",
+      "PublishedDateTime": "2026-12-03T15:44:27Z",
+      "Provider": {
+        "Name": "Edinburgh Evening News",
+        "DisplayName": "Edinburgh Evening News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNrWM.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash",
+      "Abstract": "The last time Wolverine and Deadpool were seen together they were fighting the Time Ripper on Earth-10005. On Saturday they will be backing rivals in our part of the multiverse, when Norwich face Wrexham in the equally significant battle for a Championship playoff spot. On Wednesday night the Canaries confirmed that Hugh Jackman, who plays the claw-wielding X Man, is on the verge of taking an ownership stake, a few days before Ryan Reynolds –...",
+      "Url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+      "PublishedDateTime": "2026-12-03T14:43:43Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2c9Vxp.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNyLh.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "NFL"
+        "football"
       ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Everything Taylor Fritz and Jessica Pegula said after winning their first World Team Tennis Matches",
-      "Abstract": "The season continues for Fritz and Pegula...",
-      "Url": "https://www.tennis365.com/tennis-news/taylor-fritz-jessica-pegula-world-team-tennis",
-      "ArticleUrl": "https://www.tennis365.com/tennis-news/taylor-fritz-jessica-pegula-world-team-tennis",
-      "ExternalUrl": "https://www.tennis365.com/tennis-news/taylor-fritz-jessica-pegula-world-team-tennis",
-      "PublishedDateTime": "2026-12-02T11:32:37Z",
-      "Provider": {
-        "Name": "Tennis365",
-        "DisplayName": "Tennis365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iI6q5.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Inside Andy and Kim Murray’s 5-star Stirlingshire hotel – with its own loch, turret and Wimbledon-inspired tennis courts",
-      "Abstract": "A Victorian country house, a loch-side sauna and a tennis court in Wimbledon colours make Cromlix a Scottish escape with plenty of character",
-      "Url": "https://www.countryliving.com/uk/travel-ideas/a74585139/inside-andy-murrays-5-starstirlingshire-hotel/",
-      "ArticleUrl": "https://www.countryliving.com/uk/travel-ideas/a74585139/inside-andy-murrays-5-starstirlingshire-hotel/",
-      "ExternalUrl": "https://www.countryliving.com/uk/travel-ideas/a74585139/inside-andy-murrays-5-starstirlingshire-hotel/",
-      "PublishedDateTime": "2026-12-02T12:09:34Z",
-      "Provider": {
-        "Name": "Country Living UK",
-        "DisplayName": "Country Living UK"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHd6y.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Barcelona vs Atletico Madrid: Classic match - Diego Godin header seals La Liga title in 1-1 Nou Camp draw",
-      "Abstract": "Relive the unforgettable tension of May 2014, when Atletico Madrid overcame two devastating early injuries to claim a 1-1 draw at the Nou Camp and win La Liga for the first time since 1996. Diego Godin's towering header cancelled out Alexis Sanchez's brilliant opener, shattering the Barcelona-Real Madrid duopoly in Spanish football.",
-      "Url": "https://www.goal.com/en-gb/lists/barcelona-atletico-madrid-classic-match-godin-header-la-liga-title/blta8fcdf416776922b?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/lists/barcelona-atletico-madrid-classic-match-godin-header-la-liga-title/blta8fcdf416776922b?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/lists/barcelona-atletico-madrid-classic-match-godin-header-la-liga-title/blta8fcdf416776922b?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-12-02T11:58:27Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iHpzQ.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
+      "Sport": "football",
       "TagEvaluationGroups": []
     }
   ]
