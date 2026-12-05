@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-04T18:16:25.184Z",
+  "Updated": "2026-12-05T01:13:49.987Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -205,16 +205,16 @@
           "id": "401882786",
           "name": "Espanyol at Alavés",
           "date": "2026-12-04T20:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 4th at 3:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Full Time",
+          "detail": "FT",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Alavés",
             "short": "Alavés",
             "abbreviation": "ALA",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -222,7 +222,7 @@
             "short": "Espanyol",
             "abbreviation": "ESP",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "Mendizorrotza"
@@ -1011,16 +1011,16 @@
           "id": "401909450",
           "name": "Philadelphia 76ers at Atlanta Hawks",
           "date": "2026-12-05T00:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 4th at 7:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "1.5 - 2nd Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Atlanta Hawks",
             "short": "Hawks",
             "abbreviation": "ATL",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-            "score": "0",
+            "score": "51",
             "winner": false
           },
           "away": {
@@ -1028,7 +1028,7 @@
             "short": "76ers",
             "abbreviation": "PHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-            "score": "0",
+            "score": "59",
             "winner": false
           },
           "venue": "State Farm Arena"
@@ -1499,16 +1499,16 @@
           "id": "401892855",
           "name": "San Jose Sharks at New York Islanders",
           "date": "2026-12-05T00:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 4th at 7:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "15:36 - 2nd Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "New York Islanders",
             "short": "Islanders",
             "abbreviation": "NYI",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1525,9 +1525,9 @@
           "id": "401892856",
           "name": "Chicago Blackhawks at St. Louis Blues",
           "date": "2026-12-05T01:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 4th at 8:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "16:41 - 1st Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "St. Louis Blues",
