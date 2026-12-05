@@ -1,20 +1,45 @@
 {
-  "Updated": "2026-12-05T09:33:48.800Z",
+  "Updated": "2026-12-05T18:38:44.995Z",
   "Value": [
     {
-      "Title": "Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live",
-      "Abstract": "Join Dominic Booth for news and discussion before Saturday’s matches in the Premier League and beyond",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live",
-      "PublishedDateTime": "2026-12-05T09:25:00Z",
+      "Title": "Sergej Jakirovic reveals Hull City Christmas party plan after Bournemouth win",
+      "Abstract": "The Tigers claimed a third win in their past four Premier League games",
+      "Url": "https://www.hulldailymail.co.uk/sport/football/football-news/sergej-jakirovic-reveals-hull-city-11266902",
+      "ArticleUrl": "https://www.hulldailymail.co.uk/sport/football/football-news/sergej-jakirovic-reveals-hull-city-11266902",
+      "ExternalUrl": "https://www.hulldailymail.co.uk/sport/football/football-news/sergej-jakirovic-reveals-hull-city-11266902",
+      "PublishedDateTime": "2026-12-05T18:26:51Z",
+      "Provider": {
+        "Name": "Hull Live",
+        "DisplayName": "Hull Live"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVQ6c.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Brentford v Manchester City: Premier League – live",
+      "Abstract": "Minute-by-minute updates: The Premier League action continues thick and fast as a confident Bees outfit take on Enzo Maresca’s side. Join Scott Murray",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+      "PublishedDateTime": "2026-12-05T18:30:00Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUM9w.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVL9z.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -27,37 +52,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "'As if dreaming awake!' - Pep Guardiola recalls 1986 ball boy days and traces Barcelona's magical chain from Cruyff to Gundogan",
-      "Abstract": "Pep Guardiola has reflected on how Johan Cruyff's arrival at La Masia transformed his footballing life and shaped Barcelona's enduring identity. He traced a remarkable chain of inspiration from Cruyff and Michael Laudrup through to Andres Iniesta and Ilkay Gundogan.",
-      "Url": "https://www.goal.com/en-gb/news/pep-guardiola-cruyffisme-barcelona-la-masia-dream-team/bltf39c4ed89a0d7601?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/pep-guardiola-cruyffisme-barcelona-la-masia-dream-team/bltf39c4ed89a0d7601?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/pep-guardiola-cruyffisme-barcelona-la-masia-dream-team/bltf39c4ed89a0d7601?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-12-05T09:12:27Z",
+      "Title": "Pochettino gets perfect winning response to chaotic day after Man Utd protests",
+      "Abstract": "Manchester United have won their first Premier League match since August and just their third of the entire season against Coventry following a chaotic day",
+      "Url": "https://www.dailystar.co.uk/sport/football/breaking-manchester-united-coventry-pochettino-37948655",
+      "ArticleUrl": "https://www.dailystar.co.uk/sport/football/breaking-manchester-united-coventry-pochettino-37948655",
+      "ExternalUrl": "https://www.dailystar.co.uk/sport/football/breaking-manchester-united-coventry-pochettino-37948655",
+      "PublishedDateTime": "2026-12-05T18:32:36Z",
       "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Liverpool star Ryan Gravenberch reaches decision on joining Chelsea and chance of transfer revealed",
-      "Abstract": "Liverpool midfielder Ryan Gravenberch has reportedly decided whether he wants to join Premier League rivals Chelsea.",
-      "Url": "https://www.football365.com/news/liverpool-star-ryan-gravenberch-reaches-decision-joining-chelsea",
-      "ArticleUrl": "https://www.football365.com/news/liverpool-star-ryan-gravenberch-reaches-decision-joining-chelsea",
-      "ExternalUrl": "https://www.football365.com/news/liverpool-star-ryan-gravenberch-reaches-decision-joining-chelsea",
-      "PublishedDateTime": "2026-12-05T08:24:06Z",
-      "Provider": {
-        "Name": "Football365",
-        "DisplayName": "Football365"
+        "Name": "Daily Star",
+        "DisplayName": "Daily Star"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iMV58.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVADt.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -70,19 +77,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Liverpool line-ups vs Chelsea as Milos Kerkez and Victor Munoz decisions made",
-      "Abstract": "Liverpool take on Chelsea on Saturday lunchtime's early Premier League clash",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-fc-team-xi-chelsea-35012961",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-fc-team-xi-chelsea-35012961",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-fc-team-xi-chelsea-35012961",
-      "PublishedDateTime": "2026-12-05T09:12:42Z",
+      "Title": "Manchester United beat Coventry 3-1 after protest delay; Nottingham Forest v Brighton: football - live",
+      "Abstract": "Get updates from the latest in the saga of Old Trafford and Brighton’s visit to Nottingham Forest",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "PublishedDateTime": "2026-12-05T18:34:00Z",
       "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iT3ss.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW4Y2.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -95,19 +102,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "'I lost myself, my confidence, my happiness and my love for football since Liverpool exit'",
-      "Abstract": "Steven Gerrard's cousin, Bobby Duncan was on the verge of a breakthrough at Jurgen Klopp's Liverpool but has now been without a club for three years",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/i-lost-myself-confidence-happiness-35003803",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/i-lost-myself-confidence-happiness-35003803",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/i-lost-myself-confidence-happiness-35003803",
-      "PublishedDateTime": "2026-12-05T07:00:00Z",
+      "Title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+      "Abstract": "Minute-by-minute report: The Lionesses are poised to book their place in Brazil after a 4-0 first-leg win. Join Sarah Rendell",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+      "PublishedDateTime": "2026-12-05T18:35:00Z",
       "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUaES.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW55s.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -120,69 +127,144 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "St Helens stars unveil Hall of Fame board - at Liverpool pub made famous by Charles Dickens",
-      "Abstract": "A group of rugby league legends united this week for the unveiling of a Hall of Fame plaque - now rehomed in a historic Liverpool pub.",
-      "Url": "https://www.dailymail.com/sport/rugbyleague/article-16344823/Celebrating-rugby-leagues-heritage-St-Helens-stars-unite-unveiling-Hall-Fame-board-Liverpool-pub-famous-Charles-Dickens.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/rugbyleague/article-16344823/Celebrating-rugby-leagues-heritage-St-Helens-stars-unite-unveiling-Hall-Fame-board-Liverpool-pub-famous-Charles-Dickens.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/rugbyleague/article-16344823/Celebrating-rugby-leagues-heritage-St-Helens-stars-unite-unveiling-Hall-Fame-board-Liverpool-pub-famous-Charles-Dickens.html",
-      "PublishedDateTime": "2026-12-05T09:00:49Z",
+      "Title": "Soccer-Man Utd's season hits new low as protest delays kickoff, Chelsea thrash Liverpool",
+      "Abstract": "By Martyn Herman LONDON, Dec 5 (Reuters) - Manchester United's tumultuous season descended into near farce on Saturday as their home Premier League clash with Coventry City kicked off 95 minutes late after protesting fans prevented the players and coaching staff from leaving the training ground. The game eventually started at 4.35 p.m. (1635 GMT) with Matheus Cunha's double giving United a 2-0",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2iWatc",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iWatc",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iWatc",
+      "PublishedDateTime": "2026-12-05T18:31:03Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVIQD.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Brandon Thomas-Asante Brace: The Rise From A Tricky EFL League Two Winger To A Premier League Goalscorer",
+      "Abstract": "",
+      "Url": "https://extratimetalk.com/brandon-thomas-asante-brace-premier-league/",
+      "ArticleUrl": "https://extratimetalk.com/brandon-thomas-asante-brace-premier-league/",
+      "ExternalUrl": "https://extratimetalk.com/brandon-thomas-asante-brace-premier-league/",
+      "PublishedDateTime": "2026-12-05T17:56:47Z",
+      "Provider": {
+        "Name": "ExtraTime Talk",
+        "DisplayName": "ExtraTime Talk"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWfCg.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man Utd face nervy ending against Coventry after fans block team bus",
+      "Abstract": "Man United v Coventry LIVE: Hosts face nervy ending after fans block team bus to delay start on crazy day - The delayed Premier League match finally kicked off at 4:35pm after supporters twice blocked the team bus from leaving Carrington",
+      "Url": "https://www.independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
+      "PublishedDateTime": "2026-12-05T18:14:10Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW7Pk.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+      "Abstract": "11 Erling Haaland (Manchester City) 8 Dominic Calvert-Lewin (Leeds United) 7 Alexander Isak (Liverpool) 6 Harvey Barnes (Newcastle) Thierno Barry (Everton) Evanilson (Bournemouth) Nicolas Jackson (Aston Villa) Oliver McBurnie (Hull) Marcus Tavernier (Bournemouth) 5 Rayan Cherki (Manchester City) João Pedro (Chelsea) Morgan Rogers (Chelsea) Bruno Fernandes (Manchester United) 4 Emmanuel Emegha (Chelsea) Kai Havertz (Arsenal) Pascal Gross...",
+      "Url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+      "PublishedDateTime": "2026-12-05T18:19:59Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iJIw7.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Bill Belichick nearing bombshell return to the NFL as 'multiple teams make contact'",
+      "Abstract": "Belichick is on a $50 million contract with North Carolina, but has a widely-reported $1 million buyout clause should he be offered a tantalizing return to the NFL in the upcoming offseason.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16347543/bill-belichick-nfl-return-unc.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16347543/bill-belichick-nfl-return-unc.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16347543/bill-belichick-nfl-return-unc.html",
+      "PublishedDateTime": "2026-12-05T17:33:58Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iV6OR.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVCT6.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Rugby"
+        "NFL"
       ],
-      "Sport": "Rugby",
+      "Sport": "NFL",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Away the Lads: Is home advantage no longer a thing in the Premier League?",
-      "Abstract": "There were no home wins in the Premier League last Sunday and just two across the weekend's fixtures",
-      "Url": "https://www.fourfourtwo.com/team/away-the-lads-is-home-advantage-no-longer-a-thing-in-the-premier-league",
-      "ArticleUrl": "https://www.fourfourtwo.com/team/away-the-lads-is-home-advantage-no-longer-a-thing-in-the-premier-league",
-      "ExternalUrl": "https://www.fourfourtwo.com/team/away-the-lads-is-home-advantage-no-longer-a-thing-in-the-premier-league",
-      "PublishedDateTime": "2026-12-05T07:00:00Z",
+      "Title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart",
+      "Abstract": "It’s remarkable the difference three days can make. In the fourth minute of added time against Crystal Palace on Wednesday, Xabi Alonso was facing a fourth straight defeat and rumours were swirling that his job was under threat. Barely 65 hours later, his side were striding to a second successive win and are back on the fringes of the Champions League qualification places. It wasn’t just the win that was so impressive; it was the performance....",
+      "Url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
+      "PublishedDateTime": "2026-12-05T17:59:26Z",
       "Provider": {
-        "Name": "FourFourTwo",
-        "DisplayName": "FourFourTwo"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iV1DV.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man Utd XI vs Coventry: Predicted lineup and confirmed team news",
-      "Abstract": "Manchester United XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League today - Bryan Mbeumo and Matheus Cunha pushing to return at Old Trafford",
-      "Url": "https://www.standard.co.uk/sport/football/man-utd-xi-vs-coventry-predicted-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1307553.html",
-      "ArticleUrl": "https://www.standard.co.uk/sport/football/man-utd-xi-vs-coventry-predicted-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1307553.html",
-      "ExternalUrl": "https://www.standard.co.uk/sport/football/man-utd-xi-vs-coventry-predicted-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1307553.html",
-      "PublishedDateTime": "2026-12-05T09:02:04Z",
-      "Provider": {
-        "Name": "Evening Standard",
-        "DisplayName": "Evening Standard"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iz5de.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW2EY.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -195,24 +277,35 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Knicks players' private group chat decision on Donald Trump White House visit revealed",
-      "Abstract": "The New York Knicks will skip the traditional NBA champions’ White House visit, and The Athletic reports the players quietly settled the question in a summer group text long before owner James Dolan announced his acceptance on their behalf.",
-      "Url": "https://lentedesportiva.com/knicks-players-private-group-chat-decision-on-donald-trump-white-house-visit-revealed/?utm_source=msn&utm_medium=syndication",
-      "ArticleUrl": "https://lentedesportiva.com/knicks-players-private-group-chat-decision-on-donald-trump-white-house-visit-revealed/?utm_source=msn&utm_medium=syndication",
-      "ExternalUrl": "https://lentedesportiva.com/knicks-players-private-group-chat-decision-on-donald-trump-white-house-visit-revealed/?utm_source=msn&utm_medium=syndication",
-      "PublishedDateTime": "2026-12-05T09:00:00Z",
+      "Title": "Cooper Flagg joins LeBron James in NBA history as the teenagers with the most points before turning 20",
+      "Abstract": "Cooper Flagg becomes the second youngest player in NBA history to reach 2,000 points. The first two tickets to the 2026 NBA Cup semifinals in Las Vegas are officially punched following Friday night’s knockout action. In the Eastern Conference, the Atlanta Hawks knocked off the Philadelphia 76ers 107-98, spoiling a season-high 28-point outing from LeBron James thanks to an explosive fourth-quarter eruption from Aaron Wiggins, who poured in all 18...",
+      "Url": "https://www.marca.com/en/basketball/nba/dallas-mavericks/2026/12/05/cooper-flagg-joins-lebron-james-in-nba-history-as-the-teenagers-with-the-most-points-before-turning-20.html",
+      "ArticleUrl": "https://www.marca.com/en/basketball/nba/dallas-mavericks/2026/12/05/cooper-flagg-joins-lebron-james-in-nba-history-as-the-teenagers-with-the-most-points-before-turning-20.html",
+      "ExternalUrl": "https://www.marca.com/en/basketball/nba/dallas-mavericks/2026/12/05/cooper-flagg-joins-lebron-james-in-nba-history-as-the-teenagers-with-the-most-points-before-turning-20.html",
+      "PublishedDateTime": "2026-12-05T17:55:17Z",
       "Provider": {
-        "Name": "Lente Desportiva",
-        "DisplayName": "Lente Desportiva"
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
       },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUORp.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
+      "Images": [],
+      "Categories": [
+        "Boxing"
       ],
+      "Sport": "Boxing",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Victor Wembanyama is putting up Wilt Chamberlain-like numbers in a historic Spurs season",
+      "Abstract": "The superstar center is scoring at an elite level while protecting the rim better than anyone else in the league. Victor Wembanyama is doing more than dominating games for the San Antonio Spurs. He’s putting together a statistical combination so rare that it has brought one of basketball’s most extraordinary figures back into the conversation: Wilt Chamberlain. According to NBA.com senior writer and columnist Shaun Powell, Wembanyama’s...",
+      "Url": "https://www.marca.com/en/basketball/nba/san-antonio-spurs/2026/12/05/victor-wembanyama-is-putting-up-wilt-chamberlain-like-numbers-in-historic-spurs-season.html",
+      "ArticleUrl": "https://www.marca.com/en/basketball/nba/san-antonio-spurs/2026/12/05/victor-wembanyama-is-putting-up-wilt-chamberlain-like-numbers-in-historic-spurs-season.html",
+      "ExternalUrl": "https://www.marca.com/en/basketball/nba/san-antonio-spurs/2026/12/05/victor-wembanyama-is-putting-up-wilt-chamberlain-like-numbers-in-historic-spurs-season.html",
+      "PublishedDateTime": "2026-12-05T17:57:07Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
       "Categories": [
         "NBA"
       ],
@@ -220,94 +313,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Man Utd legend's Premier League Hall of Fame snub exposes award's laughable priorities",
-      "Abstract": "OPINION: Until a certain Manchester United great gets the nod, the Premier League Hall of Fame is a total farce",
-      "Url": "https://www.mirror.co.uk/sport/football/news/man-utd-hall-of-fame-37945229",
-      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/man-utd-hall-of-fame-37945229",
-      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/man-utd-hall-of-fame-37945229",
-      "PublishedDateTime": "2026-12-05T08:30:00Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUTOB.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man Utd: Real reason for Pochettino verdict on next director of football revealed as favourite named",
-      "Abstract": "Manchester United head coach Mauricio Pochettino reportedly wants Paul Mitchell to replace former director of football Jason Wilcox.",
-      "Url": "https://www.football365.com/news/man-utd-real-reason-pochettino-verdict-next-director-football-revealed-favourite-named",
-      "ArticleUrl": "https://www.football365.com/news/man-utd-real-reason-pochettino-verdict-next-director-football-revealed-favourite-named",
-      "ExternalUrl": "https://www.football365.com/news/man-utd-real-reason-pochettino-verdict-next-director-football-revealed-favourite-named",
-      "PublishedDateTime": "2026-12-05T08:02:30Z",
-      "Provider": {
-        "Name": "Football365",
-        "DisplayName": "Football365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hiNFw.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Fiorentina, De Gea expected to feature against Cagliari: selection dilemma in midfield",
-      "Abstract": "The goalkeeper is still training separately, but the signs are positive. Fagioli and Oulai battle for a starting spot",
-      "Url": "https://www.gazzetta.it/en/football/fantanews/05-12-2026/de-gea-fantasy-football-vanoli-aims-to-recover-goalkeeper-for-cagliari.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/fantanews/05-12-2026/de-gea-fantasy-football-vanoli-aims-to-recover-goalkeeper-for-cagliari.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/fantanews/05-12-2026/de-gea-fantasy-football-vanoli-aims-to-recover-goalkeeper-for-cagliari.shtml",
-      "PublishedDateTime": "2026-12-05T08:42:27Z",
-      "Provider": {
-        "Name": "La Gazzetta dello Sport EN",
-        "DisplayName": "La Gazzetta dello Sport EN"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUxFI.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "La Liga"
-      ],
-      "Sport": "La Liga",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
-      "Abstract": "Roberto De Zerbi knows how it feels when the Tottenham Hotspur Stadium is rocking and the team put Arsenal to the sword in the north London derby. The manager was in attendance when it last happened – as a fan. It was May 2022 and the Italian was in charge at Shakhtar Donetsk, although the Ukrainian league had paused after Russia’s full-scale invasion of the country. De Zerbi was in London and with so much riding on the derby – Spurs were fourth...",
-      "Url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-      "PublishedDateTime": "2026-12-05T08:00:21Z",
+      "Title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+      "Abstract": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about having Alonso in the dugout after watching him produce his best coaching performance of the season against his old club. Maybe that burst of stoppage-time joy against Crystal Palace really was the turning point....",
+      "Url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+      "PublishedDateTime": "2026-12-05T14:39:32Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUs5j.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iV3GX.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -320,19 +338,80 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Gael Monfils' brother 'takes shots at Elina Svitolina' after savage interview",
-      "Abstract": "Elina Svitolina confessed that she no longer loves Gael Monfils as a man as she looks to divorce the tennis ace, with his brother now speaking on matters",
-      "Url": "https://www.express.co.uk/sport/tennis/2271812/Gael-Monfils-Brother-Elina-Svitolina-Divorce-Interview-2271812",
-      "ArticleUrl": "https://www.express.co.uk/sport/tennis/2271812/Gael-Monfils-Brother-Elina-Svitolina-Divorce-Interview-2271812",
-      "ExternalUrl": "https://www.express.co.uk/sport/tennis/2271812/Gael-Monfils-Brother-Elina-Svitolina-Divorce-Interview-2271812",
-      "PublishedDateTime": "2026-12-05T08:31:00Z",
+      "Title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
+      "Abstract": "Leeds fans are dreaming of a European tour and their hopes of playing continental football were further boosted by a stoppage-time winner from Dominic Calvert-Lewin against Ipswich to send their side into fifth. It was a disappointing display from Leeds, who made things hard for themselves, only saved by Calvert-Lewin’s book-ended double. Florentino Luís almost secured a point for Ipswich, but they have now gone eight without a win. There is a...",
+      "Url": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
+      "PublishedDateTime": "2026-12-05T17:07:53Z",
       "Provider": {
-        "Name": "Daily Express",
-        "DisplayName": "Daily Express"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUMhB.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVFxX.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "LeBron James taunts the Hawks, then they turn his own celebration against him after eliminating the 76ers from the NBA Cup",
+      "Abstract": "James was on fire from beyond the arc, but Atlanta rallied and turned his celebration into the night’s final taunt. LeBron James raised his arms and flapped his hands like wings after making a three-pointer. His Philadelphia 76ers teammates joined in the celebration, known as Let It Fly. But LeBron and the Sixers had no idea what was coming. Later, when the Atlanta Hawks sealed the win, players on the bench and fans in the stands repeated the...",
+      "Url": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/05/lebron-james-taunts-the-hawks-then-they-turn-his-own-celebration-against-him-after-eliminating-the-76ers-from-the-nba-cup.html",
+      "ArticleUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/05/lebron-james-taunts-the-hawks-then-they-turn-his-own-celebration-against-him-after-eliminating-the-76ers-from-the-nba-cup.html",
+      "ExternalUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/05/lebron-james-taunts-the-hawks-then-they-turn-his-own-celebration-against-him-after-eliminating-the-76ers-from-the-nba-cup.html",
+      "PublishedDateTime": "2026-12-05T17:08:43Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Dak Prescott and the Cowboys express frustration after leading the league’s best offense without a winning record",
+      "Abstract": "Even though Dallas has the best offense, they don't have a winning record, and the playoffs seem far away. At 5-7 the Dallas Cowboys remain stuck in a frustrating pattern that has lasted more than a year without back-to-back wins, unable to build momentum even when their attack fires on all cylinders. A major culprit sits on the other side of the ball: Dallas’s defense has surrendered 29.3 points per game this season (31st in the NFL and 387.8...",
+      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/05/dak-prescott-and-the-cowboys-express-frustration-after-leading-the-league-s-best-offense-without-winning-record.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/05/dak-prescott-and-the-cowboys-express-frustration-after-leading-the-league-s-best-offense-without-winning-record.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/05/dak-prescott-and-the-cowboys-express-frustration-after-leading-the-league-s-best-offense-without-winning-record.html",
+      "PublishedDateTime": "2026-12-05T16:38:17Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Elina Svitolina’s car-crash interview laid bare the strain of playing through war",
+      "Abstract": "Tennis is no stranger to the epic meltdown. But Elina Svitolina’s car-crash interview on Ukrainian TV went well beyond the bog-standard on-court tantrum or PR disaster classes that add spice to the long months on tour. In a sit-down interview with Dmitry Gordon, a man who looks for all the world like Ukraine’s answer to the question what if Larry King looked like Lex Luthor, Svitolina, dressed mostly in black, set fire to the store of goodwill...",
+      "Url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "PublishedDateTime": "2026-12-05T15:46:03Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVnCV.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -342,74 +421,6 @@
         "Tennis"
       ],
       "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Barcelona chief Deco blasts Real Madrid's 'scripted' Negreira attacks and laughs off Jose Mourinho mind games",
-      "Abstract": "Barcelona sporting director Deco has launched a scathing attack on Real Madrid, claiming their players are essentially brainwashed with a script to follow when discussing the Negreira case. The former Portugal international refused to be intimidated by the constant noise coming from the Spanish capital as the La Liga title race intensifies.",
-      "Url": "https://www.goal.com/en-gb/news/barcelona-deco-real-madrid-negreira--jose-mourinho/blt8d19a6c3eb580243?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/barcelona-deco-real-madrid-negreira--jose-mourinho/blt8d19a6c3eb580243?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/barcelona-deco-real-madrid-negreira--jose-mourinho/blt8d19a6c3eb580243?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-12-05T08:16:55Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUhS4.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Tensions rise as council ruling looms on RFU’s Twickenham concert plan",
-      "Abstract": "With a few minutes remaining of England’s wretched defeat by New Zealand last week, Twickenham let out a collective groan. On the big screen a message warned of an incident at Twickenham railway station. Delays were expected, detours advised. Rain was teeming down, Marcus Smith’s humiliating slip had just summed up England’s day and now this. To be a fly on the wall of the president’s suite. The Rugby Football Union hopes its planning...",
-      "Url": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
-      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
-      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
-      "PublishedDateTime": "2026-12-05T08:00:21Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iTO0j.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Rugby"
-      ],
-      "Sport": "Rugby",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Today's matches: Serie A, Serie B, Ligue 1, Premier League, Bundesliga and La Liga in action",
-      "Abstract": "Three Serie A matches, five in Ligue 1, six in the Bundesliga and four in La Liga on the schedule. Here are all of the day's matches",
-      "Url": "https://www.gazzetta.it/en/football/italian-football/serie-a/05-12-2026/today-s-matches-serie-ligue-1-premier-league-bundesliga-and-liga-action.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/05-12-2026/today-s-matches-serie-ligue-1-premier-league-bundesliga-and-liga-action.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/05-12-2026/today-s-matches-serie-ligue-1-premier-league-bundesliga-and-liga-action.shtml",
-      "PublishedDateTime": "2026-12-05T08:04:34Z",
-      "Provider": {
-        "Name": "La Gazzetta dello Sport EN",
-        "DisplayName": "La Gazzetta dello Sport EN"
-      },
-      "Images": [],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
       "TagEvaluationGroups": []
     }
   ]
