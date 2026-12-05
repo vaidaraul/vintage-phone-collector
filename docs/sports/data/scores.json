@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-05T01:13:49.987Z",
+  "Updated": "2026-12-05T09:33:49.220Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -202,30 +202,108 @@
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "events": [
         {
-          "id": "401882786",
-          "name": "Espanyol at Alavés",
-          "date": "2026-12-04T20:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
+          "id": "401882780",
+          "name": "Deportivo at Racing Santander",
+          "date": "2026-12-05T13:00Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 5th at 8:00 AM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Alavés",
-            "short": "Alavés",
-            "abbreviation": "ALA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-            "score": "2",
+            "name": "Racing Santander",
+            "short": "Racing",
+            "abbreviation": "RAC",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+            "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Espanyol",
-            "short": "Espanyol",
-            "abbreviation": "ESP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-            "score": "2",
+            "name": "Deportivo",
+            "short": "Deportivo",
+            "abbreviation": "DEP",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+            "score": "0",
             "winner": false
           },
-          "venue": "Mendizorrotza"
+          "venue": "El Sardineros"
+        },
+        {
+          "id": "401882779",
+          "name": "Levante at Rayo Vallecano",
+          "date": "2026-12-05T15:15Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 5th at 10:15 AM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Rayo Vallecano",
+            "short": "Rayo",
+            "abbreviation": "RAY",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Levante",
+            "short": "Levante",
+            "abbreviation": "LEV",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Estadio de Vallecas"
+        },
+        {
+          "id": "401882777",
+          "name": "Real Sociedad at Villarreal",
+          "date": "2026-12-05T17:30Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 5th at 12:30 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Villarreal",
+            "short": "Villarreal",
+            "abbreviation": "VIL",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Real Sociedad",
+            "short": "Real Sociedad",
+            "abbreviation": "RSO",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Estadio de la Cerámica"
+        },
+        {
+          "id": "401882783",
+          "name": "Celta Vigo at Barcelona",
+          "date": "2026-12-05T20:00Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 5th at 3:00 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Barcelona",
+            "short": "Barcelona",
+            "abbreviation": "BAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Celta Vigo",
+            "short": "Celta Vigo",
+            "abbreviation": "CEL",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Spotify Camp Nou"
         }
       ]
     },
@@ -1011,24 +1089,24 @@
           "id": "401909450",
           "name": "Philadelphia 76ers at Atlanta Hawks",
           "date": "2026-12-05T00:00Z",
-          "status": "In Progress",
-          "detail": "1.5 - 2nd Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Atlanta Hawks",
             "short": "Hawks",
             "abbreviation": "ATL",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-            "score": "51",
-            "winner": false
+            "score": "107",
+            "winner": true
           },
           "away": {
             "name": "Philadelphia 76ers",
             "short": "76ers",
             "abbreviation": "PHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-            "score": "59",
+            "score": "98",
             "winner": false
           },
           "venue": "State Farm Arena"
@@ -1037,16 +1115,16 @@
           "id": "401909451",
           "name": "San Antonio Spurs at Dallas Mavericks",
           "date": "2026-12-05T02:30Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 4th at 9:30 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Dallas Mavericks",
             "short": "Mavericks",
             "abbreviation": "DAL",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-            "score": "0",
+            "score": "122",
             "winner": false
           },
           "away": {
@@ -1054,8 +1132,8 @@
             "short": "Spurs",
             "abbreviation": "SA",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-            "score": "0",
-            "winner": false
+            "score": "129",
+            "winner": true
           },
           "venue": "American Airlines Center"
         }
@@ -1499,16 +1577,16 @@
           "id": "401892855",
           "name": "San Jose Sharks at New York Islanders",
           "date": "2026-12-05T00:00Z",
-          "status": "In Progress",
-          "detail": "15:36 - 2nd Period",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "New York Islanders",
             "short": "Islanders",
             "abbreviation": "NYI",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-            "score": "1",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -1516,8 +1594,8 @@
             "short": "Sharks",
             "abbreviation": "SJ",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-            "score": "0",
-            "winner": false
+            "score": "3",
+            "winner": true
           },
           "venue": "UBS Arena"
         },
@@ -1525,17 +1603,17 @@
           "id": "401892856",
           "name": "Chicago Blackhawks at St. Louis Blues",
           "date": "2026-12-05T01:00Z",
-          "status": "In Progress",
-          "detail": "16:41 - 1st Period",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "St. Louis Blues",
             "short": "Blues",
             "abbreviation": "STL",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-            "score": "0",
-            "winner": false
+            "score": "3",
+            "winner": true
           },
           "away": {
             "name": "Chicago Blackhawks",
@@ -1551,16 +1629,16 @@
           "id": "401892857",
           "name": "Buffalo Sabres at Vancouver Canucks",
           "date": "2026-12-05T02:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 4th at 9:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Vancouver Canucks",
             "short": "Canucks",
             "abbreviation": "VAN",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-            "score": "0",
+            "score": "4",
             "winner": false
           },
           "away": {
@@ -1568,8 +1646,8 @@
             "short": "Sabres",
             "abbreviation": "BUF",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-            "score": "0",
-            "winner": false
+            "score": "6",
+            "winner": true
           },
           "venue": "Rogers Arena"
         },
@@ -1577,24 +1655,24 @@
           "id": "401892858",
           "name": "Seattle Kraken at Anaheim Ducks",
           "date": "2026-12-05T03:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 4th at 10:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Anaheim Ducks",
             "short": "Ducks",
             "abbreviation": "ANA",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
-            "score": "0",
-            "winner": false
+            "score": "7",
+            "winner": true
           },
           "away": {
             "name": "Seattle Kraken",
             "short": "Kraken",
             "abbreviation": "SEA",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
-            "score": "0",
+            "score": "4",
             "winner": false
           },
           "venue": "Honda Center"
