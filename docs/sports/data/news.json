@@ -1,195 +1,45 @@
 {
-  "Updated": "2026-12-05T18:38:44.995Z",
+  "Updated": "2026-12-06T00:47:22.591Z",
   "Value": [
     {
-      "Title": "Sergej Jakirovic reveals Hull City Christmas party plan after Bournemouth win",
-      "Abstract": "The Tigers claimed a third win in their past four Premier League games",
-      "Url": "https://www.hulldailymail.co.uk/sport/football/football-news/sergej-jakirovic-reveals-hull-city-11266902",
-      "ArticleUrl": "https://www.hulldailymail.co.uk/sport/football/football-news/sergej-jakirovic-reveals-hull-city-11266902",
-      "ExternalUrl": "https://www.hulldailymail.co.uk/sport/football/football-news/sergej-jakirovic-reveals-hull-city-11266902",
-      "PublishedDateTime": "2026-12-05T18:26:51Z",
-      "Provider": {
-        "Name": "Hull Live",
-        "DisplayName": "Hull Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVQ6c.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Brentford v Manchester City: Premier League – live",
-      "Abstract": "Minute-by-minute updates: The Premier League action continues thick and fast as a confident Bees outfit take on Enzo Maresca’s side. Join Scott Murray",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
-      "PublishedDateTime": "2026-12-05T18:30:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVL9z.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Pochettino gets perfect winning response to chaotic day after Man Utd protests",
-      "Abstract": "Manchester United have won their first Premier League match since August and just their third of the entire season against Coventry following a chaotic day",
-      "Url": "https://www.dailystar.co.uk/sport/football/breaking-manchester-united-coventry-pochettino-37948655",
-      "ArticleUrl": "https://www.dailystar.co.uk/sport/football/breaking-manchester-united-coventry-pochettino-37948655",
-      "ExternalUrl": "https://www.dailystar.co.uk/sport/football/breaking-manchester-united-coventry-pochettino-37948655",
-      "PublishedDateTime": "2026-12-05T18:32:36Z",
-      "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVADt.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Manchester United beat Coventry 3-1 after protest delay; Nottingham Forest v Brighton: football - live",
-      "Abstract": "Get updates from the latest in the saga of Old Trafford and Brighton’s visit to Nottingham Forest",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
-      "PublishedDateTime": "2026-12-05T18:34:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW4Y2.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-      "Abstract": "Minute-by-minute report: The Lionesses are poised to book their place in Brazil after a 4-0 first-leg win. Join Sarah Rendell",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-      "PublishedDateTime": "2026-12-05T18:35:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW55s.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-Man Utd's season hits new low as protest delays kickoff, Chelsea thrash Liverpool",
-      "Abstract": "By Martyn Herman LONDON, Dec 5 (Reuters) - Manchester United's tumultuous season descended into near farce on Saturday as their home Premier League clash with Coventry City kicked off 95 minutes late after protesting fans prevented the players and coaching staff from leaving the training ground. The game eventually started at 4.35 p.m. (1635 GMT) with Matheus Cunha's double giving United a 2-0",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2iWatc",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iWatc",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iWatc",
-      "PublishedDateTime": "2026-12-05T18:31:03Z",
+      "Title": "Britain has its work cut out to deal with Russian misinformation, UK spy chief says",
+      "Abstract": "By Michael Holden DOHA, Dec 6 (Reuters) - Britain's spy chief said the UK and other Western countries will have their work cut out next year to deal with Russian misinformation amplified by AI. Moscow has repeatedly rejected accusations that it spreads misinformation or has meddled in any political activities in Britain or elsewhere, calling them anti-Russian hysteria. Blaise Metreweli, head of",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2iWAkm",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iWAkm",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iWAkm",
+      "PublishedDateTime": "2026-12-06T00:05:20Z",
       "Provider": {
         "Name": "Reuters",
         "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVIQD.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWAki.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Football"
+        "Formula 1"
       ],
-      "Sport": "Football",
+      "Sport": "Formula 1",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Brandon Thomas-Asante Brace: The Rise From A Tricky EFL League Two Winger To A Premier League Goalscorer",
-      "Abstract": "",
-      "Url": "https://extratimetalk.com/brandon-thomas-asante-brace-premier-league/",
-      "ArticleUrl": "https://extratimetalk.com/brandon-thomas-asante-brace-premier-league/",
-      "ExternalUrl": "https://extratimetalk.com/brandon-thomas-asante-brace-premier-league/",
-      "PublishedDateTime": "2026-12-05T17:56:47Z",
-      "Provider": {
-        "Name": "ExtraTime Talk",
-        "DisplayName": "ExtraTime Talk"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWfCg.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man Utd face nervy ending against Coventry after fans block team bus",
-      "Abstract": "Man United v Coventry LIVE: Hosts face nervy ending after fans block team bus to delay start on crazy day - The delayed Premier League match finally kicked off at 4:35pm after supporters twice blocked the team bus from leaving Carrington",
-      "Url": "https://www.independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
-      "ArticleUrl": "https://www.independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
-      "ExternalUrl": "https://www.independent.co.uk/sport/football/man-utd-coventry-live-stream-score-premier-league-b3096974.html",
-      "PublishedDateTime": "2026-12-05T18:14:10Z",
+      "Title": "Why European nations are concerned they could lose money at World Cup",
+      "Abstract": "Why European nations are concerned they could lose money from playing at World Cup - Some European nations are concerned about the financial impact of playing at this summer’s World Cup",
+      "Url": "https://www.independent.co.uk/sport/football/world-cup-2026-fifa-europe-money-infantino-b2928159.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/world-cup-2026-fifa-europe-money-infantino-b2928159.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/world-cup-2026-fifa-europe-money-infantino-b2928159.html",
+      "PublishedDateTime": "2026-02-26T14:46:33Z",
       "Provider": {
         "Name": "The Independent",
         "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW7Pk.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1UKZoH.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -202,19 +52,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
-      "Abstract": "11 Erling Haaland (Manchester City) 8 Dominic Calvert-Lewin (Leeds United) 7 Alexander Isak (Liverpool) 6 Harvey Barnes (Newcastle) Thierno Barry (Everton) Evanilson (Bournemouth) Nicolas Jackson (Aston Villa) Oliver McBurnie (Hull) Marcus Tavernier (Bournemouth) 5 Rayan Cherki (Manchester City) João Pedro (Chelsea) Morgan Rogers (Chelsea) Bruno Fernandes (Manchester United) 4 Emmanuel Emegha (Chelsea) Kai Havertz (Arsenal) Pascal Gross...",
-      "Url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
-      "PublishedDateTime": "2026-12-05T18:19:59Z",
+      "Title": "Fifa ‘betrayal’ as England fans face £5,000 bill for World Cup tickets",
+      "Abstract": "Fifa accused of ‘betrayal’ as England fans face £5,000 bill for World Cup tickets - Football Supporters Europe has called for an ‘immediate halt’ to ticket sales after it was found that prices are five times higher than the last World Cup",
+      "Url": "https://www.independent.co.uk/sport/football/world-cup-tickets-prices-england-fa-fifa-b2882643.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/world-cup-tickets-prices-england-fa-fifa-b2882643.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/world-cup-tickets-prices-england-fa-fifa-b2882643.html",
+      "PublishedDateTime": "2025-12-12T11:45:20Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iJIw7.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Sa3Y0.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -227,19 +77,194 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Bill Belichick nearing bombshell return to the NFL as 'multiple teams make contact'",
-      "Abstract": "Belichick is on a $50 million contract with North Carolina, but has a widely-reported $1 million buyout clause should he be offered a tantalizing return to the NFL in the upcoming offseason.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16347543/bill-belichick-nfl-return-unc.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16347543/bill-belichick-nfl-return-unc.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16347543/bill-belichick-nfl-return-unc.html",
-      "PublishedDateTime": "2026-12-05T17:33:58Z",
+      "Title": "Fans need the FA to speak up and take on Fifa’s rip-off World Cup",
+      "Abstract": "Fans need the FA to speak up and take on Fifa’s rip-off World Cup - COMMENT : With ticket prices for next summer’s World Cup five times higher than 2022, governing bodies have a duty of care to their supporters and must show that football doesn’t accept this ‘betrayal’, writes Miguel Delaney",
+      "Url": "https://www.independent.co.uk/sport/football/world-cup-ticket-prices-fifa-b2883930.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/world-cup-ticket-prices-fifa-b2883930.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/world-cup-ticket-prices-fifa-b2883930.html",
+      "PublishedDateTime": "2025-12-13T15:32:43Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1ShxHm.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Iran to play World Cup games in US as planned, Infantino says",
+      "Abstract": "Iran to play World Cup 2026 games in United States as planned, Fifa president Infantino says - His comments follow recent uncertainty stemming from the Iran war following US and Israeli airstrikes in the country on 28 February",
+      "Url": "https://www.independent.co.uk/sport/football/iran-at-the-fifa-world-cup-2026-infantino-b2968393.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/iran-at-the-fifa-world-cup-2026-infantino-b2968393.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/iran-at-the-fifa-world-cup-2026-infantino-b2968393.html",
+      "PublishedDateTime": "2026-05-01T07:19:46Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA212sBi.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "England’s World Cup opponents Ghana appoint ex-Man Utd coach",
+      "Abstract": "England’s World Cup opponents Ghana appoint ex-Man Utd coach as new manager two months before finals - Carlos Queiroz succeeds Otto Addo in the Ghana hotseat, who was sacked 72 days out from the tournament",
+      "Url": "https://www.independent.co.uk/sport/football/ghana-new-manager-carlos-queiroz-england-world-cup-b2956972.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/ghana-new-manager-carlos-queiroz-england-world-cup-b2956972.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/ghana-new-manager-carlos-queiroz-england-world-cup-b2956972.html",
+      "PublishedDateTime": "2026-04-13T23:09:32Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA20O2Lm.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Infantino aims jibe at British football fans during Davos speech",
+      "Abstract": "Gianni Infantino aims jibe at British football fans during Davos speech - The Fifa president also defended ticket prices for this summer’s World Cup during a speech to world leaders at the World Economic Forum",
+      "Url": "https://www.independent.co.uk/sport/football/gianni-infantino-davos-british-football-fans-arrests-b2905872.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/gianni-infantino-davos-british-football-fans-arrests-b2905872.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/gianni-infantino-davos-british-football-fans-arrests-b2905872.html",
+      "PublishedDateTime": "2026-01-22T18:23:46Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1UKZoH.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "How to buy World Cup tickets and the eye-watering costs facing fans",
+      "Abstract": "How to still buy World Cup tickets and the eye-watering costs facing England and Scotland fans - The next phase of ticket sales opens on Thursday with a ballot process following the confirmation of the World Cup draw and match schedule",
+      "Url": "https://www.independent.co.uk/sport/football/world-cup-tickets-prices-ballot-resale-fifa-b2880729.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/world-cup-tickets-prices-ballot-resale-fifa-b2880729.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/world-cup-tickets-prices-ballot-resale-fifa-b2880729.html",
+      "PublishedDateTime": "2025-12-11T07:13:32Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1S89t0.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "The alarming Isak number that reveals Liverpool’s biggest problem",
+      "Abstract": "The alarming Alexander Isak number that reveals Liverpool’s biggest problem - The Swedish striker’s fall in touches can be traced back to the makeup of Arne Slot’s squad and an inability to replicate a similar service provided so successfully at Newcastle",
+      "Url": "https://www.independent.co.uk/sport/football/liverpool-alexander-isak-arne-slot-haaland-b2878954.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/liverpool-alexander-isak-arne-slot-haaland-b2878954.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/liverpool-alexander-isak-arne-slot-haaland-b2878954.html",
+      "PublishedDateTime": "2025-12-05T22:30:00Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RMlXd.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Arsenal's league title parade cost taxpayers an annual record of almost £600,000, new figures show",
+      "Abstract": "The parade saw one million people crowd onto north London's streets and cost the Met £640,000. The Gunners were only required to pay £55,075 for the 736 officer shifts required for the event.",
+      "Url": "https://www.dailymail.com/news/article-16348237/Arsenals-league-title-parade-cost-taxpayers-policing-game-derby-Sunday.html",
+      "ArticleUrl": "https://www.dailymail.com/news/article-16348237/Arsenals-league-title-parade-cost-taxpayers-policing-game-derby-Sunday.html",
+      "ExternalUrl": "https://www.dailymail.com/news/article-16348237/Arsenals-league-title-parade-cost-taxpayers-policing-game-derby-Sunday.html",
+      "PublishedDateTime": "2026-12-06T00:37:03Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVCT6.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWeOK.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "NFL comes under fire for fining quarterback $50K for 'delaying game' after injury",
+      "Abstract": "The NFL is under fire for fining New Orleans Saints quarterback Tyler Shough $50,000 for allegedly delaying Sunday's loss to the Cincinnati Bengals.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16348105/NFL-Saints-quarterback-Tyler-Shough-50K.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16348105/NFL-Saints-quarterback-Tyler-Shough-50K.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16348105/NFL-Saints-quarterback-Tyler-Shough-50K.html",
+      "PublishedDateTime": "2026-12-05T23:58:21Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWeI9.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -252,19 +277,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart",
-      "Abstract": "It’s remarkable the difference three days can make. In the fourth minute of added time against Crystal Palace on Wednesday, Xabi Alonso was facing a fourth straight defeat and rumours were swirling that his job was under threat. Barely 65 hours later, his side were striding to a second successive win and are back on the fringes of the Champions League qualification places. It wasn’t just the win that was so impressive; it was the performance....",
-      "Url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
-      "PublishedDateTime": "2026-12-05T17:59:26Z",
+      "Title": "One fan arrested and two officers injured in Manchester United bus block protest",
+      "Abstract": "One fan arrested and two officers injured in Manchester United bus block protest - A large group of supporters wearing black blocked the team bus which was on its way to a Premier League match at Old Trafford on Saturday.",
+      "Url": "https://www.standard.co.uk/news/uk/manchester-united-mauricio-pochettino-old-trafford-premier-league-greater-manchester-police-b1307822.html",
+      "ArticleUrl": "https://www.standard.co.uk/news/uk/manchester-united-mauricio-pochettino-old-trafford-premier-league-greater-manchester-police-b1307822.html",
+      "ExternalUrl": "https://www.standard.co.uk/news/uk/manchester-united-mauricio-pochettino-old-trafford-premier-league-greater-manchester-police-b1307822.html",
+      "PublishedDateTime": "2026-12-05T19:40:50Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Evening Standard",
+        "DisplayName": "Evening Standard"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW2EY.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWkop.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -277,55 +302,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Cooper Flagg joins LeBron James in NBA history as the teenagers with the most points before turning 20",
-      "Abstract": "Cooper Flagg becomes the second youngest player in NBA history to reach 2,000 points. The first two tickets to the 2026 NBA Cup semifinals in Las Vegas are officially punched following Friday night’s knockout action. In the Eastern Conference, the Atlanta Hawks knocked off the Philadelphia 76ers 107-98, spoiling a season-high 28-point outing from LeBron James thanks to an explosive fourth-quarter eruption from Aaron Wiggins, who poured in all 18...",
-      "Url": "https://www.marca.com/en/basketball/nba/dallas-mavericks/2026/12/05/cooper-flagg-joins-lebron-james-in-nba-history-as-the-teenagers-with-the-most-points-before-turning-20.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/nba/dallas-mavericks/2026/12/05/cooper-flagg-joins-lebron-james-in-nba-history-as-the-teenagers-with-the-most-points-before-turning-20.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/nba/dallas-mavericks/2026/12/05/cooper-flagg-joins-lebron-james-in-nba-history-as-the-teenagers-with-the-most-points-before-turning-20.html",
-      "PublishedDateTime": "2026-12-05T17:55:17Z",
+      "Title": "Mauricio Pochettino blames Premier League for Leny Yoro injury after protest chaos",
+      "Abstract": "CHRIS WHEELER: United were blockaded in their Carrington training base for several hours as demonstrators gathered outside the gates and stopped the team bus from leaving.",
+      "Url": "https://www.dailymail.com/sport/football/article-16347999/Mauricio-Pochettino-blames-Premier-League-Leny-Yoro-injury-Man-United-boss-claims-rush-start-match-protest-chaos-safety-risk-extraordinary-bus-blockade.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16347999/Mauricio-Pochettino-blames-Premier-League-Leny-Yoro-injury-Man-United-boss-claims-rush-start-match-protest-chaos-safety-risk-extraordinary-bus-blockade.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16347999/Mauricio-Pochettino-blames-Premier-League-Leny-Yoro-injury-Man-United-boss-claims-rush-start-match-protest-chaos-safety-risk-extraordinary-bus-blockade.html",
+      "PublishedDateTime": "2026-12-05T22:27:12Z",
       "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "Boxing"
-      ],
-      "Sport": "Boxing",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Victor Wembanyama is putting up Wilt Chamberlain-like numbers in a historic Spurs season",
-      "Abstract": "The superstar center is scoring at an elite level while protecting the rim better than anyone else in the league. Victor Wembanyama is doing more than dominating games for the San Antonio Spurs. He’s putting together a statistical combination so rare that it has brought one of basketball’s most extraordinary figures back into the conversation: Wilt Chamberlain. According to NBA.com senior writer and columnist Shaun Powell, Wembanyama’s...",
-      "Url": "https://www.marca.com/en/basketball/nba/san-antonio-spurs/2026/12/05/victor-wembanyama-is-putting-up-wilt-chamberlain-like-numbers-in-historic-spurs-season.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/nba/san-antonio-spurs/2026/12/05/victor-wembanyama-is-putting-up-wilt-chamberlain-like-numbers-in-historic-spurs-season.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/nba/san-antonio-spurs/2026/12/05/victor-wembanyama-is-putting-up-wilt-chamberlain-like-numbers-in-historic-spurs-season.html",
-      "PublishedDateTime": "2026-12-05T17:57:07Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
-      "Abstract": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about having Alonso in the dugout after watching him produce his best coaching performance of the season against his old club. Maybe that burst of stoppage-time joy against Crystal Palace really was the turning point....",
-      "Url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-      "PublishedDateTime": "2026-12-05T14:39:32Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iV3GX.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWbFw.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -338,80 +327,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
-      "Abstract": "Leeds fans are dreaming of a European tour and their hopes of playing continental football were further boosted by a stoppage-time winner from Dominic Calvert-Lewin against Ipswich to send their side into fifth. It was a disappointing display from Leeds, who made things hard for themselves, only saved by Calvert-Lewin’s book-ended double. Florentino Luís almost secured a point for Ipswich, but they have now gone eight without a win. There is a...",
-      "Url": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
-      "PublishedDateTime": "2026-12-05T17:07:53Z",
+      "Title": "Impressive Derbyshire period property with woodlands and tennis court on the market for £1.75m",
+      "Abstract": "This impressive detached property dating back to 1890 stands within a plot of around two acres, with a tennis court and extensive garden with orchard.",
+      "Url": "https://www.derbyshiretimes.co.uk/lifestyle/homes-and-gardens/impressive-derbyshire-period-property-with-woodlands-and-tennis-court-on-the-market-for-ps175m-9436535",
+      "ArticleUrl": "https://www.derbyshiretimes.co.uk/lifestyle/homes-and-gardens/impressive-derbyshire-period-property-with-woodlands-and-tennis-court-on-the-market-for-ps175m-9436535",
+      "ExternalUrl": "https://www.derbyshiretimes.co.uk/lifestyle/homes-and-gardens/impressive-derbyshire-period-property-with-woodlands-and-tennis-court-on-the-market-for-ps175m-9436535",
+      "PublishedDateTime": "2026-12-06T00:00:00Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Derbyshire Times",
+        "DisplayName": "Derbyshire Times"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVFxX.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "LeBron James taunts the Hawks, then they turn his own celebration against him after eliminating the 76ers from the NBA Cup",
-      "Abstract": "James was on fire from beyond the arc, but Atlanta rallied and turned his celebration into the night’s final taunt. LeBron James raised his arms and flapped his hands like wings after making a three-pointer. His Philadelphia 76ers teammates joined in the celebration, known as Let It Fly. But LeBron and the Sixers had no idea what was coming. Later, when the Atlanta Hawks sealed the win, players on the bench and fans in the stands repeated the...",
-      "Url": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/05/lebron-james-taunts-the-hawks-then-they-turn-his-own-celebration-against-him-after-eliminating-the-76ers-from-the-nba-cup.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/05/lebron-james-taunts-the-hawks-then-they-turn-his-own-celebration-against-him-after-eliminating-the-76ers-from-the-nba-cup.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/05/lebron-james-taunts-the-hawks-then-they-turn-his-own-celebration-against-him-after-eliminating-the-76ers-from-the-nba-cup.html",
-      "PublishedDateTime": "2026-12-05T17:08:43Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Dak Prescott and the Cowboys express frustration after leading the league’s best offense without a winning record",
-      "Abstract": "Even though Dallas has the best offense, they don't have a winning record, and the playoffs seem far away. At 5-7 the Dallas Cowboys remain stuck in a frustrating pattern that has lasted more than a year without back-to-back wins, unable to build momentum even when their attack fires on all cylinders. A major culprit sits on the other side of the ball: Dallas’s defense has surrendered 29.3 points per game this season (31st in the NFL and 387.8...",
-      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/05/dak-prescott-and-the-cowboys-express-frustration-after-leading-the-league-s-best-offense-without-winning-record.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/05/dak-prescott-and-the-cowboys-express-frustration-after-leading-the-league-s-best-offense-without-winning-record.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/05/dak-prescott-and-the-cowboys-express-frustration-after-leading-the-league-s-best-offense-without-winning-record.html",
-      "PublishedDateTime": "2026-12-05T16:38:17Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Elina Svitolina’s car-crash interview laid bare the strain of playing through war",
-      "Abstract": "Tennis is no stranger to the epic meltdown. But Elina Svitolina’s car-crash interview on Ukrainian TV went well beyond the bog-standard on-court tantrum or PR disaster classes that add spice to the long months on tour. In a sit-down interview with Dmitry Gordon, a man who looks for all the world like Ukraine’s answer to the question what if Larry King looked like Lex Luthor, Svitolina, dressed mostly in black, set fire to the store of goodwill...",
-      "Url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
-      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
-      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
-      "PublishedDateTime": "2026-12-05T15:46:03Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVnCV.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWHIy.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -421,6 +349,174 @@
         "Tennis"
       ],
       "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Dallas Cowboys get both good and bad news ahead of MNF game vs. Seahawks",
+      "Abstract": "The Cowboys need a win on the road at Seattle to keep their season alive.. After an epic collapse on Thanksgiving, the Dallas Cowboys will return to action 11 days removed from their last game when they face the Seattle Seahawks on Monday Night Football. The Cowboys need to win to keep even their slim playoff hopes alive. It's fair to wonder what kind of emotional state the Cowboys team will be in following their blown lead against the...",
+      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/06/dallas-cowboys-get-both-good-and-bad-news-ahead-of-mnf-game-vs-seahawks.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/06/dallas-cowboys-get-both-good-and-bad-news-ahead-of-mnf-game-vs-seahawks.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/06/dallas-cowboys-get-both-good-and-bad-news-ahead-of-mnf-game-vs-seahawks.html",
+      "PublishedDateTime": "2026-12-05T23:48:10Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gYkdx.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Igor Thiago strikes to earn late point for Brentford and frustrate Manchester City",
+      "Abstract": "At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, suffered their own problems with lateness. If it even matters that they failed to close the gap on Arsenal, Brentford snatched a dying moments equaliser for a second game in succession. Igor Thiago capitalised on the shaky relationship between Gianluigi Donnarumma and his defenders as City’s fragile confidence sagged once more....",
+      "Url": "https://www.theguardian.com/football/2026/dec/05/brentford-manchester-city-premier-league-match-report",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/05/brentford-manchester-city-premier-league-match-report",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/05/brentford-manchester-city-premier-league-match-report",
+      "PublishedDateTime": "2026-12-05T23:50:52Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVM8S.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Palace level at the end to deny Hoffenheim in Europa League",
+      "Abstract": "",
+      "Url": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261105-930-952484/",
+      "ArticleUrl": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261105-930-952484/",
+      "ExternalUrl": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261105-930-952484/",
+      "PublishedDateTime": "2026-11-05T22:09:34Z",
+      "Provider": {
+        "Name": "DPA International",
+        "DisplayName": "DPA International"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Motor racing-Hamilton marks 400th race in honorary home of Brazil",
+      "Abstract": "By Gabriel Araujo SAO PAULO, Nov 5 (Reuters) - Lewis Hamilton will celebrate the 400th Formula One start of a glittering career at this weekend's Sao Paulo Grand Prix, with rivals hailing the seven-time world champion's longevity, speed and enduring hunger for success. The 41-year-old Briton, Formula One's most successful driver with a record 106 race wins and 105 pole positions, reaches the",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2gQLQA",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2gQLQA",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2gQLQA",
+      "PublishedDateTime": "2026-11-05T22:01:28Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gQcN9.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Soccer-Defensive gremlins strike again to frustrate Man City",
+      "Abstract": "Dec 5 (Reuters) - Manchester City missed the chance to cut leaders Arsenal's Premier League advantage to one point as they conceded a comical late equaliser to draw 1-1 at Brentford on Saturday. City looked comfortable after Erling Haaland slotted home a penalty -- City's first of the season -- on the stroke of halftime for his 12th league goal of the season after Nico O'Reilly was fouled by",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2iWA94",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iWA94",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iWA94",
+      "PublishedDateTime": "2026-12-05T23:10:25Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWCpf.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Pharmacist kept Omaze team waiting for two hours while giving flu jabs before discovering £4m win",
+      "Abstract": "Balbir Ghag thought he might have won a car. Instead, he is now the owner of a six-bedroom Cotswolds mansion with a tennis court, guest cottage and some rather famous neighbours.",
+      "Url": "https://www.nationalworld.com/news/omaze-cotswolds-house-winner-balbir-ghag-pharmacist-flu-jabs-9437975",
+      "ArticleUrl": "https://www.nationalworld.com/news/omaze-cotswolds-house-winner-balbir-ghag-pharmacist-flu-jabs-9437975",
+      "ExternalUrl": "https://www.nationalworld.com/news/omaze-cotswolds-house-winner-balbir-ghag-pharmacist-flu-jabs-9437975",
+      "PublishedDateTime": "2026-12-05T19:30:16Z",
+      "Provider": {
+        "Name": "NationalWorld",
+        "DisplayName": "NationalWorld"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWMOd.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Soccer-Raphinha scores his 100th Barca goal in 4-1 victory over Celta Vigo",
+      "Abstract": "By Ruairidh Barlow BARCELONA, Spain, Dec 5 (Reuters) - Barcelona eased to an eighth straight win in all competitions by beating visitors Celta Vigo 4-1 with goals from Gavi, Anthony Gordon and a Raphinha double to move nine points clear at the top of LaLiga on Saturday. Barcelona now have 45 points ahead of second-placed Real Madrid, who travel to Athletic Club on Sunday when Atletico Madrid,",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2iVMbW",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iVMbW",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iVMbW",
+      "PublishedDateTime": "2026-12-05T22:54:01Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVM8K.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
       "TagEvaluationGroups": []
     }
   ]
