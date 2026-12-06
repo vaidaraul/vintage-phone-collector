@@ -1,19 +1,173 @@
 {
   "Value": [
     {
-      "Title": "New Brexit row erupts as Labour tries to 'bring in EU law by back door'",
-      "Abstract": "New legislation being debated in the Commons on Monday to give effect to Andy Burnham's Brexit 'reset' was described by Shadow Foreign Secretary Tom Tugendhat as a threat to British sovereignty.",
-      "Url": "https://www.dailymail.com/news/article-16348019/New-Brexit-row-Labour-EU-law.html",
-      "ArticleUrl": "https://www.dailymail.com/news/article-16348019/New-Brexit-row-Labour-EU-law.html",
-      "ExternalUrl": "https://www.dailymail.com/news/article-16348019/New-Brexit-row-Labour-EU-law.html",
-      "PublishedDateTime": "2026-12-05T23:24:00Z",
+      "Title": "A12 diversion route as road shuts near Hatfield Peverel after crash",
+      "Abstract": "Recovery operators are in attendance, says National Highways",
+      "Url": "https://www.essexlive.news/news/essex-news/a12-diversion-route-road-shuts-11268686",
+      "ArticleUrl": "https://www.essexlive.news/news/essex-news/a12-diversion-route-road-shuts-11268686",
+      "ExternalUrl": "https://www.essexlive.news/news/essex-news/a12-diversion-route-road-shuts-11268686",
+      "PublishedDateTime": "2026-12-06T08:19:14Z",
+      "Provider": {
+        "Name": "Essex Live",
+        "DisplayName": "Essex Live"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXy7x.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man arrested over attempted rape attack on woman at popular South Yorkshire park",
+      "Abstract": "Police have ruled out a link between the park attack and three other sex attacks reported over the last month",
+      "Url": "https://www.rotherhamadvertiser.co.uk/news/crime/man-arrested-over-attempted-rape-attack-on-woman-at-popular-park-9488435",
+      "ArticleUrl": "https://www.rotherhamadvertiser.co.uk/news/crime/man-arrested-over-attempted-rape-attack-on-woman-at-popular-park-9488435",
+      "ExternalUrl": "https://www.rotherhamadvertiser.co.uk/news/crime/man-arrested-over-attempted-rape-attack-on-woman-at-popular-park-9488435",
+      "PublishedDateTime": "2026-12-06T08:21:18Z",
+      "Provider": {
+        "Name": "Rotherham Advertiser",
+        "DisplayName": "Rotherham Advertiser"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVxD3.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "'I was Lewis Hamilton's team-mate - I know real reason for Charles Leclerc feud'",
+      "Abstract": "Tensions have been high at Ferrari between Lewis Hamilton and Charles Leclerc in recent weeks.",
+      "Url": "https://www.express.co.uk/sport/f1-autosport/2271510/Lewis-Hamilton-Charles-Leclerc-Nico-Rosberg-2271510",
+      "ArticleUrl": "https://www.express.co.uk/sport/f1-autosport/2271510/Lewis-Hamilton-Charles-Leclerc-Nico-Rosberg-2271510",
+      "ExternalUrl": "https://www.express.co.uk/sport/f1-autosport/2271510/Lewis-Hamilton-Charles-Leclerc-Nico-Rosberg-2271510",
+      "PublishedDateTime": "2026-12-06T08:30:00Z",
+      "Provider": {
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXj7u.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Older drivers over 70 warned of one ‘problem' after new Andy Burnham rule update",
+      "Abstract": "Elderly drivers are facing new road rules as Andy Burnham looks set to introduce new eyesight testing rules.",
+      "Url": "https://www.express.co.uk/life-style/cars/2270335/older-driver-eyesight-andy-burnham-2270335",
+      "ArticleUrl": "https://www.express.co.uk/life-style/cars/2270335/older-driver-eyesight-andy-burnham-2270335",
+      "ExternalUrl": "https://www.express.co.uk/life-style/cars/2270335/older-driver-eyesight-andy-burnham-2270335",
+      "PublishedDateTime": "2026-12-06T08:32:00Z",
+      "Provider": {
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXojm.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Royal Mail forced to apologise and makes huge admission about deliveries",
+      "Abstract": "The delivery service has previously come under fire for not meeting its targets.",
+      "Url": "https://www.express.co.uk/life-style/life/2271669/royal-mail-apologise-admission-deliveries-2271669",
+      "ArticleUrl": "https://www.express.co.uk/life-style/life/2271669/royal-mail-apologise-admission-deliveries-2271669",
+      "ExternalUrl": "https://www.express.co.uk/life-style/life/2271669/royal-mail-apologise-admission-deliveries-2271669",
+      "PublishedDateTime": "2026-12-06T08:18:00Z",
+      "Provider": {
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iX6FX.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man arrested over attempted rape attack on woman at popular park in Town Fields, Doncaster",
+      "Abstract": "Police have ruled out a link between the park attack and three other sex attacks reported over the last month",
+      "Url": "https://www.doncasterfreepress.co.uk/news/crime/man-arrested-over-attempted-rape-attack-on-woman-at-popular-park-9488425",
+      "ArticleUrl": "https://www.doncasterfreepress.co.uk/news/crime/man-arrested-over-attempted-rape-attack-on-woman-at-popular-park-9488425",
+      "ExternalUrl": "https://www.doncasterfreepress.co.uk/news/crime/man-arrested-over-attempted-rape-attack-on-woman-at-popular-park-9488425",
+      "PublishedDateTime": "2026-12-06T08:20:56Z",
+      "Provider": {
+        "Name": "Doncaster Free Press",
+        "DisplayName": "Doncaster Free Press"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVxD3.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Princess Kate humiliates Harry and Meghan in huge TV appearance",
+      "Abstract": "The Princess of Wales's emotional documentary aired last weekend.",
+      "Url": "https://www.express.co.uk/news/royal/2271962/royal-family-live-princess-kate-meghan-harry-2271962",
+      "ArticleUrl": "https://www.express.co.uk/news/royal/2271962/royal-family-live-princess-kate-meghan-harry-2271962",
+      "ExternalUrl": "https://www.express.co.uk/news/royal/2271962/royal-family-live-princess-kate-meghan-harry-2271962",
+      "PublishedDateTime": "2026-12-06T08:26:00Z",
+      "Provider": {
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXDfp.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Labour's licence fee 'Netflix poll tax' plan backfires with spike in BBC levy cancellations",
+      "Abstract": "Capita, which handles the licence fee on the BBC's behalf, said there had been a surge in calls from frustrated customers, with some branding staff 'bloodsuckers' and 'parasites'.",
+      "Url": "https://www.dailymail.com/news/article-16348653/Labour-licence-fee-Netflix-poll-tax-plan-backfires-Kemi.html",
+      "ArticleUrl": "https://www.dailymail.com/news/article-16348653/Labour-licence-fee-Netflix-poll-tax-plan-backfires-Kemi.html",
+      "ExternalUrl": "https://www.dailymail.com/news/article-16348653/Labour-licence-fee-Netflix-poll-tax-plan-backfires-Kemi.html",
+      "PublishedDateTime": "2026-12-06T08:24:03Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWHDi.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXAMB.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -23,19 +177,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Fort Hood terrorist killed by firing squad",
-      "Abstract": "Fort Hood terrorist killed by firing squad",
-      "Url": "https://www.telegraph.co.uk/world-news/2026/12/05/fort-hood-terrorist-killed-by-firing-squad/",
-      "ArticleUrl": "https://www.telegraph.co.uk/world-news/2026/12/05/fort-hood-terrorist-killed-by-firing-squad/",
-      "ExternalUrl": "https://www.telegraph.co.uk/world-news/2026/12/05/fort-hood-terrorist-killed-by-firing-squad/",
-      "PublishedDateTime": "2026-12-05T19:25:01Z",
+      "Title": "North London derby awaits and Newcastle v Sunderland buildup – matchday live",
+      "Abstract": "Join our writers for all the latest news and buildup ahead of Sunday’s football action",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+      "PublishedDateTime": "2026-12-06T08:28:00Z",
       "Provider": {
-        "Name": "The Telegraph",
-        "DisplayName": "The Telegraph"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVOqX.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXoaM.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -45,19 +199,41 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "MI6 chief warns of 'Russian lies' boosted by AI set to sway key elections",
-      "Abstract": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.",
-      "Url": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-      "ArticleUrl": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-      "ExternalUrl": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-      "PublishedDateTime": "2026-12-05T21:42:00Z",
+      "Title": "Huge backlash to ‘Netflix tax’ plans as BBC licence fee row deepens",
+      "Abstract": "Huge backlash to plans for ‘Netflix tax’ as BBC licence fee row deepens - Subscribers to Netflix, Amazon’s Prime Video and other TV services may need to pay the £180 fee, even if they do not watch the BBC",
+      "Url": "https://www.standard.co.uk/news/uk/netflix-tax-bbc-licence-fee-b1307849.html",
+      "ArticleUrl": "https://www.standard.co.uk/news/uk/netflix-tax-bbc-licence-fee-b1307849.html",
+      "ExternalUrl": "https://www.standard.co.uk/news/uk/netflix-tax-bbc-licence-fee-b1307849.html",
+      "PublishedDateTime": "2026-12-06T08:21:02Z",
+      "Provider": {
+        "Name": "Evening Standard",
+        "DisplayName": "Evening Standard"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXeeP.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Thousands gather at Bondi Beach on one-year anniversary of terror attack",
+      "Abstract": "Thousands of people have gathered at Sydney's Bondi Beach for an event to commemorate a year since a deadly terror attack saw 15 people killed at a Hanukkah celebration.",
+      "Url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+      "ArticleUrl": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+      "ExternalUrl": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+      "PublishedDateTime": "2026-12-06T07:50:00Z",
       "Provider": {
         "Name": "Sky News",
         "DisplayName": "Sky News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Ugtsc.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXgHK.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -67,195 +243,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "US defense chief presses for massive Pentagon spending boost",
-      "Abstract": "Dec 5 (Reuters) - US Defense Secretary Pete Hegseth urged Congress on Saturday to fulfill President Donald Trump's $1.5 trillion military budget request as lawmakers weigh a deal to avert a government shutdown next week that could include language restricting the Iran war. In a speech at the Reagan National Defense Forum in Simi Valley, California, Hegseth said the Trump administration needs \"a",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2iWFtg",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iWFtg",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iWFtg",
-      "PublishedDateTime": "2026-12-06T00:25:01Z",
+      "Title": "Four killed in Gaza air strike Israel says targeted top Hamas militant",
+      "Abstract": "The attack destroyed an apartment building in Gaza City early on Sunday and nine people were also injured.",
+      "Url": "https://www.irishnews.com/news/world/four-killed-in-gaza-air-strike-israel-says-targeted-top-hamas-militant-77BACGMBWBJZDDAYJCMHCJ7DOQ/",
+      "ArticleUrl": "https://www.irishnews.com/news/world/four-killed-in-gaza-air-strike-israel-says-targeted-top-hamas-militant-77BACGMBWBJZDDAYJCMHCJ7DOQ/",
+      "ExternalUrl": "https://www.irishnews.com/news/world/four-killed-in-gaza-air-strike-israel-says-targeted-top-hamas-militant-77BACGMBWBJZDDAYJCMHCJ7DOQ/",
+      "PublishedDateTime": "2026-12-06T08:20:50Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "The Irish News",
+        "DisplayName": "The Irish News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWAqF.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "British businessman freed after 18 years in Dubai jail",
-      "Abstract": "British businessman freed after 18 years in Dubai jail",
-      "Url": "https://www.telegraph.co.uk/world-news/2026/12/05/british-businessman-ryan-cornelius-free-dubai/",
-      "ArticleUrl": "https://www.telegraph.co.uk/world-news/2026/12/05/british-businessman-ryan-cornelius-free-dubai/",
-      "ExternalUrl": "https://www.telegraph.co.uk/world-news/2026/12/05/british-businessman-ryan-cornelius-free-dubai/",
-      "PublishedDateTime": "2026-12-05T21:45:53Z",
-      "Provider": {
-        "Name": "The Telegraph",
-        "DisplayName": "The Telegraph"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWeE2.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Macclesfield MP gets justice for Ryan Cornelius who has been freed from Dubai jail after 18 years",
-      "Abstract": "Labour MP for Macclesfield, Tim Roca, has commented on the case of Ryan Cornelius, 72, who was detained in the United Arab Emirates in 2008 for 18 years following allegations of fraud",
-      "Url": "https://www.cheshire-live.co.uk/news/uk-world-news/ryan-cornelius-dubai-jail-free-35017129",
-      "ArticleUrl": "https://www.cheshire-live.co.uk/news/uk-world-news/ryan-cornelius-dubai-jail-free-35017129",
-      "ExternalUrl": "https://www.cheshire-live.co.uk/news/uk-world-news/ryan-cornelius-dubai-jail-free-35017129",
-      "PublishedDateTime": "2026-12-06T00:35:22Z",
-      "Provider": {
-        "Name": "Cheshire Live",
-        "DisplayName": "Cheshire Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWHYA.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "I tried Claude Code, OpenCode, and Codex for a month and I have a clear winner for you",
-      "Abstract": "The winner wasn’t even close",
-      "Url": "https://www.xda-developers.com/tried-claude-code-opencode-codex-for-month-have-clear-winner-for-you/",
-      "ArticleUrl": "https://www.xda-developers.com/tried-claude-code-opencode-codex-for-month-have-clear-winner-for-you/",
-      "ExternalUrl": "https://www.xda-developers.com/tried-claude-code-opencode-codex-for-month-have-clear-winner-for-you/",
-      "PublishedDateTime": "2026-12-05T12:30:22Z",
-      "Provider": {
-        "Name": "XDA Developers",
-        "DisplayName": "XDA Developers"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iW6ye.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "'Mountain' of Christmas cards sent to Lucy Letby leaves jail bosses struggling to 'cope'",
-      "Abstract": "Letby, 36, will never be released under her current sentence as she was convicted in 2023 for murdering seven babies and attempting to kill another seven",
-      "Url": "https://www.mirror.co.uk/news/uk-news/lucy-letby-prison-christmas-card-37949168",
-      "ArticleUrl": "https://www.mirror.co.uk/news/uk-news/lucy-letby-prison-christmas-card-37949168",
-      "ExternalUrl": "https://www.mirror.co.uk/news/uk-news/lucy-letby-prison-christmas-card-37949168",
-      "PublishedDateTime": "2026-12-06T00:35:16Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWFyX.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "8 Best Ways to Farm Cash in GTA 6",
-      "Abstract": "",
-      "Url": "https://www.dualshockers.com/best-ways-to-farm-cash-in-gta-6/",
-      "ArticleUrl": "https://www.dualshockers.com/best-ways-to-farm-cash-in-gta-6/",
-      "ExternalUrl": "https://www.dualshockers.com/best-ways-to-farm-cash-in-gta-6/",
-      "PublishedDateTime": "2026-12-06T00:30:00Z",
-      "Provider": {
-        "Name": "DualShockers",
-        "DisplayName": "DualShockers"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWh8D.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Labour to pledge 45,000 apprenticeships a year from 2030",
-      "Abstract": "Business Secretary Jonathan Reynolds will pledge 45,000 apprenticeships a year from 2030 to offer a route into high-skilled manufacturing jobs in a drive to undo years of deindustrialisation",
-      "Url": "https://www.mirror.co.uk/news/politics/jonathan-reynolds-burnham-jobs-reindustrialisation-37946807",
-      "ArticleUrl": "https://www.mirror.co.uk/news/politics/jonathan-reynolds-burnham-jobs-reindustrialisation-37946807",
-      "ExternalUrl": "https://www.mirror.co.uk/news/politics/jonathan-reynolds-burnham-jobs-reindustrialisation-37946807",
-      "PublishedDateTime": "2026-12-06T00:39:29Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hs1xi.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "'Nationalism won’t fix problems caused by deindustrialisation - it's time to restore prosperity'",
-      "Abstract": "EXCLUSIVE: Business Secretary Jonathan Reynolds says the scar of deindustrialisation led to a deep sense of frustration, manifesting in Brexit and the rise of the populist Right",
-      "Url": "https://www.mirror.co.uk/news/politics/jonathan-reynolds-jobs-reindustrialisation-burnham-37946726",
-      "ArticleUrl": "https://www.mirror.co.uk/news/politics/jonathan-reynolds-jobs-reindustrialisation-burnham-37946726",
-      "ExternalUrl": "https://www.mirror.co.uk/news/politics/jonathan-reynolds-jobs-reindustrialisation-burnham-37946726",
-      "PublishedDateTime": "2026-12-06T00:40:10Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVBD0.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Malcolm in the Middle reboot teaser redoes iconic scene from original",
-      "Abstract": "Fans react to Malcolm in the Middle reboot sneak peek including redo of original series’ iconic moment - ‘Malcolm in the Middle: Life’s Still Unfair’ will welcome the return of most of the original cast",
-      "Url": "https://www.independent.co.uk/arts-entertainment/tv/news/malcolm-in-the-middle-reboot-teaser-b2879108.html",
-      "ArticleUrl": "https://www.independent.co.uk/arts-entertainment/tv/news/malcolm-in-the-middle-reboot-teaser-b2879108.html",
-      "ExternalUrl": "https://www.independent.co.uk/arts-entertainment/tv/news/malcolm-in-the-middle-reboot-teaser-b2879108.html",
-      "PublishedDateTime": "2025-12-05T21:02:32Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1DtlDt.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXALW.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
