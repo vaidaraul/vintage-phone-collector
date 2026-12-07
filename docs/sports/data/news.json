@@ -1,20 +1,320 @@
 {
-  "Updated": "2026-12-07T19:50:52.483Z",
+  "Updated": "2026-12-07T20:31:34.567Z",
   "Value": [
     {
-      "Title": "FA Cup third round draw in full as Man Utd pitted against Chelsea in huge clash",
-      "Abstract": "The third round for the FA Cup draw has been made as the Premier League big boys get ready to enter the tournament in next month's ties",
-      "Url": "https://www.mirror.co.uk/sport/football/news/fa-cup-draw-live-manutd-37954088",
-      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/fa-cup-draw-live-manutd-37954088",
-      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/fa-cup-draw-live-manutd-37954088",
-      "PublishedDateTime": "2026-12-07T18:59:51Z",
+      "Title": "Channel 4's Formula 1 Presenting Team Signs off After Abu Dhabi Finale, With Coverage Set To Continue",
+      "Abstract": "",
+      "Url": "https://www.ibtimes.co.uk/channel-4-f1-presenting-team-final-appearance-1837278",
+      "ArticleUrl": "https://www.ibtimes.co.uk/channel-4-f1-presenting-team-final-appearance-1837278",
+      "ExternalUrl": "https://www.ibtimes.co.uk/channel-4-f1-presenting-team-final-appearance-1837278",
+      "PublishedDateTime": "2026-12-07T20:07:25Z",
       "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
+        "Name": "IBTimes UK",
+        "DisplayName": "IBTimes UK"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3HZE.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3NmS.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "TNT Sports commentators and pundits for this week's European football",
+      "Abstract": "TNT Sports is showing the Champions League, Europa League and Conference League last-16 second legs this week",
+      "Url": "https://www.fourfourtwo.com/features/who-are-the-commentators-and-pundits-on-tnt-sports",
+      "ArticleUrl": "https://www.fourfourtwo.com/features/who-are-the-commentators-and-pundits-on-tnt-sports",
+      "ExternalUrl": "https://www.fourfourtwo.com/features/who-are-the-commentators-and-pundits-on-tnt-sports",
+      "PublishedDateTime": "2026-12-07T18:01:01Z",
+      "Provider": {
+        "Name": "FourFourTwo",
+        "DisplayName": "FourFourTwo"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1NAWLT.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Furious Pochettino blames Premier League for Yoro injury",
+      "Abstract": "Furious Pochettino blames Premier League for Yoro injury",
+      "Url": "https://www.telegraph.co.uk/football/2026/12/07/furious-pochettino-blames-premier-league-leny-yoro-injury/",
+      "ArticleUrl": "https://www.telegraph.co.uk/football/2026/12/07/furious-pochettino-blames-premier-league-leny-yoro-injury/",
+      "ExternalUrl": "https://www.telegraph.co.uk/football/2026/12/07/furious-pochettino-blames-premier-league-leny-yoro-injury/",
+      "PublishedDateTime": "2026-12-07T16:10:11Z",
+      "Provider": {
+        "Name": "The Telegraph",
+        "DisplayName": "The Telegraph"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3ddR.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Manchester City findings have exposed a weak point in football regulator’s powers",
+      "Abstract": "Wake up babe. New Manchester City 958-page judgment just dropped. How are you enjoying it so far? Does this new gatefold double album (Unredacted’s Version) hit the spot? Is the content as crisp and moreish as the last? Perhaps not. There is a strong sense here of old material being remastered and repackaged. And as ever, in the current in-between days, perhaps the most interesting aspect is the public response to the publication of the...",
+      "Url": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
+      "PublishedDateTime": "2026-12-07T20:00:39Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3KRP.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Why Mbappe missed Real Madrid training before Arsenal clash",
+      "Abstract": "Why Kylian Mbappe missed Real Madrid training before Arsenal Champions League clash - Concerns over the Real Madrid superstar, with Arsenal up next in the Champions League",
+      "Url": "https://www.standard.co.uk/sport/football/mbappe-missed-real-madrid-training-arsenal-fc-b1308069.html",
+      "ArticleUrl": "https://www.standard.co.uk/sport/football/mbappe-missed-real-madrid-training-arsenal-fc-b1308069.html",
+      "ExternalUrl": "https://www.standard.co.uk/sport/football/mbappe-missed-real-madrid-training-arsenal-fc-b1308069.html",
+      "PublishedDateTime": "2026-12-07T20:00:34Z",
+      "Provider": {
+        "Name": "Evening Standard",
+        "DisplayName": "Evening Standard"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j34pN.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Diallo faces battle to convince doubters after late entrance to race against Infantino",
+      "Abstract": "Philippe Diallo was making his first full address to Uefa’s 55 national associations, outlining the broad strokes of a manifesto to a bloc whose backing he will sorely need. The French Football Federation president will run against Gianni Infantino in the Fifa election next March and one of the key pillars, he explained, was that the governing body should use its resources more smartly. “I don’t believe in a one-size-fits-all approach,” he said....",
+      "Url": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
+      "PublishedDateTime": "2026-12-07T19:45:39Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3PMc.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Wigan Athletic v Doncaster Rovers: Cliff Byrne enjoying improved Rovers returns",
+      "Abstract": "Doncaster Rovers take on a Wigan Athletic side high on confidence in the last-32 of the Football League Trophy but assistant manager Cliff Byrne can see it growing in their camp too.",
+      "Url": "https://www.yorkshirepost.co.uk/sport/football/wigan-athletic-v-doncaster-rovers-cliff-byrne-enjoying-improved-rovers-returns-9491422",
+      "ArticleUrl": "https://www.yorkshirepost.co.uk/sport/football/wigan-athletic-v-doncaster-rovers-cliff-byrne-enjoying-improved-rovers-returns-9491422",
+      "ExternalUrl": "https://www.yorkshirepost.co.uk/sport/football/wigan-athletic-v-doncaster-rovers-cliff-byrne-enjoying-improved-rovers-returns-9491422",
+      "PublishedDateTime": "2026-12-07T20:00:00Z",
+      "Provider": {
+        "Name": "Yorkshire Post",
+        "DisplayName": "Yorkshire Post"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3Ngv.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "FA Cup third-round draw: Chelsea v Manchester United, Forest v Liverpool and more – live reaction",
+      "Abstract": "It’s time for Premier League and Championship sides to enter the competition. Follow the draw with Michael Butler",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
+      "PublishedDateTime": "2026-12-07T20:03:00Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3sBp.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Retro: How Mansfield Town fared the last time they played Tottenham nearly 50 years ago",
+      "Abstract": "As Mansfield Town wait to host Premier League side Tottenham Hotspur in the FA Cup third round, take a look back at the last time these two teams faced each other.",
+      "Url": "https://www.chad.co.uk/sport/football/retro-how-mansfield-town-fared-the-last-time-they-played-tottenham-nearly-50-years-ago-9491661",
+      "ArticleUrl": "https://www.chad.co.uk/sport/football/retro-how-mansfield-town-fared-the-last-time-they-played-tottenham-nearly-50-years-ago-9491661",
+      "ExternalUrl": "https://www.chad.co.uk/sport/football/retro-how-mansfield-town-fared-the-last-time-they-played-tottenham-nearly-50-years-ago-9491661",
+      "PublishedDateTime": "2026-12-07T19:50:50Z",
+      "Provider": {
+        "Name": "Mansfield and Ashfield Chad",
+        "DisplayName": "Mansfield and Ashfield Chad"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2RIP.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Andy Robertson Says Spurs Must Protect Williams-Barnett, 18, After Derby",
+      "Abstract": "Andy Robertson said Tottenham’s players must protect Luca Williams-Barnett after the 1-1 draw with Arsenal, per Sky Sports. Williams-Barnett, 18, played 89 minutes on only his third start for Spurs. Robertson’s cross for Mohammed Kudus was his 64th Premier League assist, equalling the record for a defender. The Left-Back Saw a Teenager Who Defends and…",
+      "Url": "https://futbolchronicle.com/robertson-williams-barnett/",
+      "ArticleUrl": "https://futbolchronicle.com/robertson-williams-barnett/",
+      "ExternalUrl": "https://futbolchronicle.com/robertson-williams-barnett/",
+      "PublishedDateTime": "2026-12-07T20:03:54Z",
+      "Provider": {
+        "Name": "Futbol Chronicle",
+        "DisplayName": "Futbol Chronicle"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2g4oH4.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Calvert-Lewin, 29, Says No One Wanted Him 18 Months Ago",
+      "Abstract": "Dominic Calvert-Lewin scored both goals in Leeds’ 2-1 win over Ipswich on Saturday, the winner a 91st-minute header, per BBC Sport. His eight league goals put him second in the Premier League scoring charts, and only Erling Haaland has scored more from the start of April. The 29-year-old has agreed a new Leeds contract until…",
+      "Url": "https://futbolchronicle.com/calvert-lewin/",
+      "ArticleUrl": "https://futbolchronicle.com/calvert-lewin/",
+      "ExternalUrl": "https://futbolchronicle.com/calvert-lewin/",
+      "PublishedDateTime": "2026-12-07T20:03:11Z",
+      "Provider": {
+        "Name": "Futbol Chronicle",
+        "DisplayName": "Futbol Chronicle"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j399M.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Michael Jordan makes unprompted $20 million donation to former NBA players in act of generosity",
+      "Abstract": "Basketball icon Michael Jordan has donated $20 million to the NBA Players Legacy Fund, the trust that supports former players in their post-athletic lives.",
+      "Url": "https://www.dailymail.com/sport/nba/article-16351479/michael-jordan-donation-nba-players.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nba/article-16351479/michael-jordan-donation-nba-players.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nba/article-16351479/michael-jordan-donation-nba-players.html",
+      "PublishedDateTime": "2026-12-07T19:37:18Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3bBT.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "GK Barry planned to propose to ex Ella Rutherford before split as comments resurface",
+      "Abstract": "Social media sensation GK Barry and her football star ex Ella Rutherford have broken up, with Ella saying \"social media, money and fame are the routes to all evil\"",
+      "Url": "https://www.dailystar.co.uk/showbiz/gk-barry-planned-propose-ex-37954246",
+      "ArticleUrl": "https://www.dailystar.co.uk/showbiz/gk-barry-planned-propose-ex-37954246",
+      "ExternalUrl": "https://www.dailystar.co.uk/showbiz/gk-barry-planned-propose-ex-37954246",
+      "PublishedDateTime": "2026-12-07T19:45:45Z",
+      "Provider": {
+        "Name": "Daily Star",
+        "DisplayName": "Daily Star"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3grF.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -77,31 +377,6 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "How a repeat of fan protest in Champions League could cost Man Utd",
-      "Abstract": "How a repeat of fan protest in Champions League could cost Manchester United - Red Devils host RB Leipzig at Old Trafford, three days on from Carrington bus blockade",
-      "Url": "https://www.standard.co.uk/sport/football/man-utd-fan-protest-champions-league-leipzig-b1308062.html",
-      "ArticleUrl": "https://www.standard.co.uk/sport/football/man-utd-fan-protest-champions-league-leipzig-b1308062.html",
-      "ExternalUrl": "https://www.standard.co.uk/sport/football/man-utd-fan-protest-champions-league-leipzig-b1308062.html",
-      "PublishedDateTime": "2026-12-07T19:32:02Z",
-      "Provider": {
-        "Name": "Evening Standard",
-        "DisplayName": "Evening Standard"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVdJB.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
       "Title": "Cricket-Qeshile, Stubbs steer South Africa to ODI series sweep against Bangladesh",
       "Abstract": "By Nick Said CAPE TOWN, Dec 7 (Reuters) - Makeshift opener Sinethemba Qeshile scored a career-best 90 from 115 balls as South Africa chased a record target at Newlands of 272 to sweep their three-match one-day international series with a three-wicket win against Bangladesh on Monday. Bangladesh won the toss and elected to bat first, posting 271 for nine in their 50 overs on the back of a maiden",
       "Url": "https://www.msn.com/en-gb/news/ar-AA2j3ttB",
@@ -117,56 +392,6 @@
         "Cricket"
       ],
       "Sport": "Cricket",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Hull City's FA Cup third-round opponents confirmed as Premier League Tigers face tricky test",
-      "Abstract": "The Tigers kick off their FA Cup campaign early next month and it'll be a difficult trip for Sergej Jakirovic and his Premier League side",
-      "Url": "https://www.hulldailymail.co.uk/sport/football/football-news/hull-citys-fa-cup-third-11267525",
-      "ArticleUrl": "https://www.hulldailymail.co.uk/sport/football/football-news/hull-citys-fa-cup-third-11267525",
-      "ExternalUrl": "https://www.hulldailymail.co.uk/sport/football/football-news/hull-citys-fa-cup-third-11267525",
-      "PublishedDateTime": "2026-12-07T19:03:52Z",
-      "Provider": {
-        "Name": "Hull Live",
-        "DisplayName": "Hull Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3FCb.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "FA Cup third round draw: Bradford City tie brings back 2013 memories as Leeds United and Hull City face Premier League opposition",
-      "Abstract": "Bradford City drew perhaps the plum tie of the FA Cup third round when they were drawn at home to Premier League leaders Arsenal.",
-      "Url": "https://www.yorkshirepost.co.uk/sport/football/fa-cup-third-round-draw-bradford-city-tie-brings-back-2013-memories-as-leeds-united-and-hull-city-face-premier-league-opposition-9491644",
-      "ArticleUrl": "https://www.yorkshirepost.co.uk/sport/football/fa-cup-third-round-draw-bradford-city-tie-brings-back-2013-memories-as-leeds-united-and-hull-city-face-premier-league-opposition-9491644",
-      "ExternalUrl": "https://www.yorkshirepost.co.uk/sport/football/fa-cup-third-round-draw-bradford-city-tie-brings-back-2013-memories-as-leeds-united-and-hull-city-face-premier-league-opposition-9491644",
-      "PublishedDateTime": "2026-12-07T19:22:58Z",
-      "Provider": {
-        "Name": "Yorkshire Post",
-        "DisplayName": "Yorkshire Post"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3FMx.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
       "TagEvaluationGroups": []
     },
     {
@@ -195,156 +420,6 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "FA Cup third-round draw: Chelsea v Manchester United, Forest v Liverpool and more – live reaction",
-      "Abstract": "It’s time for Premier League and Championship sides to enter the competition. Follow the draw with Michael Butler",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
-      "PublishedDateTime": "2026-12-07T19:38:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3sBp.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Premier League club eye £20m January move for Liverpool's Giorgi Mamardashvili",
-      "Abstract": "Nottingham Forest are reportedly weighing up a January move for Liverpool goalkeeper Giorgi Mamardashvili, with Oliver Glasner’s side said to be prepared to spend around £20 million on the Georgia international.",
-      "Url": "https://www.yardbarker.com/soccer/articles/premier_league_club_eye_20m_january_move_for_liverpools_giorgi_mamardashvili/s1_15953_44676108",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/premier_league_club_eye_20m_january_move_for_liverpools_giorgi_mamardashvili/s1_15953_44676108",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/premier_league_club_eye_20m_january_move_for_liverpools_giorgi_mamardashvili/s1_15953_44676108",
-      "PublishedDateTime": "2026-12-07T19:31:53Z",
-      "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3qYt.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Pochettino calls for Premier League review after Man United's Leny Yoro suffers injury setback",
-      "Abstract": "Mauricio Pochettino has urged the Premier League to review how it handles delayed kick-offs after Leny Yoro was injured in Manchester United’s 3-1 win over Coventry City at Old Trafford.",
-      "Url": "https://www.yardbarker.com/soccer/articles/pochettino_calls_for_premier_league_review_after_man_uniteds_leny_yoro_suffers_injury_setback/s1_15953_44676113",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/pochettino_calls_for_premier_league_review_after_man_uniteds_leny_yoro_suffers_injury_setback/s1_15953_44676113",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/pochettino_calls_for_premier_league_review_after_man_uniteds_leny_yoro_suffers_injury_setback/s1_15953_44676113",
-      "PublishedDateTime": "2026-12-07T19:31:57Z",
-      "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3m3O.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Full FA Cup third round draw with 65 clubs, 32 ties and Newcastle United drawn at home",
-      "Abstract": "The FA Cup third round draw has been made on Monday night. With 65 clubs and 32 ties. Some cracking ties, interesting match-ups. The full FA Cup third round draw...",
-      "Url": "https://www.themag.co.uk/2025/12/full-fa-cup-third-round-draw-with-65-clubs-32-ties-and-newcastle-united-drawn-at-home-newcastle-v-bournemouth/",
-      "ArticleUrl": "https://www.themag.co.uk/2025/12/full-fa-cup-third-round-draw-with-65-clubs-32-ties-and-newcastle-united-drawn-at-home-newcastle-v-bournemouth/",
-      "ExternalUrl": "https://www.themag.co.uk/2025/12/full-fa-cup-third-round-draw-with-65-clubs-32-ties-and-newcastle-united-drawn-at-home-newcastle-v-bournemouth/",
-      "PublishedDateTime": "2025-12-08T19:13:04Z",
-      "Provider": {
-        "Name": "The Mag",
-        "DisplayName": "The Mag"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1U4hEI.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "football"
-      ],
-      "Sport": "football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Jamie Redknapp says Arsenal's Eberechi Eze needs more freedom on the pitch",
-      "Abstract": "Eberechi Eze failed to maintain his impressive goalscoring record against Tottenham as Arsenal were held to a 1-1 draw by the Lilywhites yesterday. Gabriel scored the Gunners’ only goal, while Eze was unable to add to his previous successes against their north London rivals.",
-      "Url": "https://www.yardbarker.com/soccer/articles/jamie_redknapp_says_arsenals_eberechi_eze_needs_more_freedom_on_the_pitch/s1_15968_44676578",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/jamie_redknapp_says_arsenals_eberechi_eze_needs_more_freedom_on_the_pitch/s1_15968_44676578",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/jamie_redknapp_says_arsenals_eberechi_eze_needs_more_freedom_on_the_pitch/s1_15968_44676578",
-      "PublishedDateTime": "2026-12-07T19:32:00Z",
-      "Provider": {
-        "Name": "Just Arsenal",
-        "DisplayName": "Just Arsenal"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3m0s.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Exeter City get Manchester City rematch in FA Cup third round draw",
-      "Abstract": "Grecians get chance for revenge after 10-1 defeat in round three last season",
-      "Url": "https://www.devonlive.com/sport/football/football-news/exeter-city-manchester-city-rematch-11270595",
-      "ArticleUrl": "https://www.devonlive.com/sport/football/football-news/exeter-city-manchester-city-rematch-11270595",
-      "ExternalUrl": "https://www.devonlive.com/sport/football/football-news/exeter-city-manchester-city-rematch-11270595",
-      "PublishedDateTime": "2026-12-07T18:58:39Z",
-      "Provider": {
-        "Name": "Devon Live",
-        "DisplayName": "Devon Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2YN3.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
       "Title": "Ayesha Curry's new career move will keep her away from Stephen Curry for a while",
       "Abstract": "A new chapter is about to begin for the Curry family, but this time the spotlight will be on Ayesha. While Stephen Curry continues to make headlines on the basketball court, his wife has been building a career of her own across entertainment, business and television. From her work as a chef and bestselling author to her lifestyle brand Sweet July, Ayesha has developed several professional projects outside the NBA world. Her acting career is also...",
       "Url": "https://www.marca.com/en/basketball/nba/golden-state-warriors/2026/12/07/ayesha-curry-s-new-career-move-will-keep-her-away-from-stephen-curry-for-while.html",
@@ -360,106 +435,6 @@
         "NBA"
       ],
       "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Former Crawley Town Director of Football says he 'could have done more' to keep Jay Williams at club",
-      "Abstract": "Former Director of Football Edrem Konyar has given his first interview following his departure from Crawley Town.",
-      "Url": "https://www.sussexexpress.co.uk/sport/football/former-crawley-town-director-of-football-says-he-could-have-done-more-to-keep-jay-williams-at-club-9491620",
-      "ArticleUrl": "https://www.sussexexpress.co.uk/sport/football/former-crawley-town-director-of-football-says-he-could-have-done-more-to-keep-jay-williams-at-club-9491620",
-      "ExternalUrl": "https://www.sussexexpress.co.uk/sport/football/former-crawley-town-director-of-football-says-he-could-have-done-more-to-keep-jay-williams-at-club-9491620",
-      "PublishedDateTime": "2026-12-07T19:00:30Z",
-      "Provider": {
-        "Name": "SussexWorld",
-        "DisplayName": "SussexWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3vO7.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
-      "Abstract": "Manchester United will not alter travel plans despite their win against Coventry on Saturday being delayed by 95 minutes because of a fan protest. United play RB Leipzig at Old Trafford in the Champions League on Tuesday and Mauricio Pochettino, their head coach, said preparations will be as normal. RetroReds1878, a United fans collective involved in organising the blockade on Saturday, has stated there will be further protests. United were...",
-      "Url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
-      "PublishedDateTime": "2026-12-07T16:10:45Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2QgO.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Liverpool businessman launches football agency after raising £500,000 for causes including LFC Foundation",
-      "Abstract": "A local businessman who has helped raise around £500,000 for the LFC Foundation launches brand new football agency",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-businessman-launches-football-agency-35022988",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-businessman-launches-football-agency-35022988",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-businessman-launches-football-agency-35022988",
-      "PublishedDateTime": "2026-12-07T18:25:54Z",
-      "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2YDT.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man United and Everton set to host Nations League finals for England - with Wembley unavailable",
-      "Abstract": "BOBBY MANZI: The FA will host a festival of football in the North West with Old Trafford and Everton's Hill Dickinson Stadium hosting matches.",
-      "Url": "https://www.dailymail.com/sport/football/article-16351223/England-set-host-Nations-League-finals.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16351223/England-set-host-Nations-League-finals.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16351223/England-set-host-Nations-League-finals.html",
-      "PublishedDateTime": "2026-12-07T13:58:23Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j26cy.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
       "TagEvaluationGroups": []
     },
     {
@@ -510,31 +485,6 @@
         "NFL"
       ],
       "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Banned NBA player Jontay Porter drops bombshell: 'The league knew about my gambling'",
-      "Abstract": "Jontay Porter, the former Toronto Raptors forward banned for life by the NBA in April 2024, told “60 Minutes” that the league had been warned about his gambling long before it took action against him, a claim the NBA has declined to address.",
-      "Url": "https://lentedesportiva.com/banned-nba-player-jontay-porter-drops-bombshell-the-league-knew-about-my-gambling/?utm_source=msn&utm_medium=syndication",
-      "ArticleUrl": "https://lentedesportiva.com/banned-nba-player-jontay-porter-drops-bombshell-the-league-knew-about-my-gambling/?utm_source=msn&utm_medium=syndication",
-      "ExternalUrl": "https://lentedesportiva.com/banned-nba-player-jontay-porter-drops-bombshell-the-league-knew-about-my-gambling/?utm_source=msn&utm_medium=syndication",
-      "PublishedDateTime": "2026-12-07T17:15:00Z",
-      "Provider": {
-        "Name": "Lente Desportiva",
-        "DisplayName": "Lente Desportiva"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j30Fr.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
       "TagEvaluationGroups": []
     }
   ]
