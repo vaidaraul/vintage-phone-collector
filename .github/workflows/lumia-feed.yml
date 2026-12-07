@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: https://vaidaraul.github.io/vintage-phone-collector/
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -36,29 +36,46 @@ jobs:
         run: node scripts/generate-sports-feed.mjs docs/sports/data/news.json docs/sports/data/scores.json
 
       - name: Commit feeds
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/oneservice.json docs/sports/data/news.json docs/sports/data/scores.json
           if git diff --cached --quiet; then
             echo "feeds unchanged"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore(lumia-535): refresh OneService and Sports feeds"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Configure Pages
+        if: steps.commit.outputs.changed == 'true'
         uses: actions/configure-pages@v5
 
       - name: Build with Jekyll
+        if: steps.commit.outputs.changed == 'true'
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./docs
           destination: ./_site
 
       - name: Upload artifact
+        if: steps.commit.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@v3
 
       - name: Deploy to GitHub Pages
+        id: deploy1
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retry
+        if: steps.commit.outputs.changed == 'true' && steps.deploy1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Retry deploy to GitHub Pages
         id: deployment
+        if: steps.commit.outputs.changed == 'true' && steps.deploy1.outcome == 'failure'
         uses: actions/deploy-pages@v4
