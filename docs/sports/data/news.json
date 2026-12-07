@@ -1,45 +1,20 @@
 {
-  "Updated": "2026-12-06T23:56:43.066Z",
+  "Updated": "2026-12-07T06:53:36.805Z",
   "Value": [
     {
-      "Title": "NFL week 13: Bills v Patriots, Panthers v Vikings and more – live",
-      "Abstract": "Join Graham Searles for Sunday’s action in week 13 of the NFL that includes an AFC East matchup between the Bills and Patriots",
-      "Url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-      "ArticleUrl": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-      "ExternalUrl": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-      "PublishedDateTime": "2026-12-06T23:50:00Z",
+      "Title": "Premier League experts predict where Newcastle United & Sunderland will finish after Tyne-Wear derby",
+      "Abstract": "Premier League data experts Opta predict where Newcastle United and Sunderland will finish.",
+      "Url": "https://www.newcastleworld.com/sport/football/newcastle-united/premier-league-experts-newcastle-united-sunderland-predicted-table-9489103",
+      "ArticleUrl": "https://www.newcastleworld.com/sport/football/newcastle-united/premier-league-experts-newcastle-united-sunderland-predicted-table-9489103",
+      "ExternalUrl": "https://www.newcastleworld.com/sport/football/newcastle-united/premier-league-experts-newcastle-united-sunderland-predicted-table-9489103",
+      "PublishedDateTime": "2026-12-07T06:30:50Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "NewcastleWorld",
+        "DisplayName": "NewcastleWorld"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZeGO.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Tottenham player ratings vs Arsenal - Six 8/10s with Kudus special and Williams-Barnett fearless",
-      "Abstract": "Here are our Tottenham Hotspur player ratings after their draw with Arsenal in the Premier League on Sunday afternoon",
-      "Url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-player-ratings-vs-arsenal-35018972",
-      "ArticleUrl": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-player-ratings-vs-arsenal-35018972",
-      "ExternalUrl": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-player-ratings-vs-arsenal-35018972",
-      "PublishedDateTime": "2026-12-06T18:33:11Z",
-      "Provider": {
-        "Name": "Football London",
-        "DisplayName": "Football London"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYOMb.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYp2d.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -52,19 +27,37 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "ESPN analysts slam Indiana's coach for accusing College Football Playoff committee of corruption",
-      "Abstract": "The Indiana Hoosiers were handed the biggest snub of the College Football Playoff and head coach Curt Cignetti voiced his frustration. ESPN's team of analysts didn't like that at all.",
-      "Url": "https://www.dailymail.com/sport/college-football/article-16349667/espn-analyst-indiana-coach-playoff-accusation.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/college-football/article-16349667/espn-analyst-indiana-coach-playoff-accusation.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/college-football/article-16349667/espn-analyst-indiana-coach-playoff-accusation.html",
-      "PublishedDateTime": "2026-12-06T23:21:31Z",
+      "Title": "'I was not happy with the decision' - Ruben Amorim jokes about Ardon Jashari's bicycle kick winner as AC Milan beat Parma for fifth straight win",
+      "Abstract": "Ruben Amorim joked he was initially \"not happy\" with Ardon Jashari's decision to attempt a late bicycle kick before the substitute's acrobatic winner sealed AC Milan's 1-0 victory over Parma. Sunday's hard-fought triumph at San Siro handed the Rossoneri a fifth consecutive Serie A win, moving them level on points with Inter and Roma.",
+      "Url": "https://www.goal.com/en-gb/news/ruben-amorim-jokes-ardon-jashari-bicycle-kick-ac-milan-beat-parma/blt2501698fe66bc3f4?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ArticleUrl": "https://www.goal.com/en-gb/news/ruben-amorim-jokes-ardon-jashari-bicycle-kick-ac-milan-beat-parma/blt2501698fe66bc3f4?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ExternalUrl": "https://www.goal.com/en-gb/news/ruben-amorim-jokes-ardon-jashari-bicycle-kick-ac-milan-beat-parma/blt2501698fe66bc3f4?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "PublishedDateTime": "2026-12-07T06:30:08Z",
+      "Provider": {
+        "Name": "GOAL",
+        "DisplayName": "GOAL"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "NFL fans claim Aaron Rodgers 'was the problem all along' as Steelers remain unbeaten since his exit",
+      "Abstract": "Football fans are pointing the finger at Aaron Rodgers as the Steelers improved to 2-0 since the legendary quarterback's dramatic departure from Pittsburgh.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16350243/NFL-Aaron-Rodgers-Steelers.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16350243/NFL-Aaron-Rodgers-Steelers.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16350243/NFL-Aaron-Rodgers-Steelers.html",
+      "PublishedDateTime": "2026-12-07T05:46:44Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZJ0g.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0aLq.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -77,19 +70,37 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Motor racing-Antonelli fastest in second Sao Paulo practice after Norris tops FP1",
-      "Abstract": "By Gabriel Araujo SAO PAULO, Nov 6 (Reuters) - Newly crowned Formula One champion Kimi Antonelli set the pace in second practice for the Sao Paulo Grand Prix on Friday after McLaren's Lando Norris was fastest in the opening session at Interlagos. Mercedes driver Antonelli topped the timesheets with a lap of one minute 10.763 seconds under dry but humid conditions, with Norris second, 0.253",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2gUh5s",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2gUh5s",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2gUh5s",
-      "PublishedDateTime": "2026-11-06T21:48:34Z",
+      "Title": "Italy v Brazil, Galliera in goal: \"Handanovic is a master, the questions I'd ask Donnarumma\"",
+      "Abstract": "The Italy Under-17 goalkeeper: \"I grew up at Inter, it was Samir who gave me the nickname 'The Cat', the club is a family. In our family we're all good tennis players, but now I dream of the senior national team.\"",
+      "Url": "https://www.gazzetta.it/en/football/national-teams/07-12-2026/carlo-galliera-interview-handanovic-my-idol.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/national-teams/07-12-2026/carlo-galliera-interview-handanovic-my-idol.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/national-teams/07-12-2026/carlo-galliera-interview-handanovic-my-idol.shtml",
+      "PublishedDateTime": "2026-12-07T06:25:36Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
+      },
+      "Images": [],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Elon Musk brands Lewis Hamilton 'hypocrite' after he calls out world's first trillionaire",
+      "Abstract": "Elon Musk has hit out at Lewis Hamilton, branding the Ferrari Formula One driver a 'hypocrite' after Hamilton took aim at the world's first trillionaire",
+      "Url": "https://www.dailystar.co.uk/showbiz/elon-musk-lewis-hamilton-formula-37951016",
+      "ArticleUrl": "https://www.dailystar.co.uk/showbiz/elon-musk-lewis-hamilton-formula-37951016",
+      "ExternalUrl": "https://www.dailystar.co.uk/showbiz/elon-musk-lewis-hamilton-formula-37951016",
+      "PublishedDateTime": "2026-12-07T02:20:08Z",
+      "Provider": {
+        "Name": "Daily Star",
+        "DisplayName": "Daily Star"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gV3jI.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZxES.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -102,19 +113,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup",
-      "Abstract": "The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions forced to play two two-legged playoff rounds after finishing second in their qualifying group, with more points than two group-topping teams that secured automatic progression to next summer’s tournament, but the job was done against Ukraine at Wembley. Three goals contributed to a 7-0...",
-      "Url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-      "PublishedDateTime": "2026-12-06T08:00:50Z",
+      "Title": "Celtic legend is being criminally under utilised as Jury spots one star bombed onto naughty step",
+      "Abstract": "Our top team answer the four big questions facing Scottish football this week",
+      "Url": "https://www.dailyrecord.co.uk/sport/football/football-news/celtic-legend-being-criminally-under-37949805",
+      "ArticleUrl": "https://www.dailyrecord.co.uk/sport/football/football-news/celtic-legend-being-criminally-under-37949805",
+      "ExternalUrl": "https://www.dailyrecord.co.uk/sport/football/football-news/celtic-legend-being-criminally-under-37949805",
+      "PublishedDateTime": "2026-12-07T06:00:00Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Daily Record",
+        "DisplayName": "Daily Record"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXI3q.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVIrN.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -127,19 +138,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Soccer-Ezzalzouli strikes at the death as Betis beat Atletico 6-5 in thriller",
-      "Abstract": "By Philip O'Connor Dec 6 (Reuters) - Real Betis claimed an astonishing 6-5 victory at Atletico Madrid on Sunday, with Abde Ezzalzouli scoring his second goal in the ninth minute of stoppage time to settle an extraordinary 11-goal thriller, while Real Madrid lost further ground in the LaLiga title race after drawing 1-1 at Athletic Bilbao. Atletico were 2-0 up and cruising after 31 minutes but",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2iZa1P",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iZa1P",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iZa1P",
-      "PublishedDateTime": "2026-12-06T23:14:26Z",
+      "Title": "Hero Derby couple who ran grassroots football club for 20 years enjoying new life away from field",
+      "Abstract": "Kenny Sharpe and Kelly Millward's lives revolved around the club since 2005",
+      "Url": "https://www.derbytelegraph.co.uk/news/derby-news/hero-derby-couple-who-ran-11258359",
+      "ArticleUrl": "https://www.derbytelegraph.co.uk/news/derby-news/hero-derby-couple-who-ran-11258359",
+      "ExternalUrl": "https://www.derbytelegraph.co.uk/news/derby-news/hero-derby-couple-who-ran-11258359",
+      "PublishedDateTime": "2026-12-07T06:00:00Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "Derbyshire Live",
+        "DisplayName": "Derbyshire Live"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZ2w7.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0s14.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -152,237 +163,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Los Angeles Chargers officially become first NFL team to be eliminated from playoff contention",
-      "Abstract": "Quarterback Justin Herbert's 2026 campaign only got worse as the once-promising signal caller tossed two more interceptions to tie Daniel Jones for the NFL lead.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16349693/Los-Angeles-Chargers-officially-NFL-team-eliminated-playoff-contention-Justin-Herbert.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16349693/Los-Angeles-Chargers-officially-NFL-team-eliminated-playoff-contention-Justin-Herbert.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16349693/Los-Angeles-Chargers-officially-NFL-team-eliminated-playoff-contention-Justin-Herbert.html",
-      "PublishedDateTime": "2026-12-06T23:00:17Z",
+      "Title": "Andy Murray's expensive new job after tennis left him and wife Kim unable to sleep",
+      "Abstract": "Andy and Kim Murray took on a huge new challenge shortly after his retirement, and fans have now been given behind-the-scenes access.",
+      "Url": "https://www.express.co.uk/sport/tennis/2271721/Andy-Murray-wife-Kim-new-job-Cromlix-Our-Scottish-Hotel-2271721",
+      "ArticleUrl": "https://www.express.co.uk/sport/tennis/2271721/Andy-Murray-wife-Kim-new-job-Cromlix-Our-Scottish-Hotel-2271721",
+      "ExternalUrl": "https://www.express.co.uk/sport/tennis/2271721/Andy-Murray-wife-Kim-new-job-Cromlix-Our-Scottish-Hotel-2271721",
+      "PublishedDateTime": "2026-12-07T06:00:00Z",
       "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZDEi.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0deE.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "NFL"
+        "Tennis"
       ],
-      "Sport": "NFL",
+      "Sport": "Tennis",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "The Bears are for real: Chicago reaches 10-2 for the first time since its last Super Bowl season",
-      "Abstract": "The franchise remains atop the NFC North and sit just one game behind the San Francisco 49ers for the conference’s No. 1 seed. The Chicago Bears are no longer just one of the NFL’s biggest surprises. They’re becoming one of its most convincing Super Bowl contenders. With a 27-9 victory over the Jacksonville Jaguars on Sunday, Chicago improved to 10-2 for the first time since 2006, the last season the franchise reached the Super Bowl. More...",
-      "Url": "https://www.marca.com/en/nfl/chicago-bears/2026/12/07/the-bears-are-for-real-chicago-reaches-10-2-for-the-first-time-since-its-last-super-bowl-season.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/chicago-bears/2026/12/07/the-bears-are-for-real-chicago-reaches-10-2-for-the-first-time-since-its-last-super-bowl-season.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/chicago-bears/2026/12/07/the-bears-are-for-real-chicago-reaches-10-2-for-the-first-time-since-its-last-super-bowl-season.html",
-      "PublishedDateTime": "2026-12-06T23:03:56Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
-      "Abstract": "For the first time in a number of years, Tottenham brought hope into this bitter neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the question that burned was whether they could free themselves from Arsenal’s vice-like grip. Mikel Arteta had overseen seven wins and a draw in the previous eight north London derbies. This fixture has been his. It belonged to Spurs on this occasion. There was a virtuoso performance on...",
-      "Url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
-      "PublishedDateTime": "2026-12-06T18:36:05Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZgFn.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Top photos from Week 13 of the NFL season as the 49ers visit the Giants",
-      "Abstract": "Top photos from Week 13 of the NFL season as the 49ers visit the Giants -",
-      "Url": "https://www.independent.co.uk/news/dallas-cowboys-nfl-new-york-giants-buffalo-bills-new-england-patriots-b3097696.html",
-      "ArticleUrl": "https://www.independent.co.uk/news/dallas-cowboys-nfl-new-york-giants-buffalo-bills-new-england-patriots-b3097696.html",
-      "ExternalUrl": "https://www.independent.co.uk/news/dallas-cowboys-nfl-new-york-giants-buffalo-bills-new-england-patriots-b3097696.html",
-      "PublishedDateTime": "2026-12-06T22:59:10Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZrcD.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
-      "Abstract": "On Sunday afternoon came the latest instalment in the case overshadowing this football season when the Premier League published a 958-page document containing the “full decision” of an independent judicial commission considering more than 100 charges brought against Manchester City for breaching the competition’s financial rules. What we learned The document lays out the thinking and justification behind the commission’s conclusion that City...",
-      "Url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
-      "PublishedDateTime": "2026-12-06T22:00:07Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZqYg.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-Late Hojbjerg strike sends Marseille up to second in Ligue 1",
-      "Abstract": "MARSEILLE, France, Dec 6 (Reuters) - A long-range strike from Pierre-Emile Hojbjerg handed Olympique de Marseille a last-gasp 1-0 victory over Nice in stoppage time on Sunday and lifted them to second place in Ligue 1. The goal came four minutes into stoppage time when the ball fell to the 31-year-old Denmark midfielder outside the penalty area and he unleashed a powerful effort that caught",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2iYUXn",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iYUXn",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iYUXn",
-      "PublishedDateTime": "2026-12-06T22:44:40Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZ9SZ.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-Ezzalzouli grabs late winner as Betis beat Atletico 6-5 in thriller",
-      "Abstract": "By Philip O'Connor Dec 6 (Reuters) - Real Betis claimed an astonishing 6-5 victory at Atletico Madrid on Sunday, with Abde Ezzalzouli scoring his second goal in the ninth minute of stoppage time to settle an extraordinary 11-goal thriller, while Real Madrid lost further ground in the LaLiga title race after drawing 1-1 at Athletic Bilbao. Atletico were 2-0 up and cruising after 31 minutes but",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2iZeZg",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iZeZg",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iZeZg",
-      "PublishedDateTime": "2026-12-06T22:48:53Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZ2w7.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "NFL superstar Jahmyr Gibbs carted off the field after brutal four-man tackle by the Falcons",
-      "Abstract": "The running back, who is in the hunt for the NFL's Most Valuable Player award after another stunning season, saw his leg caught under a rival player against the Atlanta Falcons.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16349575/NFL-superstar-Jahmyr-Gibbs-carted-field-brutal-four-man-tackle-Falcons.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16349575/NFL-superstar-Jahmyr-Gibbs-carted-field-brutal-four-man-tackle-Falcons.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16349575/NFL-superstar-Jahmyr-Gibbs-carted-field-brutal-four-man-tackle-Falcons.html",
-      "PublishedDateTime": "2026-12-06T20:51:27Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZ2cp.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Manchester City executives found to have lied to independent commission",
-      "Abstract": "City were found guilty on over 100 charges laid by the Premier League, with 958-page decision now published.",
-      "Url": "https://content.api.pressassociation.io/v1/item/0b5bb444-b4d8-41cb-b6d9-73b9dce21180",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/0b5bb444-b4d8-41cb-b6d9-73b9dce21180",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/0b5bb444-b4d8-41cb-b6d9-73b9dce21180",
-      "PublishedDateTime": "2026-12-06T22:52:28Z",
-      "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iY7il.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Why Man City still insist they are innocent as damning report released",
-      "Abstract": "Why Man City still insist they are innocent after Premier League publishes damning report - Club has released a fresh statement as appeal hearings due to get underway",
-      "Url": "https://www.standard.co.uk/sport/football/why-man-city-innocent-report-b1307915.html",
-      "ArticleUrl": "https://www.standard.co.uk/sport/football/why-man-city-innocent-report-b1307915.html",
-      "ExternalUrl": "https://www.standard.co.uk/sport/football/why-man-city-innocent-report-b1307915.html",
-      "PublishedDateTime": "2026-12-06T22:55:21Z",
+      "Title": "Arsenal injury update: Odegaard, Saka, Zubimendi latest return dates",
+      "Abstract": "Arsenal injury update: Martin Odegaard, Bukayo Saka, Martin Zubimendi latest news and return dates - Gunners’ captain suffering from illness ahead of Champions League clash",
+      "Url": "https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-odegaard-saka-zubimendi-latest-news-return-dates-b1307905.html",
+      "ArticleUrl": "https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-odegaard-saka-zubimendi-latest-news-return-dates-b1307905.html",
+      "ExternalUrl": "https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-odegaard-saka-zubimendi-latest-news-return-dates-b1307905.html",
+      "PublishedDateTime": "2026-12-07T06:00:11Z",
       "Provider": {
         "Name": "Evening Standard",
         "DisplayName": "Evening Standard"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZhyd.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0ngh.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -395,137 +213,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Manchester City executives found to have lied to independent commission",
-      "Abstract": "City were found guilty on over 100 charges laid by the Premier League, with 958-page decision now published.",
-      "Url": "https://www.irishnews.com/sport/soccer/manchester-city-executives-found-to-have-lied-to-independent-commission-GLI3QQHZMRILDG2WVJRC2CLH4U/",
-      "ArticleUrl": "https://www.irishnews.com/sport/soccer/manchester-city-executives-found-to-have-lied-to-independent-commission-GLI3QQHZMRILDG2WVJRC2CLH4U/",
-      "ExternalUrl": "https://www.irishnews.com/sport/soccer/manchester-city-executives-found-to-have-lied-to-independent-commission-GLI3QQHZMRILDG2WVJRC2CLH4U/",
-      "PublishedDateTime": "2026-12-06T22:52:28Z",
-      "Provider": {
-        "Name": "The Irish News",
-        "DisplayName": "The Irish News"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iY4JB.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Manchester City timeline: trophies, transfers and more than 100 charges",
-      "Abstract": "September 2008 Manchester City bought by Abu Dhabi investors On a dramatic transfer deadline day, the Abu Dhabi United Group (Adug) agrees a £200m takeover of Manchester City. The group, led by Sheikh Mansour bin Zayed al-Nahyan – a member of the Abu Dhabi royal family – buys 90% of the club from Thaksin Shinawatra. The new owners make an immediate impact with the £32.5m signing of Robinho from Real Madrid before the transfer window closes....",
-      "Url": "https://www.theguardian.com/football/2026/sep/25/manchester-city-abu-dhabi-era-trophies-transfers-and-charges",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/sep/25/manchester-city-abu-dhabi-era-trophies-transfers-and-charges",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/sep/25/manchester-city-abu-dhabi-era-trophies-transfers-and-charges",
-      "PublishedDateTime": "2026-12-06T22:44:41Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2cY8DG.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "16 Conclusions from Tottenham 1-1 Arsenal: Kudus, LWB, Robertson, New Spurs and Old Arsenal",
-      "Abstract": "At the risk of getting splinters in the backside, is it okay to think that maybe both Spurs and Arsenal can feel quite good about a point?",
-      "Url": "https://www.football365.com/news/spurs-1-1-arsenal-north-london-derby-draw-kudus-lwb-robertson",
-      "ArticleUrl": "https://www.football365.com/news/spurs-1-1-arsenal-north-london-derby-draw-kudus-lwb-robertson",
-      "ExternalUrl": "https://www.football365.com/news/spurs-1-1-arsenal-north-london-derby-draw-kudus-lwb-robertson",
-      "PublishedDateTime": "2026-12-06T21:40:52Z",
-      "Provider": {
-        "Name": "Football365",
-        "DisplayName": "Football365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYXCN.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Shedeur Sanders silences his doubters by outperforming Joe Burrow",
-      "Abstract": "Shedeur Sanders took advantage of his opportunity and delivered a statement performance.. Shedeur Sanders outplayed Joe Burrow and guided the Cleveland Browns to a surprising 27-10 victory over the Cincinnati Bengals on Sunday. Making the most of his opportunity as a starter, the young quarterback delivered one of the best performances of his NFL career and helped Cleveland secure a crucial win in the playoff race, showing why he could become an...",
-      "Url": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/06/shedeur-sanders-silences-his-doubters-by-outperforming-joe-burrow.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/06/shedeur-sanders-silences-his-doubters-by-outperforming-joe-burrow.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/06/shedeur-sanders-silences-his-doubters-by-outperforming-joe-burrow.html",
-      "PublishedDateTime": "2026-12-06T22:34:11Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-      "Abstract": "The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least nine senior figures at the club were aware they were operating a disguised funding scheme – but not the owner, Sheikh Mansour. The Premier League published the commission’s full 958-page judgment on Sunday afternoon following a lengthy legal wrangle with City, who immediately released a statement saying...",
-      "Url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
-      "PublishedDateTime": "2026-12-06T14:51:44Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYDyE.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Fabregas, did you see that? Crazy 6-5 for Betis at Atletico",
-      "Abstract": "Crazy clash between third and fourth in La Liga: the Andalusians win through an Abde goal in the ninth minute of stoppage time",
-      "Url": "https://www.gazzetta.it/en/football/la-liga/06-12-2026/atletico-madrid-5-6-real-betis-como-s-next-champions-league-opponents-win.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/la-liga/06-12-2026/atletico-madrid-5-6-real-betis-como-s-next-champions-league-opponents-win.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/la-liga/06-12-2026/atletico-madrid-5-6-real-betis-como-s-next-champions-league-opponents-win.shtml",
-      "PublishedDateTime": "2026-12-06T22:26:38Z",
+      "Title": "Today's matches: Venezia vs Sassuolo and Fiorentina vs Cagliari. La Liga also in action",
+      "Abstract": "Matchday 14 of Serie A comes to an end. Eyes are also on the Andalusian derby",
+      "Url": "https://www.gazzetta.it/en/football/italian-football/serie-a/07-12-2026/today-s-matches-serie-and-liga-action.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/07-12-2026/today-s-matches-serie-and-liga-action.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/07-12-2026/today-s-matches-serie-and-liga-action.shtml",
+      "PublishedDateTime": "2026-12-07T05:53:42Z",
       "Provider": {
         "Name": "La Gazzetta dello Sport EN",
         "DisplayName": "La Gazzetta dello Sport EN"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZr2E.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0rYt.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -538,19 +238,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Manchester United target major behind-the-scenes appointment before January transfer window",
-      "Abstract": "Manchester United are reportedly considering a move for former Chelsea director of football Michael Emenalo, with Jordi Cruyff and Paul Mitchell also emerging as leading candidates to fill the club’s vacant recruitment position.",
-      "Url": "https://www.yardbarker.com/soccer/articles/manchester_united_target_major_behind_the_scenes_appointment_before_january_transfer_window/s1_15953_44674079",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/manchester_united_target_major_behind_the_scenes_appointment_before_january_transfer_window/s1_15953_44674079",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/manchester_united_target_major_behind_the_scenes_appointment_before_january_transfer_window/s1_15953_44674079",
-      "PublishedDateTime": "2026-12-06T22:19:44Z",
+      "Title": "Daniel Farke makes Dominic Calvert-Lewin golden boot claim after Leeds United rescue act",
+      "Abstract": "The Leeds United striker is on eight goals from 14 Premier League matches this season",
+      "Url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-dominic-calvert-35016456",
+      "ArticleUrl": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-dominic-calvert-35016456",
+      "ExternalUrl": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-dominic-calvert-35016456",
+      "PublishedDateTime": "2026-12-07T05:00:00Z",
       "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
+        "Name": "Leeds Live",
+        "DisplayName": "Leeds Live"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYPMe.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXIFc.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -563,12 +263,87 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "What did Joe Burrow really say to Shedeur Sanders after the Browns' win over the Bengals?",
-      "Abstract": "The Browns shut down Joe Burrow and Shedeur Sanders ran wild, but the moment everyone is talking about came after the game, when Burrow went looking for his rival.. Joe Burrow had a rough afternoon against the Cleveland Browns on Sunday, but the loss didn't stop the Cincinnati Bengals quarterback from seeking out Shedeur Sanders after the game. After Cleveland's 27-10 victory became official, the two quarterbacks met at midfield, exchanged a few...",
-      "Url": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/06/what-did-joe-burrow-really-say-to-shedeur-sanders-after-the-browns-win-over-the-bengals.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/06/what-did-joe-burrow-really-say-to-shedeur-sanders-after-the-browns-win-over-the-bengals.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/06/what-did-joe-burrow-really-say-to-shedeur-sanders-after-the-browns-win-over-the-bengals.html",
-      "PublishedDateTime": "2026-12-06T22:08:14Z",
+      "Title": "Ex-NBA player Jontay Porter admits to betting $500million and rigging games to pay off major debt",
+      "Abstract": "Jontay Porter wagered roughly $500 million between late 2020 and March of 2024, stole from his family to repay debts and snuck a burner phone into rehab, he told CBS.",
+      "Url": "https://www.dailymail.com/sport/nba/article-16350099/Ex-NBA-player-Jontay-Porter-500million-rigging-games-gambling.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nba/article-16350099/Ex-NBA-player-Jontay-Porter-500million-rigging-games-gambling.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nba/article-16350099/Ex-NBA-player-Jontay-Porter-500million-rigging-games-gambling.html",
+      "PublishedDateTime": "2026-12-07T04:26:36Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0kkj.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Andoni Iraola faces major Dominik Szoboszlai decision as Liverpool issue exposed",
+      "Abstract": "Liverpool are next up against Porto in the Champions League with Andoni Iraola facing some selection posers",
+      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-dominik-35018509",
+      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-dominik-35018509",
+      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-dominik-35018509",
+      "PublishedDateTime": "2026-12-07T05:00:00Z",
+      "Provider": {
+        "Name": "Liverpool Echo",
+        "DisplayName": "Liverpool Echo"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0krS.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Tyler Dibling sends message to David Moyes but transfer regret comes back to haunt Everton",
+      "Abstract": "Theo Squires provides the big talking points from Everton's 2-2 draw with Fulham in the Premier League on Sunday",
+      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/tyler-dibling-sends-message-david-35019166",
+      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/tyler-dibling-sends-message-david-35019166",
+      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/tyler-dibling-sends-message-david-35019166",
+      "PublishedDateTime": "2026-12-07T05:00:00Z",
+      "Provider": {
+        "Name": "Liverpool Echo",
+        "DisplayName": "Liverpool Echo"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZXIf.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "An Eagles legend thinks Joe Milton is better than Jalen Hurts, and a big decision could be coming in Philadelphia",
+      "Abstract": "With the young quarterback showing flashes and Hurts’ future under the microscope, could the Eagles face a difficult decision ahead?. While the NFL and the NFLPA continue their joint investigation into the circumstances surrounding the blood clot Jalen Hurts suffered after the Week 4 game against the Los Angeles Rams, and with no updates on his medical status, one former Philadelphia Eagles player decided to stir up controversy. Asante Samuel...",
+      "Url": "https://www.marca.com/en/nfl/philadelphia-eagles/2026/12/07/an-eagles-legend-thinks-joe-milton-is-better-than-jalen-hurts-and-big-decision-could-be-coming-in-philadelphia.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/philadelphia-eagles/2026/12/07/an-eagles-legend-thinks-joe-milton-is-better-than-jalen-hurts-and-big-decision-could-be-coming-in-philadelphia.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/philadelphia-eagles/2026/12/07/an-eagles-legend-thinks-joe-milton-is-better-than-jalen-hurts-and-big-decision-could-be-coming-in-philadelphia.html",
+      "PublishedDateTime": "2026-12-07T04:44:31Z",
       "Provider": {
         "Name": "MARCA",
         "DisplayName": "MARCA"
@@ -581,46 +356,71 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Brian Scovell, the Daily Mail's legendary former senior football and cricket writer, dies aged 91",
-      "Abstract": "Scovell, known simply as 'Scovs' to his many friends, stood out for his indefatigability as well as for his journalistic excellence.",
-      "Url": "https://www.dailymail.com/sport/football/article-16349583/Brian-Scovell-Daily-Mails-legendary-former-senior-football-cricket-writer-dies-aged-91.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16349583/Brian-Scovell-Daily-Mails-legendary-former-senior-football-cricket-writer-dies-aged-91.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16349583/Brian-Scovell-Daily-Mails-legendary-former-senior-football-cricket-writer-dies-aged-91.html",
-      "PublishedDateTime": "2026-12-06T21:09:47Z",
+      "Title": "Jayden Daniels' injury troubles continue as Commanders star is carted off",
+      "Abstract": "Daniels, whose NFL career has been plagued by injury, hurt his ankle after falling under offensive lineman Brandon Coleman, who is 6ft 6ins and 320lbs.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16349345/Jayden-Daniels-injury-troubles-continue-Commanders-star-carted-getting-stepped-burly-teammate.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16349345/Jayden-Daniels-injury-troubles-continue-Commanders-star-carted-getting-stepped-burly-teammate.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16349345/Jayden-Daniels-injury-troubles-continue-Commanders-star-carted-getting-stepped-burly-teammate.html",
+      "PublishedDateTime": "2026-12-06T18:30:58Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYXfd.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYWFK.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Cricket"
+        "NFL"
       ],
-      "Sport": "Cricket",
+      "Sport": "NFL",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "The biggest news of the week in the NBA: LeBron James has reportedly decided when he will retire",
-      "Abstract": "Boosie Badazz claims that he had a conversation with the Philadelphia 76ers star and that the player himself told him how many more seasons he plans to play. However, LeBron has not yet confirmed that information.. LeBron James could still have three more seasons ahead of him in the NBA. At least that is what American rapper Boosie Badazz claims, saying that he had a conversation with the Philadelphia 76ers player and received first-hand news...",
-      "Url": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/06/the-biggest-news-of-the-week-in-the-nba-lebron-james-has-reportedly-decided-when-he-will-retire.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/06/the-biggest-news-of-the-week-in-the-nba-lebron-james-has-reportedly-decided-when-he-will-retire.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/06/the-biggest-news-of-the-week-in-the-nba-lebron-james-has-reportedly-decided-when-he-will-retire.html",
-      "PublishedDateTime": "2026-12-06T20:50:57Z",
+      "Title": "Soccer-The week in Asian football",
+      "Abstract": "By Michael Church Dec 7 (Reuters) - Talking points from the week in Asian football: MARTINELLI DOUBLE DOWNS AL-DIRIYAH AS AL-HILAL STAY ON TOP Gabriel Martinelli scored a goal either side of Ollie Watkins' close-range finish as Al-Hilal won 3-0 against Al-Diriyah on Wednesday to remain in pole position in the Saudi Pro League. Simone Inzaghi's side hold a two-point lead over defending",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2iZX8Q",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iZX8Q",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iZX8Q",
+      "PublishedDateTime": "2026-12-07T03:27:55Z",
       "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
       },
       "Images": [],
       "Categories": [
-        "NBA"
+        "Football"
       ],
-      "Sport": "NBA",
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Soccer-The week in Asian football",
+      "Abstract": "By Michael Church Dec 7 (Reuters) - Talking points from the week in Asian football: MARTINELLI DOUBLE DOWNS AL-DIRIYAH AS AL-HILAL STAY ON TOP Gabriel Martinelli scored a goal either side of Ollie Watkins' close-range finish as Al-Hilal won 3-0 against Al-Diriyah on Wednesday to remain in pole position in the Saudi Pro League. Simone Inzaghi's side hold a two-point lead over defending",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2iZIfa",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2iZIfa",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2iZIfa",
+      "PublishedDateTime": "2026-12-07T03:15:04Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iZIf4.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
       "TagEvaluationGroups": []
     }
   ]
