@@ -1,20 +1,113 @@
 {
-  "Updated": "2026-12-07T20:31:34.567Z",
+  "Updated": "2026-12-08T06:59:31.003Z",
   "Value": [
     {
-      "Title": "Channel 4's Formula 1 Presenting Team Signs off After Abu Dhabi Finale, With Coverage Set To Continue",
-      "Abstract": "",
-      "Url": "https://www.ibtimes.co.uk/channel-4-f1-presenting-team-final-appearance-1837278",
-      "ArticleUrl": "https://www.ibtimes.co.uk/channel-4-f1-presenting-team-final-appearance-1837278",
-      "ExternalUrl": "https://www.ibtimes.co.uk/channel-4-f1-presenting-team-final-appearance-1837278",
-      "PublishedDateTime": "2026-12-07T20:07:25Z",
+      "Title": "Today's matches: Champions League, eyes on Roma-Sporting and Napoli-Club Brugge. Serie B also in action",
+      "Abstract": "Anticipation also builds for the European big match between Barcelona and Manchester City",
+      "Url": "https://www.gazzetta.it/en/football/champions-league/08-12-2026/today-s-matches-champions-league-and-serie-b-action.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/champions-league/08-12-2026/today-s-matches-champions-league-and-serie-b-action.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/champions-league/08-12-2026/today-s-matches-champions-league-and-serie-b-action.shtml",
+      "PublishedDateTime": "2026-12-08T06:32:43Z",
       "Provider": {
-        "Name": "IBTimes UK",
-        "DisplayName": "IBTimes UK"
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Newcastle United hit with double £67m blow v Ipswich Town - 20y/o set to be called upon",
+      "Abstract": "Newcastle United have been hit with a double blow ahead of their Premier League trip to Ipswich Town on Saturday.",
+      "Url": "https://www.newcastleworld.com/sport/football/newcastle-united/newcastle-united-double-blow-tino-livramento-amar-dedic-9490623",
+      "ArticleUrl": "https://www.newcastleworld.com/sport/football/newcastle-united/newcastle-united-double-blow-tino-livramento-amar-dedic-9490623",
+      "ExternalUrl": "https://www.newcastleworld.com/sport/football/newcastle-united/newcastle-united-double-blow-tino-livramento-amar-dedic-9490623",
+      "PublishedDateTime": "2026-12-08T06:30:52Z",
+      "Provider": {
+        "Name": "NewcastleWorld",
+        "DisplayName": "NewcastleWorld"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3NmS.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j08bz.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Old rivalry! Former Porto prodigy Rodrigo Mora admits scoring against Sporting CP 'always feels special' as he hails Gian Piero Gasperini at AS Roma",
+      "Abstract": "AS Roma attacking midfielder Rodrigo Mora has admitted scoring against Sporting CP \"always feels a bit different\" because of his Porto roots ahead of Tuesday's Champions League showdown. The 19-year-old Portugal international also dismissed rumours of tension with Porto coach Francesco Farioli and praised Gian Piero Gasperini's influence.",
+      "Url": "https://www.goal.com/en-gb/news/rodrigo-mora-as-roma-sporting-cp-champions-league-porto/blt9a260be36d98cd19?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ArticleUrl": "https://www.goal.com/en-gb/news/rodrigo-mora-as-roma-sporting-cp-champions-league-porto/blt9a260be36d98cd19?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ExternalUrl": "https://www.goal.com/en-gb/news/rodrigo-mora-as-roma-sporting-cp-champions-league-porto/blt9a260be36d98cd19?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "PublishedDateTime": "2026-12-08T06:34:35Z",
+      "Provider": {
+        "Name": "GOAL",
+        "DisplayName": "GOAL"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j51NR.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Jarrod Bowen's valuation drops from £100m to just £18-25m according to football finance expert",
+      "Abstract": "A former Everton chief executive now advising clubs has pitched the West Ham captain at a fraction of his old asking price, with a calf injury and a season in the Championship both weighing on the number.",
+      "Url": "https://lentedesportiva.com/jarrod-bowens-valuation-drops-from-100m-to-just-18-25m-according-to-football-finance-expert/?utm_source=msn&utm_medium=syndication",
+      "ArticleUrl": "https://lentedesportiva.com/jarrod-bowens-valuation-drops-from-100m-to-just-18-25m-according-to-football-finance-expert/?utm_source=msn&utm_medium=syndication",
+      "ExternalUrl": "https://lentedesportiva.com/jarrod-bowens-valuation-drops-from-100m-to-just-18-25m-according-to-football-finance-expert/?utm_source=msn&utm_medium=syndication",
+      "PublishedDateTime": "2026-12-08T06:30:00Z",
+      "Provider": {
+        "Name": "Lente Desportiva",
+        "DisplayName": "Lente Desportiva"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j5rhU.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Thyssenkrupp flags automotive restructuring as sector crisis bites",
+      "Abstract": "ESSEN, Germany, Dec 8 (Reuters) - German industrial conglomerate Thyssenkrupp on Tuesday said it booked €400 million in restructuring expenses, including at its automotive division, and warned of further structural steps at the division, which has been engulfed in a broader sector downturn. Thyssenkrupp, which noted a \"persistently difficult market environment\" in the automotive sector, also said",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2j56DA",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2j56DA",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2j56DA",
+      "PublishedDateTime": "2026-12-08T06:03:57Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j5r2z.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -27,94 +120,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "TNT Sports commentators and pundits for this week's European football",
-      "Abstract": "TNT Sports is showing the Champions League, Europa League and Conference League last-16 second legs this week",
-      "Url": "https://www.fourfourtwo.com/features/who-are-the-commentators-and-pundits-on-tnt-sports",
-      "ArticleUrl": "https://www.fourfourtwo.com/features/who-are-the-commentators-and-pundits-on-tnt-sports",
-      "ExternalUrl": "https://www.fourfourtwo.com/features/who-are-the-commentators-and-pundits-on-tnt-sports",
-      "PublishedDateTime": "2026-12-07T18:01:01Z",
-      "Provider": {
-        "Name": "FourFourTwo",
-        "DisplayName": "FourFourTwo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1NAWLT.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Furious Pochettino blames Premier League for Yoro injury",
-      "Abstract": "Furious Pochettino blames Premier League for Yoro injury",
-      "Url": "https://www.telegraph.co.uk/football/2026/12/07/furious-pochettino-blames-premier-league-leny-yoro-injury/",
-      "ArticleUrl": "https://www.telegraph.co.uk/football/2026/12/07/furious-pochettino-blames-premier-league-leny-yoro-injury/",
-      "ExternalUrl": "https://www.telegraph.co.uk/football/2026/12/07/furious-pochettino-blames-premier-league-leny-yoro-injury/",
-      "PublishedDateTime": "2026-12-07T16:10:11Z",
-      "Provider": {
-        "Name": "The Telegraph",
-        "DisplayName": "The Telegraph"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3ddR.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Manchester City findings have exposed a weak point in football regulator’s powers",
-      "Abstract": "Wake up babe. New Manchester City 958-page judgment just dropped. How are you enjoying it so far? Does this new gatefold double album (Unredacted’s Version) hit the spot? Is the content as crisp and moreish as the last? Perhaps not. There is a strong sense here of old material being remastered and repackaged. And as ever, in the current in-between days, perhaps the most interesting aspect is the public response to the publication of the...",
-      "Url": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
-      "PublishedDateTime": "2026-12-07T20:00:39Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3KRP.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Why Mbappe missed Real Madrid training before Arsenal clash",
-      "Abstract": "Why Kylian Mbappe missed Real Madrid training before Arsenal Champions League clash - Concerns over the Real Madrid superstar, with Arsenal up next in the Champions League",
-      "Url": "https://www.standard.co.uk/sport/football/mbappe-missed-real-madrid-training-arsenal-fc-b1308069.html",
-      "ArticleUrl": "https://www.standard.co.uk/sport/football/mbappe-missed-real-madrid-training-arsenal-fc-b1308069.html",
-      "ExternalUrl": "https://www.standard.co.uk/sport/football/mbappe-missed-real-madrid-training-arsenal-fc-b1308069.html",
-      "PublishedDateTime": "2026-12-07T20:00:34Z",
+      "Title": "How to watch Man Utd vs RB Leipzig: TV channel and live stream",
+      "Abstract": "How to watch Manchester United vs RB Leipzig: TV channel and live stream for Champions League today - Man United are eyeing back-to-back wins to boost hopes of a top-eight finish",
+      "Url": "https://www.standard.co.uk/sport/football/how-to-watch-man-utd-vs-rb-leipzig-tv-channel-live-stream-champions-league-today-b1308066.html",
+      "ArticleUrl": "https://www.standard.co.uk/sport/football/how-to-watch-man-utd-vs-rb-leipzig-tv-channel-live-stream-champions-league-today-b1308066.html",
+      "ExternalUrl": "https://www.standard.co.uk/sport/football/how-to-watch-man-utd-vs-rb-leipzig-tv-channel-live-stream-champions-league-today-b1308066.html",
+      "PublishedDateTime": "2026-12-08T06:00:59Z",
       "Provider": {
         "Name": "Evening Standard",
         "DisplayName": "Evening Standard"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j34pN.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j5r6Y.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -127,19 +145,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Diallo faces battle to convince doubters after late entrance to race against Infantino",
-      "Abstract": "Philippe Diallo was making his first full address to Uefa’s 55 national associations, outlining the broad strokes of a manifesto to a bloc whose backing he will sorely need. The French Football Federation president will run against Gianni Infantino in the Fifa election next March and one of the key pillars, he explained, was that the governing body should use its resources more smartly. “I don’t believe in a one-size-fits-all approach,” he said....",
-      "Url": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
-      "PublishedDateTime": "2026-12-07T19:45:39Z",
+      "Title": "\"Zlatan is football\", turned into \"Zlatan is Mobland\"",
+      "Abstract": "Set photos from London place the 45-year-old Swede on the set of MobLand Season 3 in full villain uniform, reportedly working as the muscle for new big bad Stanley Tucci.",
+      "Url": "https://lentedesportiva.com/zlatan-is-football-turned-into-zlatan-is-mobland/?utm_source=msn&utm_medium=syndication",
+      "ArticleUrl": "https://lentedesportiva.com/zlatan-is-football-turned-into-zlatan-is-mobland/?utm_source=msn&utm_medium=syndication",
+      "ExternalUrl": "https://lentedesportiva.com/zlatan-is-football-turned-into-zlatan-is-mobland/?utm_source=msn&utm_medium=syndication",
+      "PublishedDateTime": "2026-12-08T06:00:00Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Lente Desportiva",
+        "DisplayName": "Lente Desportiva"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3PMc.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j51yH.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -152,19 +170,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Wigan Athletic v Doncaster Rovers: Cliff Byrne enjoying improved Rovers returns",
-      "Abstract": "Doncaster Rovers take on a Wigan Athletic side high on confidence in the last-32 of the Football League Trophy but assistant manager Cliff Byrne can see it growing in their camp too.",
-      "Url": "https://www.yorkshirepost.co.uk/sport/football/wigan-athletic-v-doncaster-rovers-cliff-byrne-enjoying-improved-rovers-returns-9491422",
-      "ArticleUrl": "https://www.yorkshirepost.co.uk/sport/football/wigan-athletic-v-doncaster-rovers-cliff-byrne-enjoying-improved-rovers-returns-9491422",
-      "ExternalUrl": "https://www.yorkshirepost.co.uk/sport/football/wigan-athletic-v-doncaster-rovers-cliff-byrne-enjoying-improved-rovers-returns-9491422",
-      "PublishedDateTime": "2026-12-07T20:00:00Z",
+      "Title": "Monday’s briefing: Michael Owen criticises Mohamed Salah for Liverpool outburst",
+      "Abstract": "The former Liverpool striker took to social media to voice his opinion on Salah’s explosive interview after Saturday’s 3-3 draw at Leeds.",
+      "Url": "https://content.api.pressassociation.io/v1/item/324ab52c-ec41-4f8e-b367-57965f207d10",
+      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/324ab52c-ec41-4f8e-b367-57965f207d10",
+      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/324ab52c-ec41-4f8e-b367-57965f207d10",
+      "PublishedDateTime": "2025-12-08T09:00:37Z",
       "Provider": {
-        "Name": "Yorkshire Post",
-        "DisplayName": "Yorkshire Post"
+        "Name": "PA Sport",
+        "DisplayName": "PA Sport"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3Ngv.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1RUxjK.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -177,19 +195,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "FA Cup third-round draw: Chelsea v Manchester United, Forest v Liverpool and more – live reaction",
-      "Abstract": "It’s time for Premier League and Championship sides to enter the competition. Follow the draw with Michael Butler",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
-      "PublishedDateTime": "2026-12-07T20:03:00Z",
+      "Title": "Ex-Preston North End coach climbs Ben Nevis after beating leukaemia thanks to experiment drug trial",
+      "Abstract": "Mark Emmerton, a former football coach, has made a remarkable recovery from chronic myeloid leukaemia (CML) after taking part in a clinical trial of a new treatment",
+      "Url": "https://www.lep.co.uk/news/mark-emmerton-leukaemia-dasatinib-ben-nevis-clinical-trial-9490910",
+      "ArticleUrl": "https://www.lep.co.uk/news/mark-emmerton-leukaemia-dasatinib-ben-nevis-clinical-trial-9490910",
+      "ExternalUrl": "https://www.lep.co.uk/news/mark-emmerton-leukaemia-dasatinib-ben-nevis-clinical-trial-9490910",
+      "PublishedDateTime": "2026-12-08T05:30:17Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Lancashire Post",
+        "DisplayName": "Lancashire Post"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3sBp.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j4Pdq.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -202,44 +220,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Retro: How Mansfield Town fared the last time they played Tottenham nearly 50 years ago",
-      "Abstract": "As Mansfield Town wait to host Premier League side Tottenham Hotspur in the FA Cup third round, take a look back at the last time these two teams faced each other.",
-      "Url": "https://www.chad.co.uk/sport/football/retro-how-mansfield-town-fared-the-last-time-they-played-tottenham-nearly-50-years-ago-9491661",
-      "ArticleUrl": "https://www.chad.co.uk/sport/football/retro-how-mansfield-town-fared-the-last-time-they-played-tottenham-nearly-50-years-ago-9491661",
-      "ExternalUrl": "https://www.chad.co.uk/sport/football/retro-how-mansfield-town-fared-the-last-time-they-played-tottenham-nearly-50-years-ago-9491661",
-      "PublishedDateTime": "2026-12-07T19:50:50Z",
+      "Title": "Dame Jessica Ennis-Hill surprises wheelchair tennis prodigy Matt Knoesen, based near Ashford, with the SportsAid One-to-Watch 2026 award",
+      "Abstract": "",
+      "Url": "https://www.kentonline.co.uk/ashford/sport/olympic-legend-surprises-tennis-prodigy-with-top-award-348158/",
+      "ArticleUrl": "https://www.kentonline.co.uk/ashford/sport/olympic-legend-surprises-tennis-prodigy-with-top-award-348158/",
+      "ExternalUrl": "https://www.kentonline.co.uk/ashford/sport/olympic-legend-surprises-tennis-prodigy-with-top-award-348158/",
+      "PublishedDateTime": "2026-12-08T05:00:00Z",
       "Provider": {
-        "Name": "Mansfield and Ashfield Chad",
-        "DisplayName": "Mansfield and Ashfield Chad"
+        "Name": "Kent Online",
+        "DisplayName": "Kent Online"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2RIP.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j4sLG.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Football"
+        "Tennis"
       ],
-      "Sport": "Football",
+      "Sport": "Tennis",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Andy Robertson Says Spurs Must Protect Williams-Barnett, 18, After Derby",
-      "Abstract": "Andy Robertson said Tottenham’s players must protect Luca Williams-Barnett after the 1-1 draw with Arsenal, per Sky Sports. Williams-Barnett, 18, played 89 minutes on only his third start for Spurs. Robertson’s cross for Mohammed Kudus was his 64th Premier League assist, equalling the record for a defender. The Left-Back Saw a Teenager Who Defends and…",
-      "Url": "https://futbolchronicle.com/robertson-williams-barnett/",
-      "ArticleUrl": "https://futbolchronicle.com/robertson-williams-barnett/",
-      "ExternalUrl": "https://futbolchronicle.com/robertson-williams-barnett/",
-      "PublishedDateTime": "2026-12-07T20:03:54Z",
+      "Title": "FPL Gameweek 14 Tips: Fantasy Football Must-Haves, Captain Picks and Injury Report",
+      "Abstract": "",
+      "Url": "https://extratimetalk.com/fpl-gameweek-14-tips-must-haves-captain-injury/",
+      "ArticleUrl": "https://extratimetalk.com/fpl-gameweek-14-tips-must-haves-captain-injury/",
+      "ExternalUrl": "https://extratimetalk.com/fpl-gameweek-14-tips-must-haves-captain-injury/",
+      "PublishedDateTime": "2026-12-05T09:41:37Z",
       "Provider": {
-        "Name": "Futbol Chronicle",
-        "DisplayName": "Futbol Chronicle"
+        "Name": "ExtraTime Talk",
+        "DisplayName": "ExtraTime Talk"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2g4oH4.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j4nuj.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -252,230 +270,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Calvert-Lewin, 29, Says No One Wanted Him 18 Months Ago",
-      "Abstract": "Dominic Calvert-Lewin scored both goals in Leeds’ 2-1 win over Ipswich on Saturday, the winner a 91st-minute header, per BBC Sport. His eight league goals put him second in the Premier League scoring charts, and only Erling Haaland has scored more from the start of April. The 29-year-old has agreed a new Leeds contract until…",
-      "Url": "https://futbolchronicle.com/calvert-lewin/",
-      "ArticleUrl": "https://futbolchronicle.com/calvert-lewin/",
-      "ExternalUrl": "https://futbolchronicle.com/calvert-lewin/",
-      "PublishedDateTime": "2026-12-07T20:03:11Z",
-      "Provider": {
-        "Name": "Futbol Chronicle",
-        "DisplayName": "Futbol Chronicle"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j399M.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Michael Jordan makes unprompted $20 million donation to former NBA players in act of generosity",
-      "Abstract": "Basketball icon Michael Jordan has donated $20 million to the NBA Players Legacy Fund, the trust that supports former players in their post-athletic lives.",
-      "Url": "https://www.dailymail.com/sport/nba/article-16351479/michael-jordan-donation-nba-players.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nba/article-16351479/michael-jordan-donation-nba-players.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nba/article-16351479/michael-jordan-donation-nba-players.html",
-      "PublishedDateTime": "2026-12-07T19:37:18Z",
+      "Title": "NFL fans claim Troy Aikman looks like he 'wants to punch' Joe Buck in 'awkward' broadcast",
+      "Abstract": "The in-booth friction between ESPN's Joe Buck and Troy Aikman was once again palpable on Monday Night Football, according to a growing number of viewers.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16352749/NFL-fans-Troy-Aikman-Joe-Buck-MNF-ESPN.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16352749/NFL-fans-Troy-Aikman-Joe-Buck-MNF-ESPN.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16352749/NFL-fans-Troy-Aikman-Joe-Buck-MNF-ESPN.html",
+      "PublishedDateTime": "2026-12-08T04:23:02Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3bBT.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "GK Barry planned to propose to ex Ella Rutherford before split as comments resurface",
-      "Abstract": "Social media sensation GK Barry and her football star ex Ella Rutherford have broken up, with Ella saying \"social media, money and fame are the routes to all evil\"",
-      "Url": "https://www.dailystar.co.uk/showbiz/gk-barry-planned-propose-ex-37954246",
-      "ArticleUrl": "https://www.dailystar.co.uk/showbiz/gk-barry-planned-propose-ex-37954246",
-      "ExternalUrl": "https://www.dailystar.co.uk/showbiz/gk-barry-planned-propose-ex-37954246",
-      "PublishedDateTime": "2026-12-07T19:45:45Z",
-      "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3grF.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Gala stay within five points of top of table after tenth bonus-point win of this rugby season",
-      "Abstract": "Gala remain within five points of pole position in Arnold Clark National League Division 1 after registering their tenth bonus-point win of this rugby season at home to Biggar on Saturday.",
-      "Url": "https://www.thesouthernreporter.co.uk/sport/rugby-union/gala-stay-within-five-points-of-top-of-table-after-tenth-bonus-point-win-of-this-rugby-season-9491654",
-      "ArticleUrl": "https://www.thesouthernreporter.co.uk/sport/rugby-union/gala-stay-within-five-points-of-top-of-table-after-tenth-bonus-point-win-of-this-rugby-season-9491654",
-      "ExternalUrl": "https://www.thesouthernreporter.co.uk/sport/rugby-union/gala-stay-within-five-points-of-top-of-table-after-tenth-bonus-point-win-of-this-rugby-season-9491654",
-      "PublishedDateTime": "2026-12-07T19:38:13Z",
-      "Provider": {
-        "Name": "The Southern Reporter",
-        "DisplayName": "The Southern Reporter"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3Naf.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Rugby"
-      ],
-      "Sport": "Rugby",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "FA Cup draw: Man Utd, Liverpool, Arsenal, Chelsea, Spurs learn third-round opponents",
-      "Abstract": "The most anticipated draw in English football has arrived as the 32 FA Cup third-round fixtures are confirmed.",
-      "Url": "https://www.express.co.uk/sport/football/2272136/FA-Cup-third-round-draw-LIVE-2272136",
-      "ArticleUrl": "https://www.express.co.uk/sport/football/2272136/FA-Cup-third-round-draw-LIVE-2272136",
-      "ExternalUrl": "https://www.express.co.uk/sport/football/2272136/FA-Cup-third-round-draw-LIVE-2272136",
-      "PublishedDateTime": "2026-12-07T19:36:14Z",
-      "Provider": {
-        "Name": "Daily Express",
-        "DisplayName": "Daily Express"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2lJm.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Cricket-Qeshile, Stubbs steer South Africa to ODI series sweep against Bangladesh",
-      "Abstract": "By Nick Said CAPE TOWN, Dec 7 (Reuters) - Makeshift opener Sinethemba Qeshile scored a career-best 90 from 115 balls as South Africa chased a record target at Newlands of 272 to sweep their three-match one-day international series with a three-wicket win against Bangladesh on Monday. Bangladesh won the toss and elected to bat first, posting 271 for nine in their 50 overs on the back of a maiden",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2j3ttB",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2j3ttB",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2j3ttB",
-      "PublishedDateTime": "2026-12-07T19:39:58Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [],
-      "Categories": [
-        "Cricket"
-      ],
-      "Sport": "Cricket",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Top Tottenham Hotspur Talent Yusuf Akhamrich 'Loves Football' Admits Boss Richie Wellens",
-      "Abstract": "Tottenham Hotspur loanee Yusuf Akhamrich's love for football has been hailed by Leyton Orient boss Richie Wellens.",
-      "Url": "https://insidefutbol.com/2026/12/07/he-loves-football-boss-explains-hard-to-get-tottenham-loan-talent-into-team/734464/",
-      "ArticleUrl": "https://insidefutbol.com/2026/12/07/he-loves-football-boss-explains-hard-to-get-tottenham-loan-talent-into-team/734464/",
-      "ExternalUrl": "https://insidefutbol.com/2026/12/07/he-loves-football-boss-explains-hard-to-get-tottenham-loan-talent-into-team/734464/",
-      "PublishedDateTime": "2026-12-07T19:22:25Z",
-      "Provider": {
-        "Name": "Inside Futbol",
-        "DisplayName": "Inside Futbol"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2bNzkM.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Ayesha Curry's new career move will keep her away from Stephen Curry for a while",
-      "Abstract": "A new chapter is about to begin for the Curry family, but this time the spotlight will be on Ayesha. While Stephen Curry continues to make headlines on the basketball court, his wife has been building a career of her own across entertainment, business and television. From her work as a chef and bestselling author to her lifestyle brand Sweet July, Ayesha has developed several professional projects outside the NBA world. Her acting career is also...",
-      "Url": "https://www.marca.com/en/basketball/nba/golden-state-warriors/2026/12/07/ayesha-curry-s-new-career-move-will-keep-her-away-from-stephen-curry-for-while.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/nba/golden-state-warriors/2026/12/07/ayesha-curry-s-new-career-move-will-keep-her-away-from-stephen-curry-for-while.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/nba/golden-state-warriors/2026/12/07/ayesha-curry-s-new-career-move-will-keep-her-away-from-stephen-curry-for-while.html",
-      "PublishedDateTime": "2026-12-07T19:21:59Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Could José Mourinho face punishment for his explosive comments about Barcelona and La Liga referees?",
-      "Abstract": "The Portuguese coach's comments about the Blaugrana side and Spanish refereeing open the debate over possible disciplinary action.. José Mourinho once again publicly questioned LaLiga refereeing after Real Madrid's draw against Athletic Club. The Portuguese coach acknowledged that Aurélien Tchouaméni's sending-off was correct, but used the press conference to criticize the VAR's criteria and recall decisions that, in his view, had previously...",
-      "Url": "https://www.marca.com/en/football/2026/12/07/could-jose-mourinho-face-punishment-for-his-explosive-comments-about-barcelona-and-liga-referees.html",
-      "ArticleUrl": "https://www.marca.com/en/football/2026/12/07/could-jose-mourinho-face-punishment-for-his-explosive-comments-about-barcelona-and-liga-referees.html",
-      "ExternalUrl": "https://www.marca.com/en/football/2026/12/07/could-jose-mourinho-face-punishment-for-his-explosive-comments-about-barcelona-and-liga-referees.html",
-      "PublishedDateTime": "2026-12-07T18:44:16Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2MzL.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "LA Chargers fire coach just hours after becoming first team to miss out on NFL playoffs",
-      "Abstract": "The Los Angeles Chargers have wasted no time taking action by firing their offensive coordinator after being officially eliminated from NFL playoff contention after just 12 games.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16351809/la-chargers-coach-fired-playoffs-miss.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16351809/la-chargers-coach-fired-playoffs-miss.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16351809/la-chargers-coach-fired-playoffs-miss.html",
-      "PublishedDateTime": "2026-12-07T17:27:40Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j33o2.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j4kSM.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -485,6 +292,99 @@
         "NFL"
       ],
       "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "The \"World Cruise\" That Took Thousands From Retirees and Never Left Port",
+      "Abstract": "A luxury world cruise promised pools, tennis courts, and a floating home for three years. Then the ship never showed up. The post The \"World Cruise\" That Took Thousands From Retirees and Never Left Port appeared first on Brogan Abroad.",
+      "Url": "https://broganabroad.com/the-world-cruise-that-took-thousands-from-retirees-and-never-left-port/",
+      "ArticleUrl": "https://broganabroad.com/the-world-cruise-that-took-thousands-from-retirees-and-never-left-port/",
+      "ExternalUrl": "https://broganabroad.com/the-world-cruise-that-took-thousands-from-retirees-and-never-left-port/",
+      "PublishedDateTime": "2026-12-07T13:24:00Z",
+      "Provider": {
+        "Name": "Brogan Abroad Responsible Travel Blog",
+        "DisplayName": "Brogan Abroad Responsible Travel Blog"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j4Wbn.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Jerry Jones’ painful reaction says it all after Cowboys suffer humiliating MNF loss",
+      "Abstract": "Dallas continues to sink deeper into crisis. The Cowboys were dominated by Seattle on MNF, exposing defensive failures and leaving Jerry Jones visibly frustrated.. When it seems like the Dallas Cowboys have hit rock bottom, they somehow find a new way to fall even further. Monday Night Football was nothing more than another embarrassing chapter for a team that had owner Jerry Jones watching closely from the stands. A brief spark of hope appeared...",
+      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/08/jerry-jones-painful-reaction-says-it-all-after-cowboys-suffer-humiliating-mnf-loss.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/08/jerry-jones-painful-reaction-says-it-all-after-cowboys-suffer-humiliating-mnf-loss.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/08/jerry-jones-painful-reaction-says-it-all-after-cowboys-suffer-humiliating-mnf-loss.html",
+      "PublishedDateTime": "2026-12-08T04:26:33Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Former football star murdered as he's found naked with stab wounds after going on run",
+      "Abstract": "The footballer was reported missing after he didn't return home from a run",
+      "Url": "https://www.express.co.uk/news/world/2272420/former-football-star-murdered-stab-2272420",
+      "ArticleUrl": "https://www.express.co.uk/news/world/2272420/former-football-star-murdered-stab-2272420",
+      "ExternalUrl": "https://www.express.co.uk/news/world/2272420/former-football-star-murdered-stab-2272420",
+      "PublishedDateTime": "2026-12-08T03:55:00Z",
+      "Provider": {
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j4v09.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Spain, England, Brazil? Matildas to learn Women’s World Cup group stage foes",
+      "Abstract": "Reigning world champions Spain, traditional rivals England or hosts Brazil loom as potential group stage foes for Australia after the Matildas were placed in pot 2 of the draw for the 2027 Women’s World Cup. Fifa confirmed the four pots after the release of its latest world rankings and with 29 of the 32 teams already confirmed of their place at next year’s tournament. With eight teams in each pot, the world No 15 Matildas only earned their spot...",
+      "Url": "https://www.theguardian.com/football/2026/dec/08/matildas-australia-womens-world-cup-group-stage-draw-pots",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/08/matildas-australia-womens-world-cup-group-stage-draw-pots",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/08/matildas-australia-womens-world-cup-group-stage-draw-pots",
+      "PublishedDateTime": "2026-12-08T02:55:09Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j4pdb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
       "TagEvaluationGroups": []
     }
   ]
