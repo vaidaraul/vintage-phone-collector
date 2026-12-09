@@ -1,19 +1,19 @@
 {
   "Value": [
     {
-      "Title": "3 things I'd never reuse from an old PC in a new build",
-      "Abstract": "I don't want to risk my new PC",
-      "Url": "https://www.xda-developers.com/3-things-id-never-reuse-from-an-old-pc-in-a-new-build/",
-      "ArticleUrl": "https://www.xda-developers.com/3-things-id-never-reuse-from-an-old-pc-in-a-new-build/",
-      "ExternalUrl": "https://www.xda-developers.com/3-things-id-never-reuse-from-an-old-pc-in-a-new-build/",
-      "PublishedDateTime": "2026-12-08T16:00:24Z",
+      "Title": "Man accused of spying for Iran by watching Foreign Office staff pleads not guilty",
+      "Abstract": "A British-Iranian taxi driver accused of spying for Iran was supplied with CCTV images of people he should spy on, a court heard.",
+      "Url": "https://news.sky.com/story/man-accused-of-spying-for-iran-by-watching-foreign-office-staff-pleads-not-guilty-13621802",
+      "ArticleUrl": "https://news.sky.com/story/man-accused-of-spying-for-iran-by-watching-foreign-office-staff-pleads-not-guilty-13621802",
+      "ExternalUrl": "https://news.sky.com/story/man-accused-of-spying-for-iran-by-watching-foreign-office-staff-pleads-not-guilty-13621802",
+      "PublishedDateTime": "2026-12-09T07:48:00Z",
       "Provider": {
-        "Name": "XDA Developers",
-        "DisplayName": "XDA Developers"
+        "Name": "Sky News",
+        "DisplayName": "Sky News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2is4PG.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jddeh.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -23,19 +23,63 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Industry chiefs warn ‘scattergunned’ trade union access requests ‘not working’",
-      "Abstract": "Trade unions have been abusing fresh powers to request access to companies’ workplaces, according to a group of industry bodies, who warned the government’s flagship workers’ rights measure was “not working as intended” Bosses from Britain’s largest business groups told City AM their members have been inundated with bad-faith, “scattergunned” access requests in the month [...]",
-      "Url": "https://www.cityam.com/industry-chiefs-warn-scattergunned-trade-union-access-requests-not-working/",
-      "ArticleUrl": "https://www.cityam.com/industry-chiefs-warn-scattergunned-trade-union-access-requests-not-working/",
-      "ExternalUrl": "https://www.cityam.com/industry-chiefs-warn-scattergunned-trade-union-access-requests-not-working/",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
+      "Title": "France: Major fire ravages swimming complex on the outskirts of Paris",
+      "Abstract": "A major fire engulfed the Camille-Muffat Aquatic Centre in Rosny-sous-Bois, on the eastern outskirts of Paris, on Wednesday 9 December 2026, causing part of its roof to collapse. Nearly 130 firefighters were deployed. No injuries were reported. View on euronews",
+      "Url": "https://www.euronews.com/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ArticleUrl": "https://www.euronews.com/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "ExternalUrl": "https://www.euronews.com/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris?utm_source=microsoft&utm_campaign=feeds_nocomment&utm_medium=referral",
+      "PublishedDateTime": "2026-12-09T18:12:32Z",
+      "Provider": {
+        "Name": "Euronews (English)",
+        "DisplayName": "Euronews (English)"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jcTpQ.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "John O’Dowd says some in NIO trying to ‘stymie’ Stormont budget progress made during PM meeting with First and Deputy First Ministers",
+      "Abstract": "The Northern Ireland Office has asked ministers in Belfast to raise £600 million in extra revenue across two years in return for a £1.5 billion deal.",
+      "Url": "https://www.irishnews.com/news/northern-ireland/john-odowd-says-some-in-nio-trying-to-stymie-stormont-budget-progress-made-during-pm-meeting-with-first-and-deputy-first-ministers-UBLHXXNPS5F7NK5HKEPVRFEPGY/",
+      "ArticleUrl": "https://www.irishnews.com/news/northern-ireland/john-odowd-says-some-in-nio-trying-to-stymie-stormont-budget-progress-made-during-pm-meeting-with-first-and-deputy-first-ministers-UBLHXXNPS5F7NK5HKEPVRFEPGY/",
+      "ExternalUrl": "https://www.irishnews.com/news/northern-ireland/john-odowd-says-some-in-nio-trying-to-stymie-stormont-budget-progress-made-during-pm-meeting-with-first-and-deputy-first-ministers-UBLHXXNPS5F7NK5HKEPVRFEPGY/",
+      "PublishedDateTime": "2026-12-09T18:08:44Z",
+      "Provider": {
+        "Name": "The Irish News",
+        "DisplayName": "The Irish News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jd7Vs.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Social media ban is ‘real test’ of Ofcom’s power to rein in Big Tech",
+      "Abstract": "Britain’s social media ban for under-16s has sparked warnings of a regulatory minefield for businesses, with industry figures questioning whether Ofcom has the teeth to enforce one of the world’s most ambitious crackdowns on Big Tech. The government has given tech companies less than six months to overhaul their platforms or risk being slapped with [...]",
+      "Url": "https://www.cityam.com/social-media-ban-is-real-test-of-ofcoms-power-to-rein-in-big-tech/",
+      "ArticleUrl": "https://www.cityam.com/social-media-ban-is-real-test-of-ofcoms-power-to-rein-in-big-tech/",
+      "ExternalUrl": "https://www.cityam.com/social-media-ban-is-real-test-of-ofcoms-power-to-rein-in-big-tech/",
+      "PublishedDateTime": "2026-12-09T18:01:07Z",
       "Provider": {
         "Name": "City AM",
         "DisplayName": "City AM"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaiOI.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaBlm.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -45,19 +89,107 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Why Enzo Fernandez was angry after Man City defeat to Barcelona as midfielder makes Chelsea vow",
-      "Abstract": "Enzo Fernandez spoke after Manchester City were beaten 2-1 by Barcelona in the Champions League",
-      "Url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-fernandez-angry-after-man-35029461",
-      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-fernandez-angry-after-man-35029461",
-      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-fernandez-angry-after-man-35029461",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
+      "Title": "Israel’s new era? Inside the 11 December Guardian Weekly",
+      "Abstract": "As the clock ticked towards the deadline to form a new Israeli government, the former general Gadi Eisenkot announced last Sunday that he had stitched together a coalition. For our cover story this week, Emma Graham-Harrison, the Guardian’s chief Middle East correspondent, reports on Eisenkot’s proposed “emergency government”, which will be voted on by the Knesset in the coming days. The coalition could draw to an end the reign of Benjamin...",
+      "Url": "https://www.theguardian.com/news/2026/dec/09/israels-new-era-inside-the-11-december-guardian-weekly",
+      "ArticleUrl": "https://www.theguardian.com/news/2026/dec/09/israels-new-era-inside-the-11-december-guardian-weekly",
+      "ExternalUrl": "https://www.theguardian.com/news/2026/dec/09/israels-new-era-inside-the-11-december-guardian-weekly",
+      "PublishedDateTime": "2026-12-09T18:00:05Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jdECx.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
+      "Abstract": "John Healey has declared the government will put “cheap energy first” with measures to reduce prices in its forthcoming 10-year plan, but would not commit to any further help on soaring bills this winter. The chancellor spoke about the pressure facing UK households on a trade visit to India, where he said his priority was delivering his pledge to give millions a £100 rebate this winter. Healey said the 10-year plan, which is due to be published...",
+      "Url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+      "ArticleUrl": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+      "ExternalUrl": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+      "PublishedDateTime": "2026-12-09T18:00:04Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jdux0.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "England forced into rethink as South Africa Test warmup plans go awry",
+      "Abstract": "It is fair to say the first day of England’s tour of South Africa did not go according to plan. There was no toss, but having agreed to let the tourists field, the SA XI appeared determined to usher them off it as quickly as possible, and England’s ambition to give each of their bowlers three spells, and around 15 overs, collapsed along with their inexperienced opponents, who were dismissed for just 52. At stumps England were 232 for six in...",
+      "Url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+      "PublishedDateTime": "2026-12-09T18:10:02Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jd8In.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "UK's Hargreaves hit by cyberattack, says investments are safe",
+      "Abstract": "LONDON, Dec 9 (Reuters) - British investment platform Hargreaves Lansdown said on Wednesday that hackers had accessed customers' personal and account information, although client money and investments were unaffected, in the latest cyberattack to hit the financial services industry. In an email to clients, Hargreaves said it had contained and resolved the incident with the help of cybersecurity",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jd3uf",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jd3uf",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jd3uf",
+      "PublishedDateTime": "2026-12-09T17:35:24Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jcYmg.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "The 'hidden gem' Christmas experience on the edge of Stockport that my daughter didn't want to end",
+      "Abstract": "Reporter Chris Slater took his family to a winter wonderland that felt like Lapland",
+      "Url": "https://www.manchestereveningnews.co.uk/whats-on/family-kids-news/hidden-gem-christmas-experience-edge-35031812",
+      "ArticleUrl": "https://www.manchestereveningnews.co.uk/whats-on/family-kids-news/hidden-gem-christmas-experience-edge-35031812",
+      "ExternalUrl": "https://www.manchestereveningnews.co.uk/whats-on/family-kids-news/hidden-gem-christmas-experience-edge-35031812",
+      "PublishedDateTime": "2026-12-09T17:59:16Z",
       "Provider": {
         "Name": "Manchester Evening News",
         "DisplayName": "Manchester Evening News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaAQQ.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jcTqa.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -67,19 +199,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Leeds homes face £95 tax hike as council bosses hunt for £23.6m in savings",
-      "Abstract": "Leeds City Council has released its 2027/28 budget plans as it faces the rising cost of adult social care and caring for vulnerable and elderly people",
-      "Url": "https://www.leeds-live.co.uk/news/yorkshire-news/leeds-homes-face-95-tax-35028807",
-      "ArticleUrl": "https://www.leeds-live.co.uk/news/yorkshire-news/leeds-homes-face-95-tax-35028807",
-      "ExternalUrl": "https://www.leeds-live.co.uk/news/yorkshire-news/leeds-homes-face-95-tax-35028807",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
+      "Title": "Andrew Tate charged with four counts of sexual activity with a child",
+      "Abstract": "Andrew Tate has been charged with four counts of sexual activity with a child, prosecutors said.",
+      "Url": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+      "ArticleUrl": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+      "ExternalUrl": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+      "PublishedDateTime": "2026-12-09T15:13:00Z",
       "Provider": {
-        "Name": "Leeds Live",
-        "DisplayName": "Leeds Live"
+        "Name": "Sky News",
+        "DisplayName": "Sky News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaNGm.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jd4Hf.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -89,19 +221,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Reform boss's claim half of housing sites could go based on 'verbal' assessment",
-      "Abstract": "A Freedom of Information request confirmed the assessment was verbal, with no records held",
-      "Url": "https://www.examinerlive.co.uk/news/west-yorkshire-news/reform-bosss-claim-half-housing-35028929",
-      "ArticleUrl": "https://www.examinerlive.co.uk/news/west-yorkshire-news/reform-bosss-claim-half-housing-35028929",
-      "ExternalUrl": "https://www.examinerlive.co.uk/news/west-yorkshire-news/reform-bosss-claim-half-housing-35028929",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
+      "Title": "Fury vs Joshua press conference descends into chaos after prank",
+      "Abstract": "Fury vs Joshua press conference descends into chaos after prank – latest - Tyson Fury and Anthony Joshua’s long-awaited heavyweight duel is just two days away",
+      "Url": "https://www.independent.co.uk/sport/boxing/fury-joshua-latest-news-updates-press-conference-b3098887.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/boxing/fury-joshua-latest-news-updates-press-conference-b3098887.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/boxing/fury-joshua-latest-news-updates-press-conference-b3098887.html",
+      "PublishedDateTime": "2026-12-09T18:11:50Z",
       "Provider": {
-        "Name": "Yorkshire Live",
-        "DisplayName": "Yorkshire Live"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ja8IL.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jdmHS.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -111,144 +243,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Mauricio Pochettino praises Manchester United player who has been 'amazing' for two games",
-      "Abstract": "Man Utd produced a backs-to-the-wall performance to earn a 1-1 draw with RB Leipzig at Old Trafford but their star man impressed Mauricio Pochettino.",
-      "Url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-praises-manchester-united-35029427",
-      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-praises-manchester-united-35029427",
-      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-praises-manchester-united-35029427",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
-      "Provider": {
-        "Name": "Manchester Evening News",
-        "DisplayName": "Manchester Evening News"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2janV6.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Who’s happiest about AOC’s Senate run?",
+      "Title": "Atlassian and Box CEOs on AI, predicts ”a new form of accountability”",
       "Abstract": "",
-      "Url": "https://spectator.com/article/happiest-about-aoc-senate-run/?edition=us",
-      "ArticleUrl": "https://spectator.com/article/happiest-about-aoc-senate-run/?edition=us",
-      "ExternalUrl": "https://spectator.com/article/happiest-about-aoc-senate-run/?edition=us",
-      "PublishedDateTime": "2026-12-08T20:58:49Z",
+      "Url": "https://www.dagens.com/technology/ai/atlassian-and-box-ceos-on-ai-predicts-a-new-form-of-accountability",
+      "ArticleUrl": "https://www.dagens.com/technology/ai/atlassian-and-box-ceos-on-ai-predicts-a-new-form-of-accountability",
+      "ExternalUrl": "https://www.dagens.com/technology/ai/atlassian-and-box-ceos-on-ai-predicts-a-new-form-of-accountability",
+      "PublishedDateTime": "2026-12-09T17:33:00Z",
       "Provider": {
-        "Name": "The Spectator",
-        "DisplayName": "The Spectator"
+        "Name": "Dagens.com UK",
+        "DisplayName": "Dagens.com UK"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaAPF.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Reform pulls plug on £2m Town Hall makeover, including plans for new lift",
-      "Abstract": "More than £2 million of planned improvements to Halifax Town Hall have been paused by Calderdale Reform",
-      "Url": "https://www.examinerlive.co.uk/news/west-yorkshire-news/reform-pulls-plug-2m-town-35028720",
-      "ArticleUrl": "https://www.examinerlive.co.uk/news/west-yorkshire-news/reform-pulls-plug-2m-town-35028720",
-      "ExternalUrl": "https://www.examinerlive.co.uk/news/west-yorkshire-news/reform-pulls-plug-2m-town-35028720",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
-      "Provider": {
-        "Name": "Yorkshire Live",
-        "DisplayName": "Yorkshire Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j9XvW.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "The idyllic Yorkshire lakeside holiday you can stay at for just £6 a night",
-      "Abstract": "It offers unrestricted views of the lake and hills",
-      "Url": "https://www.examinerlive.co.uk/whats-on/whats-on-news/idyllic-yorkshire-lakeside-holiday-you-35026477",
-      "ArticleUrl": "https://www.examinerlive.co.uk/whats-on/whats-on-news/idyllic-yorkshire-lakeside-holiday-you-35026477",
-      "ExternalUrl": "https://www.examinerlive.co.uk/whats-on/whats-on-news/idyllic-yorkshire-lakeside-holiday-you-35026477",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
-      "Provider": {
-        "Name": "Yorkshire Live",
-        "DisplayName": "Yorkshire Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaqsY.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "ESPN’s Dan Orlovsky drops the hammer on the Cowboys’ defense",
-      "Abstract": "The Cowboys’ defensive collapse has sparked harsh criticism, and Dan Orlovsky says the biggest problem starts with the players.. After one of the worst defensive performances of the season against the Seattle Seahawks on Monday Night Football, criticism has continued to pile up around the Dallas Cowboys. Across the NFL, there are already plenty of opinions on how a franchise that entered the year with playoff expectations can turn things around...",
-      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/09/espn-s-dan-orlovsky-drops-the-hammer-on-the-cowboys-defense.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/09/espn-s-dan-orlovsky-drops-the-hammer-on-the-cowboys-defense.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/09/espn-s-dan-orlovsky-drops-the-hammer-on-the-cowboys-defense.html",
-      "PublishedDateTime": "2026-12-09T04:06:58Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Residents urged to have their say in Marsden as major plans to take step forward",
-      "Abstract": "The first stage of the Marsden Blueprint is moving forward",
-      "Url": "https://www.examinerlive.co.uk/news/west-yorkshire-news/residents-urged-say-marsden-major-35026283",
-      "ArticleUrl": "https://www.examinerlive.co.uk/news/west-yorkshire-news/residents-urged-say-marsden-major-35026283",
-      "ExternalUrl": "https://www.examinerlive.co.uk/news/west-yorkshire-news/residents-urged-say-marsden-major-35026283",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
-      "Provider": {
-        "Name": "Yorkshire Live",
-        "DisplayName": "Yorkshire Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaDpE.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "York Station 'standstill' that left taxis stuck for 22 minutes, and what's being done to fix it",
-      "Abstract": "It comes after a taxi firm said they would stop working on Saturdays in December because of delays at York Station",
-      "Url": "https://www.examinerlive.co.uk/news/local-news/york-station-standstill-left-taxis-35028541",
-      "ArticleUrl": "https://www.examinerlive.co.uk/news/local-news/york-station-standstill-left-taxis-35028541",
-      "ExternalUrl": "https://www.examinerlive.co.uk/news/local-news/york-station-standstill-left-taxis-35028541",
-      "PublishedDateTime": "2026-12-09T04:00:00Z",
-      "Provider": {
-        "Name": "Yorkshire Live",
-        "DisplayName": "Yorkshire Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hitnp.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jcYlq.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
