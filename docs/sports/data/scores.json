@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-11T16:54:33.807Z",
+  "Updated": "2026-12-12T08:37:05.453Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -124,30 +124,108 @@
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "events": [
         {
-          "id": "401882773",
-          "name": "Sevilla at Elche",
-          "date": "2026-12-11T20:00Z",
+          "id": "401882771",
+          "name": "Alavés at Levante",
+          "date": "2026-12-12T13:00Z",
           "status": "Scheduled",
-          "detail": "Fri, December 11th at 3:00 PM EST",
+          "detail": "Sat, December 12th at 8:00 AM EST",
           "state": "pre",
           "completed": false,
           "home": {
-            "name": "Elche",
-            "short": "Elche",
-            "abbreviation": "ELC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+            "name": "Levante",
+            "short": "Levante",
+            "abbreviation": "LEV",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
             "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Sevilla",
-            "short": "Sevilla",
-            "abbreviation": "SEV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+            "name": "Alavés",
+            "short": "Alavés",
+            "abbreviation": "ALA",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
             "score": "0",
             "winner": false
           },
-          "venue": "Estadio Martínez Valero"
+          "venue": "Estadi Ciutat de València"
+        },
+        {
+          "id": "401882767",
+          "name": "Rayo Vallecano at Villarreal",
+          "date": "2026-12-12T15:15Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 12th at 10:15 AM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Villarreal",
+            "short": "Villarreal",
+            "abbreviation": "VIL",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Rayo Vallecano",
+            "short": "Rayo",
+            "abbreviation": "RAY",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Estadio de la Cerámica"
+        },
+        {
+          "id": "401882770",
+          "name": "Barcelona at Málaga",
+          "date": "2026-12-12T17:30Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 12th at 12:30 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Málaga",
+            "short": "Málaga",
+            "abbreviation": "MCF",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Barcelona",
+            "short": "Barcelona",
+            "abbreviation": "BAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "La Rosaleda"
+        },
+        {
+          "id": "401882775",
+          "name": "Racing Santander at Real Betis",
+          "date": "2026-12-12T20:00Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 12th at 3:00 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Real Betis",
+            "short": "Betis",
+            "abbreviation": "BET",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Racing Santander",
+            "short": "Racing",
+            "abbreviation": "RAC",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Estadio La Cartuja"
         }
       ]
     },
@@ -959,24 +1037,24 @@
           "id": "401909456",
           "name": "San Antonio Spurs at Boston Celtics",
           "date": "2026-12-12T01:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 11th at 8:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Boston Celtics",
             "short": "Celtics",
             "abbreviation": "BOS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-            "score": "0",
-            "winner": false
+            "score": "94",
+            "winner": true
           },
           "away": {
             "name": "San Antonio Spurs",
             "short": "Spurs",
             "abbreviation": "SA",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-            "score": "0",
+            "score": "84",
             "winner": false
           },
           "venue": "Hinkle Fieldhouse"
@@ -1421,16 +1499,16 @@
           "id": "401892905",
           "name": "New York Rangers at Detroit Red Wings",
           "date": "2026-12-12T00:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 11th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final/OT",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Detroit Red Wings",
             "short": "Red Wings",
             "abbreviation": "DET",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
-            "score": "0",
+            "score": "4",
             "winner": false
           },
           "away": {
@@ -1438,8 +1516,8 @@
             "short": "Rangers",
             "abbreviation": "NYR",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
-            "score": "0",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
           "venue": "Little Caesars Arena"
         },
@@ -1447,17 +1525,17 @@
           "id": "401892906",
           "name": "Calgary Flames at Philadelphia Flyers",
           "date": "2026-12-12T00:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 11th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Philadelphia Flyers",
             "short": "Flyers",
             "abbreviation": "PHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
-            "score": "0",
-            "winner": false
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Calgary Flames",
@@ -1473,24 +1551,24 @@
           "id": "401892907",
           "name": "New York Islanders at Carolina Hurricanes",
           "date": "2026-12-12T00:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 11th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final/OT",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Carolina Hurricanes",
             "short": "Hurricanes",
             "abbreviation": "CAR",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
-            "score": "0",
-            "winner": false
+            "score": "3",
+            "winner": true
           },
           "away": {
             "name": "New York Islanders",
             "short": "Islanders",
             "abbreviation": "NYI",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "Lenovo Center"
@@ -1499,24 +1577,24 @@
           "id": "401892908",
           "name": "Los Angeles Kings at San Jose Sharks",
           "date": "2026-12-12T03:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 11th at 10:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "San Jose Sharks",
             "short": "Sharks",
             "abbreviation": "SJ",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-            "score": "0",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
           "away": {
             "name": "Los Angeles Kings",
             "short": "Kings",
             "abbreviation": "LA",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "SAP Center at San Jose"
