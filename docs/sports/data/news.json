@@ -1,20 +1,38 @@
 {
-  "Updated": "2026-12-14T23:09:18.488Z",
+  "Updated": "2026-12-15T16:56:23.985Z",
   "Value": [
     {
-      "Title": "Andy Burnham 'lobbied for Man City' and attacked Premier League just days after meeting with club",
-      "Abstract": "",
-      "Url": "https://www.gbnews.com/sport/football/andy-burnham-premier-league-manchester-city-officials-criticised",
-      "ArticleUrl": "https://www.gbnews.com/sport/football/andy-burnham-premier-league-manchester-city-officials-criticised",
-      "ExternalUrl": "https://www.gbnews.com/sport/football/andy-burnham-premier-league-manchester-city-officials-criticised",
-      "PublishedDateTime": "2026-12-14T22:47:07Z",
+      "Title": "East Fife football round up: Away day delight and unwanted records for fife clubs",
+      "Abstract": "Three east Fife clubs were in action last weekend, with Glenrothes’s dramatic win against table topping Leith Athletic being the highlight.",
+      "Url": "https://www.fifetoday.co.uk/sport/football/east-fife-football-round-up-away-day-delight-and-unwanted-records-for-fife-clubs-9508530",
+      "ArticleUrl": "https://www.fifetoday.co.uk/sport/football/east-fife-football-round-up-away-day-delight-and-unwanted-records-for-fife-clubs-9508530",
+      "ExternalUrl": "https://www.fifetoday.co.uk/sport/football/east-fife-football-round-up-away-day-delight-and-unwanted-records-for-fife-clubs-9508530",
+      "PublishedDateTime": "2026-12-15T16:42:32Z",
       "Provider": {
-        "Name": "GB News",
-        "DisplayName": "GB News"
+        "Name": "Fife Today",
+        "DisplayName": "Fife Today"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Why Van de Ven was angry, Mateus Fernandes problem and where Tottenham want to go next summer",
+      "Abstract": "Here are our Tottenham talking points after their 2-0 defeat at Hull City in the Premier League ahead of Saturday's trip to Liverpool",
+      "Url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/van-de-ven-mateus-fernandes-35057931",
+      "ArticleUrl": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/van-de-ven-mateus-fernandes-35057931",
+      "ExternalUrl": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/van-de-ven-mateus-fernandes-35057931",
+      "PublishedDateTime": "2026-12-15T12:40:45Z",
+      "Provider": {
+        "Name": "Football London",
+        "DisplayName": "Football London"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jyjij.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBx1S.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -27,291 +45,94 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Sports star suspended after epic meltdown as he throws punches and gets tackled by teammate",
-      "Abstract": "Detroit Lions safety Chuck Clark has been suspended for one game without pay by the NFL for unsportsmanlike conduct during Sunday's 31-24 win over the Tennessee Titans",
-      "Url": "https://www.dailystar.co.uk/sport/us-sport/sports-star-suspended-after-epic-37978171",
-      "ArticleUrl": "https://www.dailystar.co.uk/sport/us-sport/sports-star-suspended-after-epic-37978171",
-      "ExternalUrl": "https://www.dailystar.co.uk/sport/us-sport/sports-star-suspended-after-epic-37978171",
-      "PublishedDateTime": "2026-12-14T22:57:20Z",
+      "Title": "'It was a period' Guimaraes reveals how Arsenal approached winless run",
+      "Abstract": "Bruno Guimaraes has opened up about Arsenal’s difficult run of form, which saw them go six matches without a victory before finally beating Bournemouth in the Premier League at the weekend.",
+      "Url": "https://www.yardbarker.com/soccer/articles/it_was_a_period_guimaraes_reveals_how_arsenal_approached_winless_run/s1_15968_44716080",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/it_was_a_period_guimaraes_reveals_how_arsenal_approached_winless_run/s1_15968_44716080",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/it_was_a_period_guimaraes_reveals_how_arsenal_approached_winless_run/s1_15968_44716080",
+      "PublishedDateTime": "2026-12-15T16:45:50Z",
       "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
+        "Name": "Just Arsenal",
+        "DisplayName": "Just Arsenal"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jyDpT.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2euCal.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "NFL"
+        "Football"
       ],
-      "Sport": "NFL",
+      "Sport": "Football",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Soccer-Hull climb into Premier League top six after win over Tottenham",
-      "Abstract": "Dec 14 (Reuters) - Tottenham Hotspur were their own worst enemies as they gifted Hull City two goals that took the promoted side into the top six of the Premier League following a 2-0 win at the MKM Stadium on Monday. Tottenham goalkeeper Antonin Kinsky bundled a low cross into his own net under no pressure for the first goal and Mohammed Kudus inexplicably handled the ball to concede a penalty",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jyqFU",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jyqFU",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jyqFU",
-      "PublishedDateTime": "2026-12-14T23:02:38Z",
+      "Title": "Arteta is prepared to hold direct talks with his La Liga target",
+      "Abstract": "Alex Baena has been on Arsenal’s radar for some time and has reportedly remained one of their most important transfer targets since last summer. The Gunners admire the Spanish attacker and believe he could become a valuable addition to their squad as they look to strengthen their options.",
+      "Url": "https://www.yardbarker.com/soccer/articles/arteta_is_prepared_to_hold_direct_talks_with_his_la_liga_target/s1_15968_44716079",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/arteta_is_prepared_to_hold_direct_talks_with_his_la_liga_target/s1_15968_44716079",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/arteta_is_prepared_to_hold_direct_talks_with_his_la_liga_target/s1_15968_44716079",
+      "PublishedDateTime": "2026-12-15T16:45:49Z",
+      "Provider": {
+        "Name": "Just Arsenal",
+        "DisplayName": "Just Arsenal"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hy7iU.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Motor racing-Lambiase must wait until July 2027 before joining McLaren",
+      "Abstract": "LONDON, Dec 15 (Reuters) - Max Verstappen's former race engineer Gianpiero Lambiase will have to wait until next July before he can join McLaren, Red Bull said on Tuesday. Announcing changes on Lambiase's last day at the Formula One team, Red Bull also confirmed that Tom McCullough would join from Aston Martin as head of racing in January while Tom Hart will become Verstappen's new race engineer",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jCfqQ",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jCfqQ",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jCfqQ",
+      "PublishedDateTime": "2026-12-15T16:43:54Z",
       "Provider": {
         "Name": "Reuters",
         "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jyqFQ.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jCpvQ.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Football"
+        "Formula 1"
       ],
-      "Sport": "Football",
+      "Sport": "Formula 1",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
-      "Abstract": "The England and Wales Cricket has rejected a request from Harry Brook to explore a franchise deal in the Pakistan Super League after he was offered a multi-year deal with the Multan Sultans worth around $10m (£7.75m). The England white-ball captain previously played in the PSL for Lahore Qalandars in 2022, but that was before he was on an ECB central contract, which he was first given in October 2023. The ECB does not permit its multiformat...",
-      "Url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-      "PublishedDateTime": "2026-12-14T21:45:01Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jyghF.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Cricket"
-      ],
-      "Sport": "Cricket",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Tommy DeVito WILL be ready for Chiefs showdown... as he reveals the recipes behind his NFL comeback",
-      "Abstract": "The quarterback, who has stepped in to replace Drake Maye following his broken leg, damaged his ribs in New England's loss to the Minnesota Vikings.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16369447/patriots-tommy-devito-chiefs-injury.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16369447/patriots-tommy-devito-chiefs-injury.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16369447/patriots-tommy-devito-chiefs-injury.html",
-      "PublishedDateTime": "2026-12-14T21:40:11Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jy3If.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Browns coach reveals why Shedeur Sanders is suddenly looking like Cleveland’s future QB",
-      "Abstract": "Cleveland may have found its answer at quarterback: Shedeur Sanders is making a serious case.. Cleveland Browns quarterback Shedeur Sanders continues to gain support within the organization, and more voices are beginning to view him as a potential long-term answer in Cleveland. The young signal-caller is showing impressive growth, and head coach Todd Monken highlighted the traits that have fueled his development during the team's recent winning...",
-      "Url": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/14/browns-coach-reveals-why-shedeur-sanders-is-suddenly-looking-like-cleveland-s-future-qb.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/14/browns-coach-reveals-why-shedeur-sanders-is-suddenly-looking-like-cleveland-s-future-qb.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/14/browns-coach-reveals-why-shedeur-sanders-is-suddenly-looking-like-cleveland-s-future-qb.html",
-      "PublishedDateTime": "2026-12-14T22:49:12Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "NFL investigates widespread headset communications blackout",
-      "Abstract": "NFL investigates widespread headset communications blackout -",
-      "Url": "https://www.independent.co.uk/bulletin/sport/nfl-sunday-football-outage-investigated-b3102693.html",
-      "ArticleUrl": "https://www.independent.co.uk/bulletin/sport/nfl-sunday-football-outage-investigated-b3102693.html",
-      "ExternalUrl": "https://www.independent.co.uk/bulletin/sport/nfl-sunday-football-outage-investigated-b3102693.html",
-      "PublishedDateTime": "2026-12-14T22:56:56Z",
+      "Title": "The brave Ekitike choice Liverpool must make",
+      "Abstract": "The brave Hugo Ekitike choice Liverpool must make - Striker has been somewhat overlooked since joining in the summer but has quietly impressed at Anfield",
+      "Url": "https://www.independent.co.uk/sport/football/hugo-ekitike-liverpool-arne-slot-isak-b2884747.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/hugo-ekitike-liverpool-arne-slot-isak-b2884747.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/hugo-ekitike-liverpool-arne-slot-isak-b2884747.html",
+      "PublishedDateTime": "2025-12-15T16:27:26Z",
       "Provider": {
         "Name": "The Independent",
         "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxYWB.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "What would the Premier League table look like if Man City get kicked out?",
-      "Abstract": "It would be good news for almost everybody.",
-      "Url": "https://www.planetfootball.com/premier-league/man-city-charges-premier-league-table-kicked-out-2026-27",
-      "ArticleUrl": "https://www.planetfootball.com/premier-league/man-city-charges-premier-league-table-kicked-out-2026-27",
-      "ExternalUrl": "https://www.planetfootball.com/premier-league/man-city-charges-premier-league-table-kicked-out-2026-27",
-      "PublishedDateTime": "2026-12-14T21:57:15Z",
-      "Provider": {
-        "Name": "Planet Football",
-        "DisplayName": "Planet Football"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2dmFwc.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
-      "Abstract": "Hull continue to emerge as not only genuine European football contenders, but the story of this most unpredictable of seasons. Having survived relegation to League One two seasons ago on goal difference, Hull now sit sixth in the Premier League after maintaining their unbeaten home start with victory against Tottenham. Hull were tipped in some quarters to be closer to Derby’s all-time low points tally than pushing for European qualification. But...",
-      "Url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
-      "PublishedDateTime": "2026-12-14T22:08:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jyvrw.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-      "Abstract": "The Manchester United School for Delinquents had arrived for their trip to London on Sunday and the head count off the bus was going well. Mainoo? Here. Rashford? Here. And then it was not. Cunha? Has anyone seen Cunha? De Ligt? De Ligt? Where is De Ligt? The scene played out in front of a gaggle of journalists at Selhurst Park before United’s relegation six-pointer against Crystal Palace. The initial concern was for Matheus Cunha because the...",
-      "Url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
-      "PublishedDateTime": "2026-12-14T16:05:44Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxAcC.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Mbappé honored with special recognition at the 2026 AS Sports Awards Gala",
-      "Abstract": "The Real Madrid forward was given a special mention for his great performances at the World Cup and in the Champions League and gave thanks in a personal video.",
-      "Url": "https://en.as.com/soccer/mbappe-honored-with-special-recognition-at-the-2026-as-sports-awards-gala-f202612-n/",
-      "ArticleUrl": "https://en.as.com/soccer/mbappe-honored-with-special-recognition-at-the-2026-as-sports-awards-gala-f202612-n/",
-      "ExternalUrl": "https://en.as.com/soccer/mbappe-honored-with-special-recognition-at-the-2026-as-sports-awards-gala-f202612-n/",
-      "PublishedDateTime": "2026-12-14T22:35:15Z",
-      "Provider": {
-        "Name": "AS UK (English)",
-        "DisplayName": "AS UK (English)"
-      },
-      "Images": [],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Angel Reese shows up at an NBA game carrying a controversial handbag and walking like nothing",
-      "Abstract": "Angel Reese knows how to turn heads, even when basketball isn't the main attraction. When it comes to fashion, Angel Reese knows how to adapt to any situation and turn an ordinary appearance into a magazine-worthy moment. Regardless of the occasion, the Atlanta Dream star knows how to accessorize and elevate her outfits to make a statement. However, her expensive tastes have also attracted attention, with some considering her fashion choices...",
-      "Url": "https://www.marca.com/en/basketball/wnba/atlanta-dream/2026/12/14/angel-reese-shows-up-at-an-nba-game-carrying-controversial-handbag-and-walking-like-nothing.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/wnba/atlanta-dream/2026/12/14/angel-reese-shows-up-at-an-nba-game-carrying-controversial-handbag-and-walking-like-nothing.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/wnba/atlanta-dream/2026/12/14/angel-reese-shows-up-at-an-nba-game-carrying-controversial-handbag-and-walking-like-nothing.html",
-      "PublishedDateTime": "2026-12-14T22:29:40Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Deiondra Sanders stuns in Cleveland, but her brother Shedeur steals the spotlight on his big day",
-      "Abstract": "An NFL afternoon brought the Sanders family together and featured an appearance that did not go unnoticed.. This Sunday, December 13, the Cleveland Browns hosted the Atlanta Falcons at Huntington Bank Field in Cleveland, Ohio. Among those in attendance to support Shedeur Sanders was his older sister, Deiondra, who caught everyone's attention from the stands. Their father, Deion Sanders, and Karrueche Tran, the former player and coach's partner,...",
-      "Url": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/14/deiondra-sanders-stuns-in-cleveland-but-her-brother-shedeur-steals-the-spotlight-on-his-big-day.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/14/deiondra-sanders-stuns-in-cleveland-but-her-brother-shedeur-steals-the-spotlight-on-his-big-day.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/14/deiondra-sanders-stuns-in-cleveland-but-her-brother-shedeur-steals-the-spotlight-on-his-big-day.html",
-      "PublishedDateTime": "2026-12-14T22:35:25Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Trent Alexander-Arnold: Liverpool reach decision on signing Real Madrid flop in January after learning Jose Mourinho sale stance",
-      "Abstract": "A report reveals whether the Premier League club are planning to raid Los Blancos for the England international right-back",
-      "Url": "https://www.teamtalk.com/liverpool/real-madrid-liverpool-trent-alexander-arnold-january-2027-final-decision-made",
-      "ArticleUrl": "https://www.teamtalk.com/liverpool/real-madrid-liverpool-trent-alexander-arnold-january-2027-final-decision-made",
-      "ExternalUrl": "https://www.teamtalk.com/liverpool/real-madrid-liverpool-trent-alexander-arnold-january-2027-final-decision-made",
-      "PublishedDateTime": "2026-12-14T22:02:14Z",
-      "Provider": {
-        "Name": "TEAMtalk",
-        "DisplayName": "TEAMtalk"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA29FMs8.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SnSJP.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -336,7 +157,7 @@
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxKtx.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jC7Ey.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -349,19 +170,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Harry Kane reveals twin 2027 targets to improve on memorable personal year",
-      "Abstract": "Harry Kane says winning the BBC Sports Personality of the Year award has tied a bow on the best year of his career – but he believes that 2027 could be even better. Kane led England to the World Cup semi-finals, beat Peter Shilton’s appearance record for the men’s national team and won the league and cup double with Bayern Munich, before being further rewarded with the Ballon d’Or and the BBC award. But when asked how he could top it after...",
-      "Url": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
-      "PublishedDateTime": "2026-12-14T12:00:51Z",
+      "Title": "'Stop being nice': Man United's Bryan Mbeumo issues blunt warning after Palace defeat",
+      "Abstract": "Manchester United forward Bryan Mbeumo has urged his teammates to demand more from one another after Sunday’s 2-1 defeat to Crystal Palace left them above the bottom of the Premier League only on goal difference.",
+      "Url": "https://www.yardbarker.com/soccer/articles/stop_being_nice_man_uniteds_bryan_mbeumo_issues_blunt_warning_after_palace_defeat/s1_15953_44715556",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/stop_being_nice_man_uniteds_bryan_mbeumo_issues_blunt_warning_after_palace_defeat/s1_15953_44715556",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/stop_being_nice_man_uniteds_bryan_mbeumo_issues_blunt_warning_after_palace_defeat/s1_15953_44715556",
+      "PublishedDateTime": "2026-12-15T16:27:56Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jwkOy.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jCcKx.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -374,44 +195,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Why Watford are gambling on youth and past glories combo to free themselves from Championship purgatory",
-      "Abstract": "Watford have become perpetual middle-of-the-road finishers in the Championship since their most recent relegation - but they're trying to change that",
-      "Url": "https://www.fourfourtwo.com/team/why-watford-are-gambling-on-youth-and-past-glories-combo-to-free-themselves-from-championship-purgatory",
-      "ArticleUrl": "https://www.fourfourtwo.com/team/why-watford-are-gambling-on-youth-and-past-glories-combo-to-free-themselves-from-championship-purgatory",
-      "ExternalUrl": "https://www.fourfourtwo.com/team/why-watford-are-gambling-on-youth-and-past-glories-combo-to-free-themselves-from-championship-purgatory",
-      "PublishedDateTime": "2025-12-15T10:50:52Z",
-      "Provider": {
-        "Name": "FourFourTwo",
-        "DisplayName": "FourFourTwo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SnUaf.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "football"
-      ],
-      "Sport": "football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Report: NFL investigating league-wide headset outage",
-      "Abstract": "NFL games around America were hit by a communications outage on Sunday with mystery swirling around the circumstances and the league investigating what went wrong.",
-      "Url": "https://www.dailymail.com/vertical-galleries/article-16369391/Report-NFL-investigating-league-wide-headset-outage.html",
-      "ArticleUrl": "https://www.dailymail.com/vertical-galleries/article-16369391/Report-NFL-investigating-league-wide-headset-outage.html",
-      "ExternalUrl": "https://www.dailymail.com/vertical-galleries/article-16369391/Report-NFL-investigating-league-wide-headset-outage.html",
-      "PublishedDateTime": "2026-12-14T21:14:19Z",
+      "Title": "Glamorous ESPN host Laura Rutledge stuns her colleagues with another sexually-charged comment",
+      "Abstract": "Each week, Rutledge and her NFL Live colleagues try some local delicacies from whichever American city Monday Night Football is being played in and it has led to hilarity in three-straight weeks.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16369731/laura-rutledge-espn-sexual-innuendo.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16369731/laura-rutledge-espn-sexual-innuendo.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16369731/laura-rutledge-espn-sexual-innuendo.html",
+      "PublishedDateTime": "2026-12-15T16:02:55Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxHkz.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jChKc.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -424,169 +220,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Paul Scholes accuses Man United of 'throwing Ayden Heaven to the lions'",
-      "Abstract": "Paul Scholes has blamed Manchester United's recruitment strategy for making 20-year-old Ayden Heaven bear the brunt of the criticism for the side's 2-1 defeat against Crystal Palace.",
-      "Url": "https://www.dailymail.com/sport/football/article-16369157/paul-scholes-criticises-man-united-ayden-heaven.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16369157/paul-scholes-criticises-man-united-ayden-heaven.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16369157/paul-scholes-criticises-man-united-ayden-heaven.html",
-      "PublishedDateTime": "2026-12-14T20:51:21Z",
+      "Title": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
+      "Abstract": "MADRID, Dec 15 (Reuters) - Spain's Santander has offered unions a revised redundancy plan affecting 1,952 employees, down from a previous figure of 2,308, at its technology subsidiary in Spain, trade union UGT said on Tuesday. The move comes as banks across Europe brace for the impact of AI, which is expected to streamline operations while reducing staffing needs, particularly in administrative",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jC0f1",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jC0f1",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jC0f1",
+      "PublishedDateTime": "2026-12-15T16:08:14Z",
       "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jy8IH.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Jamie O'Hara reacts as Hull ace Matt Crooks mocks ex-Tottenham star in goal celebration",
-      "Abstract": "Jamie O'Hara was live on air when Hull's Matt Crooks put a mask of his face on after the Tigers made it 1-0 against Tottenham in their Premier League clash on Monday",
-      "Url": "https://www.mirror.co.uk/sport/football/news/ohara-hull-crooks-tottenham-celebration-37977994",
-      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/ohara-hull-crooks-tottenham-celebration-37977994",
-      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/ohara-hull-crooks-tottenham-celebration-37977994",
-      "PublishedDateTime": "2026-12-14T20:59:06Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxCAd.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Mystery swirls over NFL comms blackout as league launches probe, coaches reveal 'cyberattack' fears",
-      "Abstract": "NFL games around America were hit by a communications outage on Sunday with mystery swirling around the circumstances and the league investigating what went wrong.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16369183/nfl-verizon-blackout-investigation.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16369183/nfl-verizon-blackout-investigation.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16369183/nfl-verizon-blackout-investigation.html",
-      "PublishedDateTime": "2026-12-14T20:30:58Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxMkz.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Hull City 2-0 Tottenham: Premier League – live reaction",
-      "Abstract": "Matt Crooks’ cross was turned in by Antonin Kinsky and Oli McBurnie netted a penalty as Hull stayed unbeaten at home. Join Daniel Harris for reaction",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
-      "PublishedDateTime": "2026-12-14T22:09:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jy3F2.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
-      "Abstract": "MLS commissioner Don Garber said that Netflix’s capture of the US broadcast rights for the World Cup is a good example of the “disruptive” period in sports , and hinted that the league would be open to sticking with Apple TV in its next media deal. Garber is stepping down from his role after 27 years on the job at the end of the year, and will hand off MLS Cup for the last time this Friday in Vancouver. As such, much of Monday’s traditional...",
-      "Url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
-      "PublishedDateTime": "2026-12-14T21:46:13Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jydHk.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Not Anfield: Michael Owen Claimed British 60k-Seater Stadium Had 'Best Atmosphere'",
-      "Abstract": "Michael Owen praises Celtic Park's unmatched atmosphere over iconic stadiums during his football career.",
-      "Url": "https://www.givemesport.com/michael-owen-claimed-celtic-park-stadium-best-football-atmosphere/",
-      "ArticleUrl": "https://www.givemesport.com/michael-owen-claimed-celtic-park-stadium-best-football-atmosphere/",
-      "ExternalUrl": "https://www.givemesport.com/michael-owen-claimed-celtic-park-stadium-best-football-atmosphere/",
-      "PublishedDateTime": "2026-12-14T19:00:14Z",
-      "Provider": {
-        "Name": "GiveMeSport",
-        "DisplayName": "GiveMeSport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jy6dm.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "St Mirren boss Stephen Robinson wants others to take limelight after cup glory",
-      "Abstract": "Robinson said he was ‘absolutely humbled’ after the 3-1 win over Celtic.",
-      "Url": "https://content.api.pressassociation.io/v1/item/f7bf8c3d-344f-4410-9f3a-c24f13e8650c",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/f7bf8c3d-344f-4410-9f3a-c24f13e8650c",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/f7bf8c3d-344f-4410-9f3a-c24f13e8650c",
-      "PublishedDateTime": "2025-12-14T20:34:39Z",
-      "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SkLLE.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBwID.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -599,21 +245,246 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Patrick Mahomes red flag is highlighted by this alarming stat from the past two seasons",
-      "Abstract": "His record against winning teams since 2025 is a red flag for his future in the postseason. The Kansas City Chiefs (9-4) wrapped up a grueling three-game road swing with a disappointing 1-2 record, managing only a narrow 17-10 victory over the injury-riddled Los Angeles Rams while dropping crucial matchups to direct AFC playoff rivals in the Buffalo Bills and Sunday’s 30-20 defeat to the Cincinnati Bengals. Following those costly setbacks,...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/14/patrick-mahomes-red-flag-is-highlighted-by-this-alarming-stat-from-the-past-two-seasons.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/14/patrick-mahomes-red-flag-is-highlighted-by-this-alarming-stat-from-the-past-two-seasons.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/14/patrick-mahomes-red-flag-is-highlighted-by-this-alarming-stat-from-the-past-two-seasons.html",
-      "PublishedDateTime": "2026-12-14T21:49:36Z",
+      "Title": "Cricket-New Zealand duo Mitchell, Bracewell join PSL amid IPL rivalry",
+      "Abstract": "Dec 15 (Reuters) - New Zealand all-rounders Daryl Mitchell and Michael Bracewell have joined Lahore Qalandars and Peshawar Zalmi respectively, becoming the latest players to sign for the Pakistan Super League amid growing competition with the Indian Premier League. Tuesday's signings came a day after Australia's Twenty20 captain Mitchell Marsh left IPL side Lucknow Super Giants to join PSL's",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jCpne",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jCpne",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jCpne",
+      "PublishedDateTime": "2026-12-15T16:20:47Z",
       "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBO0C.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Cricket"
+      ],
+      "Sport": "Cricket",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Olympics-Cricket closer to Brisbane 2032 inclusion as golf, field hockey miss cut",
+      "Abstract": "LAUSANNE, Switzerland, Dec 15 (Reuters) - Cricket and flag football edged closer to inclusion in the Brisbane 2032 Olympics on Tuesday after the IOC added them to a list for final review including field hockey, water polo, golf and modern pentathlon which failed to make the automatic cut. Thirty-eight disciplines of Olympic sports were recommended to the International Olympic Committee session in",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jCahL",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jCahL",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jCahL",
+      "PublishedDateTime": "2026-12-15T16:19:24Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBDPE.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Cricket"
+      ],
+      "Sport": "Cricket",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "This is the Premier League, and this is Real Madrid: an impressive speech by Neville with a spectacular ending",
+      "Abstract": "Gary Neville delivers a powerful reflection on the difference between the Premier League and Real Madrid, explaining what makes the Spanish giants such a unique club in world football.",
+      "Url": "https://en.as.com/videos/this-is-the-premier-league-and-this-is-real-madrid-an-impressive-speech-by-neville-with-a-spectacular-ending-f202612-v/",
+      "ArticleUrl": "https://en.as.com/videos/this-is-the-premier-league-and-this-is-real-madrid-an-impressive-speech-by-neville-with-a-spectacular-ending-f202612-v/",
+      "ExternalUrl": "https://en.as.com/videos/this-is-the-premier-league-and-this-is-real-madrid-an-impressive-speech-by-neville-with-a-spectacular-ending-f202612-v/",
+      "PublishedDateTime": "2026-12-15T16:05:40Z",
+      "Provider": {
+        "Name": "AS UK (English)",
+        "DisplayName": "AS UK (English)"
       },
       "Images": [],
       "Categories": [
-        "Formula 1"
+        "Football"
       ],
-      "Sport": "Formula 1",
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Messi creates more history with third straight MVP award in MLS",
+      "Abstract": "Lionel Messi creates more history with third straight Major League Soccer MVP award - The Argentine legend becomes the first man to be a three-time MLS MVP after winning the award for a third straight season",
+      "Url": "https://www.independent.co.uk/sport/football/lionel-messi-mls-mvp-inter-miami-major-league-soccer-b3103225.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/lionel-messi-mls-mvp-inter-miami-major-league-soccer-b3103225.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/lionel-messi-mls-mvp-inter-miami-major-league-soccer-b3103225.html",
+      "PublishedDateTime": "2026-12-15T16:30:47Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jCmXp.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "SBSRsport-tbl-National 1 rugby round-up December 12 2026 DH-SCOT",
+      "Abstract": "Gala notched up their ninth win on the bounce in all competitions – and eighth in a row in Arnold Clark National League Division 1 – away to Boroughmuir on Saturday to keep themselves within a handful of points of table-toppers Stirling County.",
+      "Url": "https://www.thesouthernreporter.co.uk/sport/rugby-union/sbsrsport-tbl-national-1-rugby-round-up-december-12-2026-dh-scot-9508469",
+      "ArticleUrl": "https://www.thesouthernreporter.co.uk/sport/rugby-union/sbsrsport-tbl-national-1-rugby-round-up-december-12-2026-dh-scot-9508469",
+      "ExternalUrl": "https://www.thesouthernreporter.co.uk/sport/rugby-union/sbsrsport-tbl-national-1-rugby-round-up-december-12-2026-dh-scot-9508469",
+      "PublishedDateTime": "2026-12-15T16:28:44Z",
+      "Provider": {
+        "Name": "The Southern Reporter",
+        "DisplayName": "The Southern Reporter"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jCkld.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Rugby"
+      ],
+      "Sport": "Rugby",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Chelsea and Arsenal battle for €50m-rated La Liga defender",
+      "Abstract": "Chelsea, Arsenal and Fulham are reportedly interested in signing Sevilla defender Kike Salas, with the Premier League trio considering a move for the highly-rated Spanish centre-back ahead of the January transfer window.",
+      "Url": "https://www.yardbarker.com/soccer/articles/chelsea_and_arsenal_battle_for_50m_rated_la_liga_defender/s1_15953_44713255",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/chelsea_and_arsenal_battle_for_50m_rated_la_liga_defender/s1_15953_44713255",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/chelsea_and_arsenal_battle_for_50m_rated_la_liga_defender/s1_15953_44713255",
+      "PublishedDateTime": "2026-12-15T16:24:02Z",
+      "Provider": {
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBwHD.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Lionel Messi and Luis Suárez offered to help Neymar win Ballon d’Or to stop PSG move, says former Barcelona director",
+      "Abstract": "Raul Sanllehi, who ran Barcelona’s football department when Neymar left in 2017, says the Brazilian came to Catalonia to play alongside Lionel Messi, not to escape him.",
+      "Url": "https://lentedesportiva.com/lionel-messi-and-luis-suarez-offered-to-help-neymar-win-ballon-dor-to-stop-psg-move-says-former-barcelona-director/?utm_source=msn&utm_medium=syndication",
+      "ArticleUrl": "https://lentedesportiva.com/lionel-messi-and-luis-suarez-offered-to-help-neymar-win-ballon-dor-to-stop-psg-move-says-former-barcelona-director/?utm_source=msn&utm_medium=syndication",
+      "ExternalUrl": "https://lentedesportiva.com/lionel-messi-and-luis-suarez-offered-to-help-neymar-win-ballon-dor-to-stop-psg-move-says-former-barcelona-director/?utm_source=msn&utm_medium=syndication",
+      "PublishedDateTime": "2026-12-15T16:14:00Z",
+      "Provider": {
+        "Name": "Lente Desportiva",
+        "DisplayName": "Lente Desportiva"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBwEn.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Bullard, Vardy and Rooney: Our experts pick their all-time favourite football celebrations",
+      "Abstract": "Hull City's 2-0 win over Tottenham attracted headlines for more than one reason on Monday night following the Tigers' celebrations for both of their goals.",
+      "Url": "https://www.dailymail.com/sport/football/article-16370569/Jimmy-Bullards-pitch-dressing-Wayne-Rooneys-knockout-blow-Jamie-Vardy-ultimate-wind-merchant-Hull-Citys-mask-antics-experts-pick-time-favourite-football-celebrations.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16370569/Jimmy-Bullards-pitch-dressing-Wayne-Rooneys-knockout-blow-Jamie-Vardy-ultimate-wind-merchant-Hull-Citys-mask-antics-experts-pick-time-favourite-football-celebrations.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16370569/Jimmy-Bullards-pitch-dressing-Wayne-Rooneys-knockout-blow-Jamie-Vardy-ultimate-wind-merchant-Hull-Citys-mask-antics-experts-pick-time-favourite-football-celebrations.html",
+      "PublishedDateTime": "2026-12-15T15:00:46Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBqOt.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Sports Judge, Serie A matchday 16 suspensions: one-match ban for Monterisi, Pobega and Comuzzo",
+      "Abstract": "All the Sports Judge's decisions following matchday 15 of Serie A",
+      "Url": "https://www.gazzetta.it/en/football/fantanews/15-12-2026/sports-judge-serie-matchday-16-suspensions-bans-for-monterisi-pobega-comuzzo.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/fantanews/15-12-2026/sports-judge-serie-matchday-16-suspensions-bans-for-monterisi-pobega-comuzzo.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/fantanews/15-12-2026/sports-judge-serie-matchday-16-suspensions-bans-for-monterisi-pobega-comuzzo.shtml",
+      "PublishedDateTime": "2026-12-15T16:03:19Z",
+      "Provider": {
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBGwV.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Serie A, players one booking away from suspension after matchday 15: Provstgaard joins the list",
+      "Abstract": "Here is the full list of players already cautioned four times across these opening fifteen matchdays of the league season",
+      "Url": "https://www.gazzetta.it/en/football/fantanews/15-12-2026/serie-players-one-booking-away-from-suspension-matchday-16-provstgaard-on-the-list.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/fantanews/15-12-2026/serie-players-one-booking-away-from-suspension-matchday-16-provstgaard-on-the-list.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/fantanews/15-12-2026/serie-players-one-booking-away-from-suspension-matchday-16-provstgaard-on-the-list.shtml",
+      "PublishedDateTime": "2026-12-15T16:02:36Z",
+      "Provider": {
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBu6m.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
       "TagEvaluationGroups": []
     }
   ]
