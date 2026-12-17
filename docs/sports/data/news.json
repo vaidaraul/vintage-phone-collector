@@ -1,195 +1,20 @@
 {
-  "Updated": "2026-12-16T18:40:18.438Z",
+  "Updated": "2026-12-17T00:45:18.034Z",
   "Value": [
     {
-      "Title": "Three children among ten killed as plane crashes into football field",
-      "Abstract": "Children among ten killed as plane crashes trying to make emergency landing in football field - A private jet with ten people on board came down near Mexico City after taking off from Acapulco",
-      "Url": "https://www.independent.co.uk/news/world/americas/mexico-plane-crash-san-mateo-b2885466.html",
-      "ArticleUrl": "https://www.independent.co.uk/news/world/americas/mexico-plane-crash-san-mateo-b2885466.html",
-      "ExternalUrl": "https://www.independent.co.uk/news/world/americas/mexico-plane-crash-san-mateo-b2885466.html",
-      "PublishedDateTime": "2025-12-16T15:43:02Z",
+      "Title": "Labour megadonor treats Burnham to £1,300 football freebie",
+      "Abstract": "",
+      "Url": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
+      "ArticleUrl": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
+      "ExternalUrl": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
+      "PublishedDateTime": "2026-12-16T12:14:57Z",
       "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
+        "Name": "The Spectator",
+        "DisplayName": "The Spectator"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SsRn2.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Supercomputer Predicts Every Result For Week 15 of 2026 NFL Season",
-      "Abstract": "The NFL Week 15 schedule features several high-stakes games.",
-      "Url": "https://www.givemesport.com/nfl-supercomputer-predicts-results-week-15-2026-season/",
-      "ArticleUrl": "https://www.givemesport.com/nfl-supercomputer-predicts-results-week-15-2026-season/",
-      "ExternalUrl": "https://www.givemesport.com/nfl-supercomputer-predicts-results-week-15-2026-season/",
-      "PublishedDateTime": "2026-12-16T15:31:20Z",
-      "Provider": {
-        "Name": "GiveMeSport",
-        "DisplayName": "GiveMeSport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHwhq.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Burnham’s 10-year plan must reverse Britain’s betrayal of its young – or it’s worthless",
-      "Abstract": "After more than a decade of Tory misrule, a new Labour man sits inside No 10. He speaks fluent human, is a dab hand at the latest forms of political media and wields a whacking three-figure majority in parliament. He loves football and pop music and needs no encouragement to pick out a few chords on a guitar. Oh, and he has a long-term plan to transform Britain. Who’s that guy? No, not Andy Burnham today, but Tony Blair in 1997. Blair was the...",
-      "Url": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
-      "ArticleUrl": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
-      "ExternalUrl": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
-      "PublishedDateTime": "2026-12-16T18:27:21Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHiMu.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-Spain not hosting 2030 World Cup final would be 'unfair and unacceptable', says Louzan",
-      "Abstract": "BARCELONA, Dec 16 (Reuters) - It would be unfair and unacceptable if Spain did not host the 2030 World Cup final, Spanish football federation (RFEF) president Rafael Louzan said on Wednesday. Spain and Morocco are battling to host the 2030 World Cup final, with both countries co-hosting the tournament alongside Portugal. Louzan intensified calls for FIFA to award the final to Spain. \"This World",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jGVx0",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jGVx0",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jGVx0",
-      "PublishedDateTime": "2026-12-16T18:13:39Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHtYu.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-      "Abstract": "AL RAYYAN, Qatar, Dec 16 (Reuters) - Paris St Germain retained the Intercontinental Cup on Wednesday, beating South Africa's Mamelodi Sundowns 2-0 at the Ahmad bin Ali Stadium with goals by Ferran Torres and Quentin Ndjantou. Luis Enrique's team, who beat Flamengo on penalties last year, have also won the last two Champions League titles. (Reporting by Julien Pretot. Editing by Mark Potter)",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jGVx3",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jGVx3",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jGVx3",
-      "PublishedDateTime": "2026-12-16T18:05:30Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jGVwX.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Dixie McNeil’s epic journey from Melton Mowbray to a Hollywood footballing ‘fairytale’",
-      "Abstract": "Dixie McNeil grew up in Melton Mowbray before becoming a football cult hero and sharing in Wrexham’s remarkable rise under the ownership of Hollywood stars.",
-      "Url": "https://www.meltontimes.co.uk/news/dixie-mcneils-epic-journey-from-melton-mowbray-to-a-hollywood-footballing-fairytale-9511239",
-      "ArticleUrl": "https://www.meltontimes.co.uk/news/dixie-mcneils-epic-journey-from-melton-mowbray-to-a-hollywood-footballing-fairytale-9511239",
-      "ExternalUrl": "https://www.meltontimes.co.uk/news/dixie-mcneils-epic-journey-from-melton-mowbray-to-a-hollywood-footballing-fairytale-9511239",
-      "PublishedDateTime": "2026-12-16T18:29:41Z",
-      "Provider": {
-        "Name": "Melton Times",
-        "DisplayName": "Melton Times"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHu8p.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
-      "Abstract": "Clockwatch: Join Niall McVeigh as the Women’s Champions League group stage comes to a close with the three English sides chasing a top-four finish",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-      "PublishedDateTime": "2026-12-16T18:30:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHND2.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-      "Abstract": "Minute-by-minute report: Andoni Iraola comes up against his former side with both sides hoping to end a form slump. Join Scott Murray",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-      "PublishedDateTime": "2026-12-16T18:30:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHu82.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJdc8.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -214,7 +39,7 @@
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHQ4N.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIrTR.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -227,69 +52,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "ATP star teases surprise new single with deeply personal lyrics about his father",
-      "Abstract": "The Frenchman may have a career outside of tennis.",
-      "Url": "https://www.tennis365.com/tennis-news/atp-star-teases-new-single-personal-lyrics-father",
-      "ArticleUrl": "https://www.tennis365.com/tennis-news/atp-star-teases-new-single-personal-lyrics-father",
-      "ExternalUrl": "https://www.tennis365.com/tennis-news/atp-star-teases-new-single-personal-lyrics-father",
-      "PublishedDateTime": "2026-12-16T17:30:25Z",
+      "Title": "Why Chelsea are so close to being title contenders",
+      "Abstract": "Why Chelsea are so close to being title contenders -",
+      "Url": "https://www.independent.co.uk/tv/acfc/chelsea-tottenham-champions-league-adam-clery-b2954590.html",
+      "ArticleUrl": "https://www.independent.co.uk/tv/acfc/chelsea-tottenham-champions-league-adam-clery-b2954590.html",
+      "ExternalUrl": "https://www.independent.co.uk/tv/acfc/chelsea-tottenham-champions-league-adam-clery-b2954590.html",
+      "PublishedDateTime": "2025-11-03T15:12:00Z",
       "Provider": {
-        "Name": "Tennis365",
-        "DisplayName": "Tennis365"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHBn1.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Mahomes lost to Burrow, but left him with a message that sounds like a threat: \"See you in the playoffs\"",
-      "Abstract": "Kansas City's quarterback was picked up by a microphone during the greeting with his rival after Cincinnati's 30-20 victory. His words left the door open to a new showdown in January.. Patrick Mahomes did not hide his eagerness to face Joe Burrow again. After the Kansas City Chiefs' 30-20 loss to the Cincinnati Bengals, the quarterback approached his rival to greet him and delivered a line that was picked up by the microphones. \"I hope we meet...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/mahomes-lost-to-burrow-but-left-him-with-message-that-sounds-like-threat-see-you-in-the-playoffs.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/mahomes-lost-to-burrow-but-left-him-with-message-that-sounds-like-threat-see-you-in-the-playoffs.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/mahomes-lost-to-burrow-but-left-him-with-message-that-sounds-like-threat-see-you-in-the-playoffs.html",
-      "PublishedDateTime": "2026-12-16T18:20:03Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHu65.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Arsenal's staggering injury problems laid bare after Mikel Arteta's intervention",
-      "Abstract": "Arsenal managed to win their first league title in 22 years despite suffering 102 injuries - the most of any club in Europe's top five leagues",
-      "Url": "https://www.mirror.co.uk/sport/football/news/arsenal-injuries-premier-league-trophy-37985449",
-      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/arsenal-injuries-premier-league-trophy-37985449",
-      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/arsenal-injuries-premier-league-trophy-37985449",
-      "PublishedDateTime": "2026-12-16T17:47:15Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA23afcB.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA20wkla.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -302,69 +77,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "EU countries to vote on 'Made in Europe' proposal dropping Japan, South Korea",
-      "Abstract": "By Philip Blenkinsop BRUSSELS, Dec 16 (Reuters) - Ireland proposed on Wednesday dropping Japan and South Korea from a list of countries eligible under planned EU \"Made in Europe\" rules, while offering automakers greater flexibility over combustion engines. Ireland, which holds the EU's rotating six-month presidency, is seeking to break a deadlock over how quickly the car industry should cut",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jHgWU",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jHgWU",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jHgWU",
-      "PublishedDateTime": "2026-12-16T17:56:51Z",
+      "Title": "Chelsea interim head coach Calum McFarlane: ‘It’s been a crazy 24 hours’",
+      "Abstract": "Chelsea interim head coach Calum McFarlane: ‘It’s been a crazy 24 hours’ - McFarlane, who could not access the first-team building until Thursday, will be in the dugout for Chelsea’s trip to Manchester City on Sunday.",
+      "Url": "https://www.independent.co.uk/sport/football/manchester-city-cobham-southampton-city-strasbourg-b2893576.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/manchester-city-cobham-southampton-city-strasbourg-b2893576.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/manchester-city-cobham-southampton-city-strasbourg-b2893576.html",
+      "PublishedDateTime": "2026-01-02T17:59:29Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jI4IN.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1TsuYH.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Formula 1"
+        "Football"
       ],
-      "Sport": "Formula 1",
+      "Sport": "Football",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Buccaneers head coach breaks silence on Bucky Irving drama after star's abrupt retirement from NFL",
-      "Abstract": "The superstar running back, 24, stunned fans as he appeared to abruptly announce his retirement from the NFL in a troubling Instagram post on Wednesday morning.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16374923/buccaneers-todd-bowles-bucky-irving-retirement.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16374923/buccaneers-todd-bowles-bucky-irving-retirement.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16374923/buccaneers-todd-bowles-bucky-irving-retirement.html",
-      "PublishedDateTime": "2026-12-16T17:39:57Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIa04.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
-      "Abstract": "TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after the channel’s acquisition by the US giant Paramount Skydance, but fans face having to buy another subscription to watch the Champions League, which has been earmarked for the company’s streaming service Paramount+. Skydance has chosen to keep TNT, having considered selling it after completing an £83bn takeover of TNT’s parent company Warner Bros...",
-      "Url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
-      "PublishedDateTime": "2026-12-16T15:36:32Z",
+      "Title": "Beyoncé and beyond: Council grants RFU planning permission for more Twickenham concerts",
+      "Abstract": "The Rugby Football Union has been granted planning permission to host extra concerts at Twickenham by Richmond council, a move the governing body claims will futureproof the sport in England and enable its £660m overhaul of the stadium. After a four-hour planning committee meeting on Wednesday night, the RFU was given approval to begin its phased approach towards hosting 15 non-sporting events per year by five votes to three. Ultimately the...",
+      "Url": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
+      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
+      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
+      "PublishedDateTime": "2026-12-17T00:24:36Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHEGS.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIcc5.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -377,19 +127,62 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Osimhen rages at Manchester United noise: 'Every rumour is false'",
-      "Abstract": "The Galatasaray striker used an awards podium in Istanbul to flatten every transfer story linking him to Old Trafford and Bayern Munich, even as separate reports insist he still wants a Premier League move further down the line.",
-      "Url": "https://lentedesportiva.com/osimhen-rages-at-manchester-united-noise-every-rumour-is-false/?utm_source=msn&utm_medium=syndication",
-      "ArticleUrl": "https://lentedesportiva.com/osimhen-rages-at-manchester-united-noise-every-rumour-is-false/?utm_source=msn&utm_medium=syndication",
-      "ExternalUrl": "https://lentedesportiva.com/osimhen-rages-at-manchester-united-noise-every-rumour-is-false/?utm_source=msn&utm_medium=syndication",
-      "PublishedDateTime": "2026-12-16T17:45:00Z",
+      "Title": "Cristiano Ronaldo accused of body shaming as he laughs at 'small and fat' steward",
+      "Abstract": "Cristiano Ronaldo has come under fire for his actions before Al Nassr's Saudi Pro League match where he appeared to mock a young steward",
+      "Url": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
+      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
+      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
+      "PublishedDateTime": "2026-12-16T23:44:39Z",
       "Provider": {
-        "Name": "Lente Desportiva",
-        "DisplayName": "Lente Desportiva"
+        "Name": "Mirror",
+        "DisplayName": "Mirror"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHevQ.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIyGy.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Premier League"
+      ],
+      "Sport": "Premier League",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Fernando Mendoza knows he's in the hot seat and tries to calm Raiders fans with a lot of wisdom",
+      "Abstract": "Fernando Mendoza knows the pressure is rising in Las Vegas, but the Raiders rookie quarterback is leaning on maturity and perspective to calm concerns after a tough loss.. After a convincing performance in the win over the Cleveland Browns before the bye week, Las Vegas Raiders rookie quarterback Fernando Mendoza appeared to be finding some stability in his first NFL season. The outlook changed quickly, though. Instead of building on that...",
+      "Url": "https://www.marca.com/en/nfl/las-vegas-raiders/2026/12/17/fernando-mendoza-knows-he-s-in-the-hot-seat-and-tries-to-calm-raiders-fans-with-lot-of-wisdom.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/las-vegas-raiders/2026/12/17/fernando-mendoza-knows-he-s-in-the-hot-seat-and-tries-to-calm-raiders-fans-with-lot-of-wisdom.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/las-vegas-raiders/2026/12/17/fernando-mendoza-knows-he-s-in-the-hot-seat-and-tries-to-calm-raiders-fans-with-lot-of-wisdom.html",
+      "PublishedDateTime": "2026-12-16T23:57:06Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Rabiot: \"Milan, I want the scudetto. Ramos? I'm sorry people criticise him, he means so much to us because...\"",
+      "Abstract": "The French midfielder: \"I am ambitious and I want to play in the Champions League in the Rossoneri shirt\"",
+      "Url": "https://www.gazzetta.it/en/football/teams/milan/news/17-12-2026/rabiot-scudetto-believe-it-milan-are-strong-ramos-will-good.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/teams/milan/news/17-12-2026/rabiot-scudetto-believe-it-milan-are-strong-ramos-will-good.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/teams/milan/news/17-12-2026/rabiot-scudetto-believe-it-milan-are-strong-ramos-will-good.shtml",
+      "PublishedDateTime": "2026-12-16T23:50:24Z",
+      "Provider": {
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIyFG.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -402,19 +195,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Liverpool receive biggest payment out of Premier League clubs as FIFA reach £195m agreement",
-      "Abstract": "Liverpool did not compete in the Club World Cup but are set to benefit from it after FIFA agreed on how to distribute the £195million solidarity pot from the competition",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-club-world-cup-fifa-35065779",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-club-world-cup-fifa-35065779",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-club-world-cup-fifa-35065779",
-      "PublishedDateTime": "2026-12-16T17:23:30Z",
+      "Title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "Abstract": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals. Goals from Khadija Shaw and Carlotta Wamser either side of half-time were enough to put Manchester City in control and Mary Fowler’s late third...",
+      "Url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "PublishedDateTime": "2026-12-16T22:02:35Z",
       "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jH9jX.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jI1FH.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -424,6 +217,342 @@
         "Football"
       ],
       "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Rashford on target as Barca struggle past minnows",
+      "Abstract": "Andreas Christensen and Marcus Rashford were on target for Barcelona in the second half as the La Liga champions secured a hard-fought 2-0 win over third-tier Spanish side CD Guadalajara in a Copa del Rey round of 32 clash on Tuesday. The minnows fought tooth and nail throughout the match and had successfully kept a clean sheet until the 76th minute but Hansi Flick's side eventually prevailed.",
+      "Url": "https://www.goal.com/en-gb/lists/barcelona-get-there-eventually-andreas-christensen-and-marcus-rashford-earn-hansi-flick-s-side-hard-fought-win-over-third-tier-minnows-as-blaugrana-narrowly-avoid-copa-del-rey-banana-skin/blt7b20a4957e84cfb0?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ArticleUrl": "https://www.goal.com/en-gb/lists/barcelona-get-there-eventually-andreas-christensen-and-marcus-rashford-earn-hansi-flick-s-side-hard-fought-win-over-third-tier-minnows-as-blaugrana-narrowly-avoid-copa-del-rey-banana-skin/blt7b20a4957e84cfb0?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ExternalUrl": "https://www.goal.com/en-gb/lists/barcelona-get-there-eventually-andreas-christensen-and-marcus-rashford-earn-hansi-flick-s-side-hard-fought-win-over-third-tier-minnows-as-blaugrana-narrowly-avoid-copa-del-rey-banana-skin/blt7b20a4957e84cfb0?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "PublishedDateTime": "2025-12-16T20:34:14Z",
+      "Provider": {
+        "Name": "GOAL",
+        "DisplayName": "GOAL"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Svb37.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Prime Minister asks FIFA ‘to do more’ after World Cup ticket prices concession",
+      "Abstract": "FIFA has announced that 10 per cent of the participant member association (PMA) allocation for each match will be priced at 60 US dollars (£45).",
+      "Url": "https://content.api.pressassociation.io/v1/item/362865c6-2b46-4a83-8154-1279d3a01785",
+      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/362865c6-2b46-4a83-8154-1279d3a01785",
+      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/362865c6-2b46-4a83-8154-1279d3a01785",
+      "PublishedDateTime": "2025-12-16T22:19:51Z",
+      "Provider": {
+        "Name": "PA Sport",
+        "DisplayName": "PA Sport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1StI74.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Bill Belichick's Dallas links continue to swirl as Jerry Jones waxes lyrical about coach",
+      "Abstract": "In recent weeks, reports from top NFL insiders claimed that there is a 'very real' possibility the 74-year-old could land a job for the 2027 season.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16374901/bill-belichick-dallas-cowboys-coach-rumors.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16374901/bill-belichick-dallas-cowboys-coach-rumors.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16374901/bill-belichick-dallas-cowboys-coach-rumors.html",
+      "PublishedDateTime": "2026-12-16T23:15:32Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jI4eo.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Google to pay $1 bn penalty, let schools turn off AI search features",
+      "Abstract": "Google has agreed to pay $1 billion and let schools remove artificial intelligence (AI) features from its search tool to settle claims over children's privacy laws brought by the US Federal Trade Commission, the agency announced on Wednesday. The FTC said the $1 billion settlement was a \"record\" for a violation of the Children's Online Privacy Protection Rule.",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jIXol",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jIXol",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jIXol",
+      "PublishedDateTime": "2026-12-16T20:11:25Z",
+      "Provider": {
+        "Name": "AFP",
+        "DisplayName": "AFP"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jISw7.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man United consider £60m raid for Bundesliga defender with Champions League pedigree",
+      "Abstract": "Manchester United are reportedly targeting Borussia Dortmund defender Nico Schlotterbeck ahead of the January transfer window, with Mauricio Pochettino keen to address the club’s defensive problems amid their ongoing Premier League struggles.",
+      "Url": "https://www.yardbarker.com/soccer/articles/man_united_consider_60m_raid_for_bundesliga_defender_with_champions_league_pedigree/s1_15953_44722789",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_united_consider_60m_raid_for_bundesliga_defender_with_champions_league_pedigree/s1_15953_44722789",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_united_consider_60m_raid_for_bundesliga_defender_with_champions_league_pedigree/s1_15953_44722789",
+      "PublishedDateTime": "2026-12-16T23:33:41Z",
+      "Provider": {
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gwxBx.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Liverpool and Man United scout prolific 22-year-old forward ahead of 2027 transfer battle",
+      "Abstract": "Liverpool and Manchester United are among several Premier League clubs interested in signing FC Groningen forward Thom van Bergen, with both English giants sending scouts to assess the Dutch youngster ahead of a potential 2027 transfer.",
+      "Url": "https://www.yardbarker.com/soccer/articles/liverpool_and_man_united_scout_prolific_22_year_old_forward_ahead_of_2027_transfer_battle/s1_15953_44722797",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/liverpool_and_man_united_scout_prolific_22_year_old_forward_ahead_of_2027_transfer_battle/s1_15953_44722797",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/liverpool_and_man_united_scout_prolific_22_year_old_forward_ahead_of_2027_transfer_battle/s1_15953_44722797",
+      "PublishedDateTime": "2026-12-16T23:34:17Z",
+      "Provider": {
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jItBj.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "Abstract": "Frustrations that had built up over several weeks were vented in 22 minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time. Andoni Iraola’s former club Bournemouth picked the wrong night for a reunion and were picked apart by an opponent rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant display – in the space of 22 minutes either side of the interval, to be exact – as in their...",
+      "Url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "PublishedDateTime": "2026-12-16T23:35:19Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIFFp.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Soccer-Chelsea cruise into Women's Champions League quarters as Arsenal hit Inter for six",
+      "Abstract": "By Lori Ewing Dec 16 (Reuters) - Chelsea cruised into the Women's Champions League quarter-finals with a 4-0 victory at Belgian side OH Leuven on Wednesday, while Arsenal thrashed Inter Milan 6-1 and Manchester City beat Austria Vienna 3-0 on the final night of the league phase. Goals from Alyssa Thompson, Kadeisha Buchanan, Nelly Las and Lola Brown ensured Chelsea finished third in the",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jINrw",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jINrw",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jINrw",
+      "PublishedDateTime": "2026-12-16T23:04:55Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIeUG.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "EVs notch record share of new European car sales in November",
+      "Abstract": "By Amir Orusov Dec 17 - Battery electric vehicles (BEVs) accounted for more than a third of new car sales across 19 key European markets in November, the highest this year, even as EU lawmakers backed easing rules that could weaken EV adoption, industry data showed. BEV registrations rose 55% year-on-year in November, with their market share rising to 34.4% from 23.8%, according to data from",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jIUNe",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jIUNe",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jIUNe",
+      "PublishedDateTime": "2026-12-16T23:05:20Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIZZn.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+      "Abstract": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the last two seasons. But, as Thomas Frank had pointed out beforehand, it also means the Premier League’s bottom side now face what the...",
+      "Url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+      "PublishedDateTime": "2026-12-16T21:41:46Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIShb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Pocognoli admits he's worried about future of Scottish football",
+      "Abstract": "Sebastien Pocognoli admits he's increasingly concerned about the future of Scottish football after a plan to get more youngsters playing floundered.",
+      "Url": "https://www.dailymail.com/sport/football/article-16374995/Pocognoli-Scotland-youth.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16374995/Pocognoli-Scotland-youth.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16374995/Pocognoli-Scotland-youth.html",
+      "PublishedDateTime": "2026-12-16T22:30:49Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIKRE.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Kenneth Walker’s drop-off gives the Chiefs reasons to worry heading into the postseason",
+      "Abstract": "In terms of yards, the last two games Walker played in were two of the three worst of this season. During the opening five weeks of the 2026 NFL season, the Kansas City Chiefs looked unstoppable and roared out to an undefeated start largely behind big-ticket offseason addition Kenneth Walker III, who arrived in town fresh off winning a Super Bowl and Super Bowl MVP honors on a three-year, $43 million contract. Across those first five...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/kenneth-walker-s-drop-off-gives-the-chiefs-reasons-to-worry-heading-into-the-postseason.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/kenneth-walker-s-drop-off-gives-the-chiefs-reasons-to-worry-heading-into-the-postseason.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/kenneth-walker-s-drop-off-gives-the-chiefs-reasons-to-worry-heading-into-the-postseason.html",
+      "PublishedDateTime": "2026-12-16T22:54:58Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Taylor Swift celebrates Christmas in a big way with Brittany Mahomes and isn’t hiding her baby bump at all",
+      "Abstract": "Taylor Swift joined Brittany Mahomes for a festive Chiefs Christmas celebration, with a new photo sparking more attention as fans noticed her growing baby bump.. Brittany Mahomes surprised fans by sharing a rare new photo with Taylor Swift on Wednesday, Dec. 16, amid ongoing speculation that the singer and Kansas City Chiefs tight end Travis Kelce could be expecting their first child. The wife of Chiefs quarterback Patrick Mahomes posted a...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/taylor-swift-celebrates-christmas-in-big-way-with-brittany-mahomes-and-isn-t-hiding-her-baby-bump-at-all.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/taylor-swift-celebrates-christmas-in-big-way-with-brittany-mahomes-and-isn-t-hiding-her-baby-bump-at-all.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/taylor-swift-celebrates-christmas-in-big-way-with-brittany-mahomes-and-isn-t-hiding-her-baby-bump-at-all.html",
+      "PublishedDateTime": "2026-12-16T22:51:25Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "LeBron James’ former Lakers teammate was asked to get a fan’s sister pregnant",
+      "Abstract": "The Lakers big man was walking through Beverly Hills when a stranger approached him with an unexpected request. Being recognized in public comes with the territory for NBA players, but Sandro Mamukelashvili probably wasn't expecting the question he received while walking through Beverly Hills. The Los Angeles Lakers big man and former teammate of LeBron James was approached by a stranger who went from asking about his profession to making a...",
+      "Url": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/16/lebron-james-former-lakers-teammate-was-asked-to-get-fan-s-sister-pregnant.html",
+      "ArticleUrl": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/16/lebron-james-former-lakers-teammate-was-asked-to-get-fan-s-sister-pregnant.html",
+      "ExternalUrl": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/16/lebron-james-former-lakers-teammate-was-asked-to-get-fan-s-sister-pregnant.html",
+      "PublishedDateTime": "2026-12-16T22:21:13Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jci8Y.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
       "TagEvaluationGroups": []
     }
   ]
