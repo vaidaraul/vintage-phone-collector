@@ -1,20 +1,45 @@
 {
-  "Updated": "2026-12-17T00:45:18.034Z",
+  "Updated": "2026-12-17T06:53:33.247Z",
   "Value": [
     {
-      "Title": "Labour megadonor treats Burnham to £1,300 football freebie",
-      "Abstract": "",
-      "Url": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
-      "ArticleUrl": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
-      "ExternalUrl": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
-      "PublishedDateTime": "2026-12-16T12:14:57Z",
+      "Title": "South Africa v England: first men’s cricket Test, day one – live",
+      "Abstract": "Over-by-over report: Joe Root’s side take on the world Test champions in Johannesburg. Join our writers for updates",
+      "Url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+      "ArticleUrl": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+      "ExternalUrl": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+      "PublishedDateTime": "2026-12-17T06:45:00Z",
       "Provider": {
-        "Name": "The Spectator",
-        "DisplayName": "The Spectator"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJdc8.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jK8Qc.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Cricket"
+      ],
+      "Sport": "Cricket",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Everton worry for Fleetwood emerges as David Moyes may have stumbled across fresh blueprint",
+      "Abstract": "Our Everton jury return to have their say on the 2-1 Premier League defeat to Brighton & Hove Albion as well as looking ahead to tonight's Carabao Cup quarter-final against Fleetwood Town",
+      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-worry-fleetwood-emerges-david-35066422",
+      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-worry-fleetwood-emerges-david-35066422",
+      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-worry-fleetwood-emerges-david-35066422",
+      "PublishedDateTime": "2026-12-17T06:00:00Z",
+      "Provider": {
+        "Name": "Liverpool Echo",
+        "DisplayName": "Liverpool Echo"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jKaR2.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -27,87 +52,12 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Watch: Red Ed takes an American football to the face",
-      "Abstract": "",
-      "Url": "https://spectator.com/article/watch-red-ed-takes-an-american-football-to-the-face/?edition=us",
-      "ArticleUrl": "https://spectator.com/article/watch-red-ed-takes-an-american-football-to-the-face/?edition=us",
-      "ExternalUrl": "https://spectator.com/article/watch-red-ed-takes-an-american-football-to-the-face/?edition=us",
-      "PublishedDateTime": "2026-12-14T14:41:22Z",
-      "Provider": {
-        "Name": "The Spectator",
-        "DisplayName": "The Spectator"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIrTR.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Why Chelsea are so close to being title contenders",
-      "Abstract": "Why Chelsea are so close to being title contenders -",
-      "Url": "https://www.independent.co.uk/tv/acfc/chelsea-tottenham-champions-league-adam-clery-b2954590.html",
-      "ArticleUrl": "https://www.independent.co.uk/tv/acfc/chelsea-tottenham-champions-league-adam-clery-b2954590.html",
-      "ExternalUrl": "https://www.independent.co.uk/tv/acfc/chelsea-tottenham-champions-league-adam-clery-b2954590.html",
-      "PublishedDateTime": "2025-11-03T15:12:00Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA20wkla.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Chelsea interim head coach Calum McFarlane: ‘It’s been a crazy 24 hours’",
-      "Abstract": "Chelsea interim head coach Calum McFarlane: ‘It’s been a crazy 24 hours’ - McFarlane, who could not access the first-team building until Thursday, will be in the dugout for Chelsea’s trip to Manchester City on Sunday.",
-      "Url": "https://www.independent.co.uk/sport/football/manchester-city-cobham-southampton-city-strasbourg-b2893576.html",
-      "ArticleUrl": "https://www.independent.co.uk/sport/football/manchester-city-cobham-southampton-city-strasbourg-b2893576.html",
-      "ExternalUrl": "https://www.independent.co.uk/sport/football/manchester-city-cobham-southampton-city-strasbourg-b2893576.html",
-      "PublishedDateTime": "2026-01-02T17:59:29Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1TsuYH.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Beyoncé and beyond: Council grants RFU planning permission for more Twickenham concerts",
+      "Title": "Beyoncé and beyond: RFU granted planning permission for more Twickenham concerts",
       "Abstract": "The Rugby Football Union has been granted planning permission to host extra concerts at Twickenham by Richmond council, a move the governing body claims will futureproof the sport in England and enable its £660m overhaul of the stadium. After a four-hour planning committee meeting on Wednesday night, the RFU was given approval to begin its phased approach towards hosting 15 non-sporting events per year by five votes to three. Ultimately the...",
       "Url": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
       "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
       "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
-      "PublishedDateTime": "2026-12-17T00:24:36Z",
+      "PublishedDateTime": "2026-12-17T00:23:23Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
@@ -127,24 +77,67 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Cristiano Ronaldo accused of body shaming as he laughs at 'small and fat' steward",
-      "Abstract": "Cristiano Ronaldo has come under fire for his actions before Al Nassr's Saudi Pro League match where he appeared to mock a young steward",
-      "Url": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
-      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
-      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/cristiano-ronaldo-steward-al-nassr-37986090",
-      "PublishedDateTime": "2026-12-16T23:44:39Z",
+      "Title": "Watch: Red Ed takes an American football to the face",
+      "Abstract": "",
+      "Url": "https://spectator.com/article/watch-red-ed-takes-an-american-football-to-the-face/?edition=us",
+      "ArticleUrl": "https://spectator.com/article/watch-red-ed-takes-an-american-football-to-the-face/?edition=us",
+      "ExternalUrl": "https://spectator.com/article/watch-red-ed-takes-an-american-football-to-the-face/?edition=us",
+      "PublishedDateTime": "2026-12-14T14:41:22Z",
       "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
+        "Name": "The Spectator",
+        "DisplayName": "The Spectator"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIyGy.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJZe9.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Labour megadonor treats Burnham to £1,300 football freebie",
+      "Abstract": "",
+      "Url": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
+      "ArticleUrl": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
+      "ExternalUrl": "https://spectator.com/article/labour-megadonor-treats-burnham-to-1300-football-freebie/?edition=us",
+      "PublishedDateTime": "2026-12-16T12:14:57Z",
+      "Provider": {
+        "Name": "The Spectator",
+        "DisplayName": "The Spectator"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jKb9c.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Nine goals away from 1,000! Ange Postecoglou hails 'hungry' Cristiano Ronaldo after brace fires Al-Nassr past Al-Fayha",
+      "Abstract": "Ange Postecoglou hailed Cristiano Ronaldo's hunger for goals after the Portuguese forward netted a second-half brace in Al-Nassr's 4-2 Saudi Pro League win over Al-Fayha on Wednesday. The double lifted the veteran striker to 991 career goals, leaving him just nine shy of the historic 1,000-goal milestone as the Riyadh club moved top.",
+      "Url": "https://www.goal.com/en-gb/news/ange-postecoglou-hails-cristiano-ronaldo-al-nassr-al-fayha/blt3e1a59b871611f17?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ArticleUrl": "https://www.goal.com/en-gb/news/ange-postecoglou-hails-cristiano-ronaldo-al-nassr-al-fayha/blt3e1a59b871611f17?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ExternalUrl": "https://www.goal.com/en-gb/news/ange-postecoglou-hails-cristiano-ronaldo-al-nassr-al-fayha/blt3e1a59b871611f17?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "PublishedDateTime": "2026-12-17T06:30:42Z",
+      "Provider": {
+        "Name": "GOAL",
+        "DisplayName": "GOAL"
+      },
+      "Images": [],
       "Categories": [
         "Premier League"
       ],
@@ -152,137 +145,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Fernando Mendoza knows he's in the hot seat and tries to calm Raiders fans with a lot of wisdom",
-      "Abstract": "Fernando Mendoza knows the pressure is rising in Las Vegas, but the Raiders rookie quarterback is leaning on maturity and perspective to calm concerns after a tough loss.. After a convincing performance in the win over the Cleveland Browns before the bye week, Las Vegas Raiders rookie quarterback Fernando Mendoza appeared to be finding some stability in his first NFL season. The outlook changed quickly, though. Instead of building on that...",
-      "Url": "https://www.marca.com/en/nfl/las-vegas-raiders/2026/12/17/fernando-mendoza-knows-he-s-in-the-hot-seat-and-tries-to-calm-raiders-fans-with-lot-of-wisdom.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/las-vegas-raiders/2026/12/17/fernando-mendoza-knows-he-s-in-the-hot-seat-and-tries-to-calm-raiders-fans-with-lot-of-wisdom.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/las-vegas-raiders/2026/12/17/fernando-mendoza-knows-he-s-in-the-hot-seat-and-tries-to-calm-raiders-fans-with-lot-of-wisdom.html",
-      "PublishedDateTime": "2026-12-16T23:57:06Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Rabiot: \"Milan, I want the scudetto. Ramos? I'm sorry people criticise him, he means so much to us because...\"",
-      "Abstract": "The French midfielder: \"I am ambitious and I want to play in the Champions League in the Rossoneri shirt\"",
-      "Url": "https://www.gazzetta.it/en/football/teams/milan/news/17-12-2026/rabiot-scudetto-believe-it-milan-are-strong-ramos-will-good.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/teams/milan/news/17-12-2026/rabiot-scudetto-believe-it-milan-are-strong-ramos-will-good.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/teams/milan/news/17-12-2026/rabiot-scudetto-believe-it-milan-are-strong-ramos-will-good.shtml",
-      "PublishedDateTime": "2026-12-16T23:50:24Z",
+      "Title": "Doping: Jorginho banned for 4 months for a diuretic and will miss start of Flamengo season",
+      "Abstract": "The Flamengo midfielder has been banned for four months by CONMEBOL after a pre-Copa Libertadores anti-doping test: the substance detected was minimal and the incident was classified as an \"accident\"",
+      "Url": "https://www.gazzetta.it/en/football/international-football/17-12-2026/jorginho-banned-for-4-months-positive-for-diuretic-with-flamengo.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/international-football/17-12-2026/jorginho-banned-for-4-months-positive-for-diuretic-with-flamengo.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/international-football/17-12-2026/jorginho-banned-for-4-months-positive-for-diuretic-with-flamengo.shtml",
+      "PublishedDateTime": "2026-12-17T06:21:15Z",
       "Provider": {
         "Name": "La Gazzetta dello Sport EN",
         "DisplayName": "La Gazzetta dello Sport EN"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIyFG.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jKgat.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Football"
+        "La Liga"
       ],
-      "Sport": "Football",
+      "Sport": "La Liga",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-      "Abstract": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals. Goals from Khadija Shaw and Carlotta Wamser either side of half-time were enough to put Manchester City in control and Mary Fowler’s late third...",
-      "Url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "PublishedDateTime": "2026-12-16T22:02:35Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jI1FH.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Rashford on target as Barca struggle past minnows",
-      "Abstract": "Andreas Christensen and Marcus Rashford were on target for Barcelona in the second half as the La Liga champions secured a hard-fought 2-0 win over third-tier Spanish side CD Guadalajara in a Copa del Rey round of 32 clash on Tuesday. The minnows fought tooth and nail throughout the match and had successfully kept a clean sheet until the 76th minute but Hansi Flick's side eventually prevailed.",
-      "Url": "https://www.goal.com/en-gb/lists/barcelona-get-there-eventually-andreas-christensen-and-marcus-rashford-earn-hansi-flick-s-side-hard-fought-win-over-third-tier-minnows-as-blaugrana-narrowly-avoid-copa-del-rey-banana-skin/blt7b20a4957e84cfb0?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/lists/barcelona-get-there-eventually-andreas-christensen-and-marcus-rashford-earn-hansi-flick-s-side-hard-fought-win-over-third-tier-minnows-as-blaugrana-narrowly-avoid-copa-del-rey-banana-skin/blt7b20a4957e84cfb0?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/lists/barcelona-get-there-eventually-andreas-christensen-and-marcus-rashford-earn-hansi-flick-s-side-hard-fought-win-over-third-tier-minnows-as-blaugrana-narrowly-avoid-copa-del-rey-banana-skin/blt7b20a4957e84cfb0?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2025-12-16T20:34:14Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Svb37.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Prime Minister asks FIFA ‘to do more’ after World Cup ticket prices concession",
-      "Abstract": "FIFA has announced that 10 per cent of the participant member association (PMA) allocation for each match will be priced at 60 US dollars (£45).",
-      "Url": "https://content.api.pressassociation.io/v1/item/362865c6-2b46-4a83-8154-1279d3a01785",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/362865c6-2b46-4a83-8154-1279d3a01785",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/362865c6-2b46-4a83-8154-1279d3a01785",
-      "PublishedDateTime": "2025-12-16T22:19:51Z",
-      "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1StI74.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Bill Belichick's Dallas links continue to swirl as Jerry Jones waxes lyrical about coach",
-      "Abstract": "In recent weeks, reports from top NFL insiders claimed that there is a 'very real' possibility the 74-year-old could land a job for the 2027 season.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16374901/bill-belichick-dallas-cowboys-coach-rumors.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16374901/bill-belichick-dallas-cowboys-coach-rumors.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16374901/bill-belichick-dallas-cowboys-coach-rumors.html",
-      "PublishedDateTime": "2026-12-16T23:15:32Z",
+      "Title": "911 call reveals new details of break-in at Madison Beer and Justin Herbert's Hollywood home",
+      "Abstract": "A 911 call about the break-in at NFL star Justin Herbert and singer Madison Beer's Hollywood Hills home has surfaced, revealing a potentially larger crime.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16307339/911-call-Madison-Beer-NFL-fiance-Justin-Herbert.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16307339/911-call-Madison-Beer-NFL-fiance-Justin-Herbert.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16307339/911-call-Madison-Beer-NFL-fiance-Justin-Herbert.html",
+      "PublishedDateTime": "2026-11-19T23:41:26Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jI4eo.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hO29H.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -295,69 +195,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Google to pay $1 bn penalty, let schools turn off AI search features",
-      "Abstract": "Google has agreed to pay $1 billion and let schools remove artificial intelligence (AI) features from its search tool to settle claims over children's privacy laws brought by the US Federal Trade Commission, the agency announced on Wednesday. The FTC said the $1 billion settlement was a \"record\" for a violation of the Children's Online Privacy Protection Rule.",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jIXol",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jIXol",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jIXol",
-      "PublishedDateTime": "2026-12-16T20:11:25Z",
+      "Title": "Mark McHugh ‘excited’ to bring Westmeath to Donegal for glamour challenge",
+      "Abstract": "McHugh’s All-Ireland winning boss Jim McGuinness will use the encounter to have an early look at his squad as he attempts to unearth some suitable options ahead of both the McKenna Cup and NFL.",
+      "Url": "https://www.irishnews.com/gaa/gaelic-football/mark-mchugh-excited-to-bring-westmeath-to-donegal-for-glamour-challenge-PZNRWP5RIFHS5EXNDRD4T2W3V4/",
+      "ArticleUrl": "https://www.irishnews.com/gaa/gaelic-football/mark-mchugh-excited-to-bring-westmeath-to-donegal-for-glamour-challenge-PZNRWP5RIFHS5EXNDRD4T2W3V4/",
+      "ExternalUrl": "https://www.irishnews.com/gaa/gaelic-football/mark-mchugh-excited-to-bring-westmeath-to-donegal-for-glamour-challenge-PZNRWP5RIFHS5EXNDRD4T2W3V4/",
+      "PublishedDateTime": "2026-12-17T06:00:01Z",
       "Provider": {
-        "Name": "AFP",
-        "DisplayName": "AFP"
+        "Name": "The Irish News",
+        "DisplayName": "The Irish News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jISw7.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA23r0mu.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Formula 1"
+        "NFL"
       ],
-      "Sport": "Formula 1",
+      "Sport": "NFL",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Man United consider £60m raid for Bundesliga defender with Champions League pedigree",
-      "Abstract": "Manchester United are reportedly targeting Borussia Dortmund defender Nico Schlotterbeck ahead of the January transfer window, with Mauricio Pochettino keen to address the club’s defensive problems amid their ongoing Premier League struggles.",
-      "Url": "https://www.yardbarker.com/soccer/articles/man_united_consider_60m_raid_for_bundesliga_defender_with_champions_league_pedigree/s1_15953_44722789",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_united_consider_60m_raid_for_bundesliga_defender_with_champions_league_pedigree/s1_15953_44722789",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_united_consider_60m_raid_for_bundesliga_defender_with_champions_league_pedigree/s1_15953_44722789",
-      "PublishedDateTime": "2026-12-16T23:33:41Z",
+      "Title": "Emmett Daly brings Colm Donnelly into Cavan Ladies Football management team",
+      "Abstract": "Cavan will be targeting championship success in 2027",
+      "Url": "https://www.irishnews.com/gaa/gaelic-football/daly-brings-donnelly-into-cavans-management-team-JGYY6UO2CNFZ7DANBBTSTBRZVM/",
+      "ArticleUrl": "https://www.irishnews.com/gaa/gaelic-football/daly-brings-donnelly-into-cavans-management-team-JGYY6UO2CNFZ7DANBBTSTBRZVM/",
+      "ExternalUrl": "https://www.irishnews.com/gaa/gaelic-football/daly-brings-donnelly-into-cavans-management-team-JGYY6UO2CNFZ7DANBBTSTBRZVM/",
+      "PublishedDateTime": "2026-12-17T06:00:00Z",
       "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
+        "Name": "The Irish News",
+        "DisplayName": "The Irish News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gwxBx.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Liverpool and Man United scout prolific 22-year-old forward ahead of 2027 transfer battle",
-      "Abstract": "Liverpool and Manchester United are among several Premier League clubs interested in signing FC Groningen forward Thom van Bergen, with both English giants sending scouts to assess the Dutch youngster ahead of a potential 2027 transfer.",
-      "Url": "https://www.yardbarker.com/soccer/articles/liverpool_and_man_united_scout_prolific_22_year_old_forward_ahead_of_2027_transfer_battle/s1_15953_44722797",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/liverpool_and_man_united_scout_prolific_22_year_old_forward_ahead_of_2027_transfer_battle/s1_15953_44722797",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/liverpool_and_man_united_scout_prolific_22_year_old_forward_ahead_of_2027_transfer_battle/s1_15953_44722797",
-      "PublishedDateTime": "2026-12-16T23:34:17Z",
-      "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jItBj.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jGALF.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -370,19 +245,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "Abstract": "Frustrations that had built up over several weeks were vented in 22 minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time. Andoni Iraola’s former club Bournemouth picked the wrong night for a reunion and were picked apart by an opponent rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant display – in the space of 22 minutes either side of the interval, to be exact – as in their...",
-      "Url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-      "PublishedDateTime": "2026-12-16T23:35:19Z",
+      "Title": "Two Leeds United & Aston Villa stars face Boxing Day ban risk as Premier League tightrope walked",
+      "Abstract": "Key players from each of Leeds United and Aston Villa risk missing the Boxing Day Premier League clash at Villa Park.",
+      "Url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-premier-league-ban-yellow-cards-9509646",
+      "ArticleUrl": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-premier-league-ban-yellow-cards-9509646",
+      "ExternalUrl": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-premier-league-ban-yellow-cards-9509646",
+      "PublishedDateTime": "2026-12-17T05:59:40Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Yorkshire Evening Post",
+        "DisplayName": "Yorkshire Evening Post"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIFFp.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gD9IW.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Boxing"
+      ],
+      "Sport": "Boxing",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "\"I don't believe in this group of players just yet\": Steven Gerrard delivers blunt Liverpool verdict",
+      "Abstract": "The former Anfield captain told The Overlap Daily that Andoni Iraola’s side are “a little bit short” of the finishers needed to chase down Arsenal, who stretched their lead at the top of the Premier League to six points at the weekend.",
+      "Url": "https://lentedesportiva.com/i-dont-believe-in-this-group-of-players-just-yet-steven-gerrard-delivers-blunt-liverpool-verdict/?utm_source=msn&utm_medium=syndication",
+      "ArticleUrl": "https://lentedesportiva.com/i-dont-believe-in-this-group-of-players-just-yet-steven-gerrard-delivers-blunt-liverpool-verdict/?utm_source=msn&utm_medium=syndication",
+      "ExternalUrl": "https://lentedesportiva.com/i-dont-believe-in-this-group-of-players-just-yet-steven-gerrard-delivers-blunt-liverpool-verdict/?utm_source=msn&utm_medium=syndication",
+      "PublishedDateTime": "2026-12-17T06:00:00Z",
+      "Provider": {
+        "Name": "Lente Desportiva",
+        "DisplayName": "Lente Desportiva"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJuE9.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -395,112 +295,62 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Soccer-Chelsea cruise into Women's Champions League quarters as Arsenal hit Inter for six",
-      "Abstract": "By Lori Ewing Dec 16 (Reuters) - Chelsea cruised into the Women's Champions League quarter-finals with a 4-0 victory at Belgian side OH Leuven on Wednesday, while Arsenal thrashed Inter Milan 6-1 and Manchester City beat Austria Vienna 3-0 on the final night of the league phase. Goals from Alyssa Thompson, Kadeisha Buchanan, Nelly Las and Lola Brown ensured Chelsea finished third in the",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jINrw",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jINrw",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jINrw",
-      "PublishedDateTime": "2026-12-16T23:04:55Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIeUG.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "EVs notch record share of new European car sales in November",
-      "Abstract": "By Amir Orusov Dec 17 - Battery electric vehicles (BEVs) accounted for more than a third of new car sales across 19 key European markets in November, the highest this year, even as EU lawmakers backed easing rules that could weaken EV adoption, industry data showed. BEV registrations rose 55% year-on-year in November, with their market share rising to 34.4% from 23.8%, according to data from",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jIUNe",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jIUNe",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jIUNe",
-      "PublishedDateTime": "2026-12-16T23:05:20Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIZZn.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "Abstract": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the last two seasons. But, as Thomas Frank had pointed out beforehand, it also means the Premier League’s bottom side now face what the...",
-      "Url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "PublishedDateTime": "2026-12-16T21:41:46Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIShb.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Pocognoli admits he's worried about future of Scottish football",
-      "Abstract": "Sebastien Pocognoli admits he's increasingly concerned about the future of Scottish football after a plan to get more youngsters playing floundered.",
-      "Url": "https://www.dailymail.com/sport/football/article-16374995/Pocognoli-Scotland-youth.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16374995/Pocognoli-Scotland-youth.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16374995/Pocognoli-Scotland-youth.html",
-      "PublishedDateTime": "2026-12-16T22:30:49Z",
+      "Title": "NFL slams 'inappropriate and offensive' Hitler joke about Patriots coach Mike Vrabel's mustache",
+      "Abstract": "The NFL has publicly rebuked Pro Football Talk's Mike Florio over his controversial comment about Mike Vrabel and the mustache he grew before a trip to Germany",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16304057/NFL-slams-inappropriate-offensive-Hitler-joke-Patriots-coach-Mike-Vrabel-mustache.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16304057/NFL-slams-inappropriate-offensive-Hitler-joke-Patriots-coach-Mike-Vrabel-mustache.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16304057/NFL-slams-inappropriate-offensive-Hitler-joke-Patriots-coach-Mike-Vrabel-mustache.html",
+      "PublishedDateTime": "2026-11-18T22:16:29Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIKRE.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hJwdQ.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Football"
+        "NFL"
       ],
-      "Sport": "Football",
+      "Sport": "NFL",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Kenneth Walker’s drop-off gives the Chiefs reasons to worry heading into the postseason",
-      "Abstract": "In terms of yards, the last two games Walker played in were two of the three worst of this season. During the opening five weeks of the 2026 NFL season, the Kansas City Chiefs looked unstoppable and roared out to an undefeated start largely behind big-ticket offseason addition Kenneth Walker III, who arrived in town fresh off winning a Super Bowl and Super Bowl MVP honors on a three-year, $43 million contract. Across those first five...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/kenneth-walker-s-drop-off-gives-the-chiefs-reasons-to-worry-heading-into-the-postseason.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/kenneth-walker-s-drop-off-gives-the-chiefs-reasons-to-worry-heading-into-the-postseason.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/kenneth-walker-s-drop-off-gives-the-chiefs-reasons-to-worry-heading-into-the-postseason.html",
-      "PublishedDateTime": "2026-12-16T22:54:58Z",
+      "Title": "Longtime NFL insider makes shocking Adolf Hitler joke about Patriots coach Mike Vrabel on live TV",
+      "Abstract": "The bizarre comment came after the Patriots flew to Munich, Germany for their game against the Detroit Lions, which they lost 35-10 on Sunday afternoon.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16303509/nfl-mike-florio-hitler-joke-patriots-germany.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16303509/nfl-mike-florio-hitler-joke-patriots-germany.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16303509/nfl-mike-florio-hitler-joke-patriots-germany.html",
+      "PublishedDateTime": "2026-11-18T18:28:55Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hIzbI.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Tom Brady crowns the 49ers the NFL’s new team to beat",
+      "Abstract": "4. After watching the 49ers dominate the NFC West, Tom Brady made an exception and gave Brock Purdy’s team the ultimate ranking boost.. The San Francisco 49ers return to action Thursday night when they face the Los Angeles Chargers at SoFi Stadium, carrying the confidence of a team that has already accomplished one of its biggest goals this season. The matchup comes just days after San Francisco defeated the Los Angeles Rams 27-12, a victory...",
+      "Url": "https://www.marca.com/en/nfl/san-francisco-49ers/2026/12/17/tom-brady-crowns-the-49ers-the-nfl-s-new-team-to-beat.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/san-francisco-49ers/2026/12/17/tom-brady-crowns-the-49ers-the-nfl-s-new-team-to-beat.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/san-francisco-49ers/2026/12/17/tom-brady-crowns-the-49ers-the-nfl-s-new-team-to-beat.html",
+      "PublishedDateTime": "2026-12-17T04:49:02Z",
       "Provider": {
         "Name": "MARCA",
         "DisplayName": "MARCA"
@@ -513,12 +363,12 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Taylor Swift celebrates Christmas in a big way with Brittany Mahomes and isn’t hiding her baby bump at all",
-      "Abstract": "Taylor Swift joined Brittany Mahomes for a festive Chiefs Christmas celebration, with a new photo sparking more attention as fans noticed her growing baby bump.. Brittany Mahomes surprised fans by sharing a rare new photo with Taylor Swift on Wednesday, Dec. 16, amid ongoing speculation that the singer and Kansas City Chiefs tight end Travis Kelce could be expecting their first child. The wife of Chiefs quarterback Patrick Mahomes posted a...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/taylor-swift-celebrates-christmas-in-big-way-with-brittany-mahomes-and-isn-t-hiding-her-baby-bump-at-all.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/taylor-swift-celebrates-christmas-in-big-way-with-brittany-mahomes-and-isn-t-hiding-her-baby-bump-at-all.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/16/taylor-swift-celebrates-christmas-in-big-way-with-brittany-mahomes-and-isn-t-hiding-her-baby-bump-at-all.html",
-      "PublishedDateTime": "2026-12-16T22:51:25Z",
+      "Title": "Travis Kelce blasts himself after Chiefs’ crushing loss to Bengals",
+      "Abstract": "Travis Kelce had no excuses after the Chiefs’ loss to the Bengals, admitting he was “disgusted” with his own performance despite leading Kansas City in receiving.. All eyes are on Week 15 of the NFL season, which kicks off Thursday night, but before returning to the field, Travis Kelce opened up about a loss that is still weighing on him. The Kansas City Chiefs tight end released a new episode of his popular podcast “New Heights” on Wednesday...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/17/travis-kelce-blasts-himself-after-chiefs-crushing-loss-to-bengals.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/17/travis-kelce-blasts-himself-after-chiefs-crushing-loss-to-bengals.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/17/travis-kelce-blasts-himself-after-chiefs-crushing-loss-to-bengals.html",
+      "PublishedDateTime": "2026-12-17T04:25:03Z",
       "Provider": {
         "Name": "MARCA",
         "DisplayName": "MARCA"
@@ -531,28 +381,46 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "LeBron James’ former Lakers teammate was asked to get a fan’s sister pregnant",
-      "Abstract": "The Lakers big man was walking through Beverly Hills when a stranger approached him with an unexpected request. Being recognized in public comes with the territory for NBA players, but Sandro Mamukelashvili probably wasn't expecting the question he received while walking through Beverly Hills. The Los Angeles Lakers big man and former teammate of LeBron James was approached by a stranger who went from asking about his profession to making a...",
-      "Url": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/16/lebron-james-former-lakers-teammate-was-asked-to-get-fan-s-sister-pregnant.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/16/lebron-james-former-lakers-teammate-was-asked-to-get-fan-s-sister-pregnant.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/16/lebron-james-former-lakers-teammate-was-asked-to-get-fan-s-sister-pregnant.html",
-      "PublishedDateTime": "2026-12-16T22:21:13Z",
+      "Title": "\"He surprised me\": Carlos Alcaraz delivers glowing verdict on 17-year-old tennis sensation",
+      "Abstract": "Carlos Alcaraz says Brazilian junior world No. 1 Guto Miguel genuinely surprised him in São Paulo, where the 17-year-old stepped in as a late replacement and left the Spaniard impressed enough to talk publicly about him.",
+      "Url": "https://lentedesportiva.com/he-surprised-me-carlos-alcaraz-delivers-glowing-verdict-on-17-year-old-tennis-sensation/?utm_source=msn&utm_medium=syndication",
+      "ArticleUrl": "https://lentedesportiva.com/he-surprised-me-carlos-alcaraz-delivers-glowing-verdict-on-17-year-old-tennis-sensation/?utm_source=msn&utm_medium=syndication",
+      "ExternalUrl": "https://lentedesportiva.com/he-surprised-me-carlos-alcaraz-delivers-glowing-verdict-on-17-year-old-tennis-sensation/?utm_source=msn&utm_medium=syndication",
+      "PublishedDateTime": "2026-12-17T04:30:00Z",
       "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
+        "Name": "Lente Desportiva",
+        "DisplayName": "Lente Desportiva"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jci8Y.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJOjS.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "NBA"
+        "Tennis"
       ],
-      "Sport": "NBA",
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Jerry Jones finally opens the door to a Brian Schottenheimer firing",
+      "Abstract": "Jerry Jones has resisted making a coaching change all season, but his latest comments suggest Brian Schottenheimer’s future in Dallas may be in serious jeopardy.. The Dallas Cowboys have become one of the biggest disappointments of the 2026 NFL season, and the outlook appears far from improving down the stretch. Fans' patience with Jerry Jones is beginning to wear thin as the Cowboys owner has resisted making a change at head coach. Brian...",
+      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/17/jerry-jones-finally-opens-the-door-to-brian-schottenheimer-firing.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/17/jerry-jones-finally-opens-the-door-to-brian-schottenheimer-firing.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/17/jerry-jones-finally-opens-the-door-to-brian-schottenheimer-firing.html",
+      "PublishedDateTime": "2026-12-17T03:14:23Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
       "TagEvaluationGroups": []
     }
   ]
