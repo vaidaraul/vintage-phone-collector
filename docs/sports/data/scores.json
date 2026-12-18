@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-18T19:30:16.764Z",
+  "Updated": "2026-12-18T23:00:48.727Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -1837,16 +1837,16 @@
           "id": "401891810",
           "name": "Chicago Blackhawks at Ottawa Senators",
           "date": "2026-12-18T18:00Z",
-          "status": "In Progress",
-          "detail": "12:27 - 2nd Period",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Ottawa Senators",
             "short": "Senators",
             "abbreviation": "OTT",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1854,8 +1854,8 @@
             "short": "Blackhawks",
             "abbreviation": "CHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-            "score": "1",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
           "venue": "PSD Bank Dome"
         },

@@ -1,19 +1,63 @@
 {
   "Value": [
     {
-      "Title": "Will Best lands huge new ITV show alongside Josie Gibson after impressive stint on Strictly Come Dancing",
-      "Abstract": "Strictly Come Dancing's Will Best has confirmed he is set to join ITV's This Morning and will present alongside Josie Gibson three days a week following his impressive appearance on the BBC show",
-      "Url": "https://www.mirror.co.uk/tv/tv-news/best-lands-huge-new-itv-37993556",
-      "ArticleUrl": "https://www.mirror.co.uk/tv/tv-news/best-lands-huge-new-itv-37993556",
-      "ExternalUrl": "https://www.mirror.co.uk/tv/tv-news/best-lands-huge-new-itv-37993556",
-      "PublishedDateTime": "2026-12-18T19:12:31Z",
+      "Title": "Ulster v Ospreys: Ireland cohort’s’ quality ‘separates’ sides while prop stars get ‘early Christmas feast’",
+      "Abstract": "Our five key takeaways from the URC meeting between Ulster and Ospreys.",
+      "Url": "https://www.planetrugby.com/news/ulster-v-ospreys-five-takeaways-from-urc-clash-as-ireland-stars-shine",
+      "ArticleUrl": "https://www.planetrugby.com/news/ulster-v-ospreys-five-takeaways-from-urc-clash-as-ireland-stars-shine",
+      "ExternalUrl": "https://www.planetrugby.com/news/ulster-v-ospreys-five-takeaways-from-urc-clash-as-ireland-stars-shine",
+      "PublishedDateTime": "2026-12-18T21:59:00Z",
+      "Provider": {
+        "Name": "Planet Rugby",
+        "DisplayName": "Planet Rugby"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTy25.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Mixed fortunes for the Irish as Keane Barry sets up Michael Van Gerwen tie",
+      "Abstract": "World number 48 Mickey Mansell was undone by a lower ranked opponent, as the Tyrone native was whitewashed 3-0.",
+      "Url": "https://www.irishnews.com/sport/mixed-fortunes-for-the-irish-as-keane-barry-sets-up-michael-van-gerwen-tie-RBP66FDJZFDQRISEQHOR6ZOIXM/",
+      "ArticleUrl": "https://www.irishnews.com/sport/mixed-fortunes-for-the-irish-as-keane-barry-sets-up-michael-van-gerwen-tie-RBP66FDJZFDQRISEQHOR6ZOIXM/",
+      "ExternalUrl": "https://www.irishnews.com/sport/mixed-fortunes-for-the-irish-as-keane-barry-sets-up-michael-van-gerwen-tie-RBP66FDJZFDQRISEQHOR6ZOIXM/",
+      "PublishedDateTime": "2026-12-18T22:52:58Z",
+      "Provider": {
+        "Name": "The Irish News",
+        "DisplayName": "The Irish News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jzCcl.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Princess Eugenie 'quits UK and moves to Dubai with family' after years of parents' scandals",
+      "Abstract": "Princess Eugenie, her husband Jack Brooksbank and their three young children will reportedly soon move to Dubai after a tumultuous period of scandals involving her parents, Andrew Mountbatten-Windsor and Sarah Ferguson",
+      "Url": "https://www.mirror.co.uk/news/royals/princess-eugenie-leaves-uk-dubai-37993955",
+      "ArticleUrl": "https://www.mirror.co.uk/news/royals/princess-eugenie-leaves-uk-dubai-37993955",
+      "ExternalUrl": "https://www.mirror.co.uk/news/royals/princess-eugenie-leaves-uk-dubai-37993955",
+      "PublishedDateTime": "2026-12-18T22:57:35Z",
       "Provider": {
         "Name": "Mirror",
         "DisplayName": "Mirror"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSB7u.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTbqK.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -23,19 +67,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "You can now use Spotify to listen to your own audio tracks across multiple devices",
-      "Abstract": "Now you can take all your demo tracks on the move, in Spotify",
-      "Url": "https://www.t3.com/tech/apps/you-can-now-use-spotify-to-listen-to-your-own-audio-tracks-across-multiple-devices-its-like-the-return-of-itunes",
-      "ArticleUrl": "https://www.t3.com/tech/apps/you-can-now-use-spotify-to-listen-to-your-own-audio-tracks-across-multiple-devices-its-like-the-return-of-itunes",
-      "ExternalUrl": "https://www.t3.com/tech/apps/you-can-now-use-spotify-to-listen-to-your-own-audio-tracks-across-multiple-devices-its-like-the-return-of-itunes",
-      "PublishedDateTime": "2026-12-18T17:00:00Z",
+      "Title": "Crucial reason why Strictly underdog John Nellis could win the Glitterball",
+      "Abstract": "Strictly Come Dancing star John Nellis could take home the Glitterball after gaining an extra two million followers on social media while being on the BBC show",
+      "Url": "https://www.mirror.co.uk/tv/tv-news/crucial-reason-strictly-underdog-john-37993958",
+      "ArticleUrl": "https://www.mirror.co.uk/tv/tv-news/crucial-reason-strictly-underdog-john-37993958",
+      "ExternalUrl": "https://www.mirror.co.uk/tv/tv-news/crucial-reason-strictly-underdog-john-37993958",
+      "PublishedDateTime": "2026-12-18T22:58:04Z",
       "Provider": {
-        "Name": "T3",
-        "DisplayName": "T3"
+        "Name": "Mirror",
+        "DisplayName": "Mirror"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSKPc.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jT6cj.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -45,19 +89,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "How to watch Australia vs New Zealand 2nd Test: live stream cricket for free from anywhere",
-      "Abstract": "How to watch Australia vs New Zealand 2nd Test live streams from anywhere. Free coverage, preview, schedule, TV channels and broadcast details.",
-      "Url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-2nd-test-cricket-free",
-      "ArticleUrl": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-2nd-test-cricket-free",
-      "ExternalUrl": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-2nd-test-cricket-free",
-      "PublishedDateTime": "2026-12-18T17:09:46Z",
+      "Title": "Liverpool: SECRET MEETING involving Bayern Munich exposed with deal imminent",
+      "Abstract": "Bayern reps recently travelled to Liverpool in the hopes of thrashing out an agreement, and TEAMtalk can confirm a deal is on the cusp of being completed, though it's not the one Bayern hoped for",
+      "Url": "https://www.teamtalk.com/liverpool/secret-meeting-bayern-munich-exposed-rio-ngumoha-deal-imminent",
+      "ArticleUrl": "https://www.teamtalk.com/liverpool/secret-meeting-bayern-munich-exposed-rio-ngumoha-deal-imminent",
+      "ExternalUrl": "https://www.teamtalk.com/liverpool/secret-meeting-bayern-munich-exposed-rio-ngumoha-deal-imminent",
+      "PublishedDateTime": "2026-12-18T22:00:45Z",
       "Provider": {
-        "Name": "What HiFi",
-        "DisplayName": "What HiFi"
+        "Name": "TEAMtalk",
+        "DisplayName": "TEAMtalk"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSNzG.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA28BVvz.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -67,19 +111,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Tony Pulis makes remarkable claim on where Preston North End could finish in the Championship",
-      "Abstract": "Tony Pulis has made a bold claim on PNE’s season.",
-      "Url": "https://www.lep.co.uk/sport/football/preston-north-end/preston-championship-tony-pulis-news-9516564",
-      "ArticleUrl": "https://www.lep.co.uk/sport/football/preston-north-end/preston-championship-tony-pulis-news-9516564",
-      "ExternalUrl": "https://www.lep.co.uk/sport/football/preston-north-end/preston-championship-tony-pulis-news-9516564",
-      "PublishedDateTime": "2026-12-18T19:16:31Z",
+      "Title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
+      "Abstract": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - An Army soldier on the team that captured ex-Venezuelan President Nicolás Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 in Polymarket bets involving Maduro’s downfall",
+      "Url": "https://www.independent.co.uk/news/nicolas-maduro-army-venezuela-new-york-donald-trump-b3105569.html",
+      "ArticleUrl": "https://www.independent.co.uk/news/nicolas-maduro-army-venezuela-new-york-donald-trump-b3105569.html",
+      "ExternalUrl": "https://www.independent.co.uk/news/nicolas-maduro-army-venezuela-new-york-donald-trump-b3105569.html",
+      "PublishedDateTime": "2026-12-18T22:50:34Z",
       "Provider": {
-        "Name": "Lancashire Post",
-        "DisplayName": "Lancashire Post"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA29x7gg.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j95An.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -89,19 +133,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Grim WW1 Shooter Lets You Play Football With the Enemy for Christmas",
-      "Abstract": "",
-      "Url": "https://www.dualshockers.com/grim-ww1-shooter-lets-you-play-football-with-the-enemy-for-christmas/",
-      "ArticleUrl": "https://www.dualshockers.com/grim-ww1-shooter-lets-you-play-football-with-the-enemy-for-christmas/",
-      "ExternalUrl": "https://www.dualshockers.com/grim-ww1-shooter-lets-you-play-football-with-the-enemy-for-christmas/",
-      "PublishedDateTime": "2026-12-18T19:26:18Z",
+      "Title": "Broken water main causes large sinkhole in Brooklyn, leading to building evacuations",
+      "Abstract": "Broken water main causes large sinkhole in Brooklyn, leading to building evacuations - Authorities said Friday that a broken water main caused a large sinkhole at a Brooklyn intersection Friday and led to the evacuation of four buildings",
+      "Url": "https://www.independent.co.uk/news/brooklyn-emergency-management-new-york-city-b3105570.html",
+      "ArticleUrl": "https://www.independent.co.uk/news/brooklyn-emergency-management-new-york-city-b3105570.html",
+      "ExternalUrl": "https://www.independent.co.uk/news/brooklyn-emergency-management-new-york-city-b3105570.html",
+      "PublishedDateTime": "2026-12-18T22:50:56Z",
       "Provider": {
-        "Name": "DualShockers",
-        "DisplayName": "DualShockers"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTpc9.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTt4e.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -111,19 +155,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Person flown to hospital with serious injuries after crash near Truro",
-      "Abstract": "A pedestrian collided with a car",
-      "Url": "https://www.cornwalllive.com/news/cornwall-news/person-flown-hospital-serious-injuries-11286165",
-      "ArticleUrl": "https://www.cornwalllive.com/news/cornwall-news/person-flown-hospital-serious-injuries-11286165",
-      "ExternalUrl": "https://www.cornwalllive.com/news/cornwall-news/person-flown-hospital-serious-injuries-11286165",
-      "PublishedDateTime": "2026-12-18T16:22:55Z",
+      "Title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
+      "Abstract": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that can be applied to shrink future game downloads.",
+      "Url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+      "ArticleUrl": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+      "ExternalUrl": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+      "PublishedDateTime": "2026-12-18T20:30:00Z",
       "Provider": {
-        "Name": "Cornwall Live",
-        "DisplayName": "Cornwall Live"
+        "Name": "tom's Hardware",
+        "DisplayName": "tom's Hardware"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSJtU.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jT6bS.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -133,34 +177,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Sophie Cunningham reveals her connection with Becky Bonner as she eyes a return to the Indiana Fever",
-      "Abstract": "The free-agent guard has already exchanged messages with Indiana’s new general manager. Sophie Cunningham may no longer be under contract with the Indiana Fever, but she is already establishing a relationship with the woman tasked with shaping the franchise’s future. Amid the arrival of new general manager Becky Bonner and the departure of head coach Stephanie White, Cunningham revealed that she has been in contact with Bonner and hopes to be...",
-      "Url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/18/sophie-cunningham-reveals-her-connection-with-becky-bonner-as-she-eyes-return-to-the-indiana-fever.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/18/sophie-cunningham-reveals-her-connection-with-becky-bonner-as-she-eyes-return-to-the-indiana-fever.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/18/sophie-cunningham-reveals-her-connection-with-becky-bonner-as-she-eyes-return-to-the-indiana-fever.html",
-      "PublishedDateTime": "2026-12-18T19:09:34Z",
+      "Title": "Pro-Palestine protest set to take place in London this weekend",
+      "Abstract": "Met Police considering restrictions on pro-Palestine protest in London this weekend -",
+      "Url": "https://www.independent.co.uk/bulletin/news/palestine-march-oxford-street-london-december-20-b3105568.html",
+      "ArticleUrl": "https://www.independent.co.uk/bulletin/news/palestine-march-oxford-street-london-december-20-b3105568.html",
+      "ExternalUrl": "https://www.independent.co.uk/bulletin/news/palestine-march-oxford-street-london-december-20-b3105568.html",
+      "PublishedDateTime": "2026-12-18T22:52:05Z",
       "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Major Sheffield route London Road closed by crash with emergency services at the scene",
-      "Abstract": "A major road into Sheffield is closed after a crash, with emergency services at the scene.",
-      "Url": "https://www.thestar.co.uk/news/emergency-incident/major-sheffield-route-london-road-closed-by-crash-with-emergency-services-at-the-scene-9516581",
-      "ArticleUrl": "https://www.thestar.co.uk/news/emergency-incident/major-sheffield-route-london-road-closed-by-crash-with-emergency-services-at-the-scene-9516581",
-      "ExternalUrl": "https://www.thestar.co.uk/news/emergency-incident/major-sheffield-route-london-road-closed-by-crash-with-emergency-services-at-the-scene-9516581",
-      "PublishedDateTime": "2026-12-18T19:13:22Z",
-      "Provider": {
-        "Name": "Sheffield Star",
-        "DisplayName": "Sheffield Star"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSBf0.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2dXMp8.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -170,41 +199,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "We're getting an Outlast film courtesy of Neon and the producer behind the Resident Evil movie",
-      "Abstract": "I hope The Groom makes an appearance.",
-      "Url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-      "ArticleUrl": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-      "ExternalUrl": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-      "PublishedDateTime": "2026-12-18T17:01:25Z",
-      "Provider": {
-        "Name": "PC Gamer",
-        "DisplayName": "PC Gamer"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSNzQ.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Axl Rose breaks silence on shoving fan in explosive video",
-      "Abstract": "Axl Rose has finally addressed the explosive confrontation which saw the rocker shove a fan at an Australian hotel this week.",
-      "Url": "https://www.dailymail.com/tvshowbiz/article-16380697/Axl-Rose-shoving-fan-explosive-video-guns-roses.html",
-      "ArticleUrl": "https://www.dailymail.com/tvshowbiz/article-16380697/Axl-Rose-shoving-fan-explosive-video-guns-roses.html",
-      "ExternalUrl": "https://www.dailymail.com/tvshowbiz/article-16380697/Axl-Rose-shoving-fan-explosive-video-guns-roses.html",
-      "PublishedDateTime": "2026-12-18T18:17:18Z",
+      "Title": "Grid cyber hack fears after workers 'were able to access vital controls'... from India",
+      "Abstract": "Conservative Lord Moynihan said the National Energy System Operator (NESO) has been 'as resilient as a sieve' and requires 'radical surgery'.",
+      "Url": "https://www.dailymail.com/news/article-16381007/Grid-cyber-hack-fears-workers-able-access-vital-controls-India.html",
+      "ArticleUrl": "https://www.dailymail.com/news/article-16381007/Grid-cyber-hack-fears-workers-able-access-vital-controls-India.html",
+      "ExternalUrl": "https://www.dailymail.com/news/article-16381007/Grid-cyber-hack-fears-workers-able-access-vital-controls-India.html",
+      "PublishedDateTime": "2026-12-18T22:42:30Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jCR5O.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jT69Y.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -214,19 +221,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Where to Find All Permanent Buffs in Acts 5 & 6 in Path of Exile 2",
-      "Abstract": "This is a detailed guide and walkthrough for the permanent buffs in Acts 5 & 6 of Path of Exile 2.",
-      "Url": "https://hardcoregamer.com/path-of-exile-2-where-to-find-all-permanent-buffs-in-acts-5-6/",
-      "ArticleUrl": "https://hardcoregamer.com/path-of-exile-2-where-to-find-all-permanent-buffs-in-acts-5-6/",
-      "ExternalUrl": "https://hardcoregamer.com/path-of-exile-2-where-to-find-all-permanent-buffs-in-acts-5-6/",
-      "PublishedDateTime": "2026-12-18T07:23:31Z",
+      "Title": "Schoolchildren riot at Bluewater shopping centre on last day of term",
+      "Abstract": "Schoolchildren riot at Bluewater shopping centre on last day of term",
+      "Url": "https://www.telegraph.co.uk/news/2026/12/18/schoolchildren-riot-bluewater-shopping-centre-last-day-term/",
+      "ArticleUrl": "https://www.telegraph.co.uk/news/2026/12/18/schoolchildren-riot-bluewater-shopping-centre-last-day-term/",
+      "ExternalUrl": "https://www.telegraph.co.uk/news/2026/12/18/schoolchildren-riot-bluewater-shopping-centre-last-day-term/",
+      "PublishedDateTime": "2026-12-18T22:50:20Z",
       "Provider": {
-        "Name": "Hardcore Gamer",
-        "DisplayName": "Hardcore Gamer"
+        "Name": "The Telegraph",
+        "DisplayName": "The Telegraph"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTcCI.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTspG.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -236,19 +243,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Tucker Carlson floats stunning plan to remove Trump",
-      "Abstract": "",
-      "Url": "https://www.alternet.org/tucker-trump/",
-      "ArticleUrl": "https://www.alternet.org/tucker-trump/",
-      "ExternalUrl": "https://www.alternet.org/tucker-trump/",
-      "PublishedDateTime": "2026-12-18T19:16:52Z",
+      "Title": "GitHub apologizes after ‘hidden billing bug’ hits open source project donations into bills instead",
+      "Abstract": "A two-year-old GitHub billing bug kept open source donations as fees, and it took a viral blog post to fix it",
+      "Url": "https://www.techradar.com/pro/were-deeply-sorry-github-apologizes-after-hidden-billing-bug-turned-top-open-source-project-donations-into-bills-instead",
+      "ArticleUrl": "https://www.techradar.com/pro/were-deeply-sorry-github-apologizes-after-hidden-billing-bug-turned-top-open-source-project-donations-into-bills-instead",
+      "ExternalUrl": "https://www.techradar.com/pro/were-deeply-sorry-github-apologizes-after-hidden-billing-bug-turned-top-open-source-project-donations-into-bills-instead",
+      "PublishedDateTime": "2026-12-18T20:35:00Z",
       "Provider": {
-        "Name": "Alternet",
-        "DisplayName": "Alternet"
+        "Name": "TechRadar",
+        "DisplayName": "TechRadar"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTpbZ.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTgwo.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
