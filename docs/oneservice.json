@@ -1,19 +1,19 @@
 {
   "Value": [
     {
-      "Title": "New deadly virus warning as 1-in-3 kill rate leaves one dead and two hospitalised",
-      "Abstract": "The rare strain of coronavirus has no vaccine available for it and was first discovered in Saudi Arabia in 2012 - symptoms can start up to two weeks after contracting the disease",
-      "Url": "https://www.dailystar.co.uk/news/world-news/new-deadly-virus-warning-1-37994102",
-      "ArticleUrl": "https://www.dailystar.co.uk/news/world-news/new-deadly-virus-warning-1-37994102",
-      "ExternalUrl": "https://www.dailystar.co.uk/news/world-news/new-deadly-virus-warning-1-37994102",
-      "PublishedDateTime": "2026-12-19T08:08:39Z",
+      "Title": "Preston North End player ratings vs Swansea City as Alfie Devine quality again but 4/10s poor",
+      "Abstract": "PNE have got a point at Swansea City.",
+      "Url": "https://www.lep.co.uk/sport/football/preston-north-end/preston-north-end-player-ratings-vs-swansea-city-9516866",
+      "ArticleUrl": "https://www.lep.co.uk/sport/football/preston-north-end/preston-north-end-player-ratings-vs-swansea-city-9516866",
+      "ExternalUrl": "https://www.lep.co.uk/sport/football/preston-north-end/preston-north-end-player-ratings-vs-swansea-city-9516866",
+      "PublishedDateTime": "2026-12-19T14:23:17Z",
       "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
+        "Name": "Lancashire Post",
+        "DisplayName": "Lancashire Post"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUEqX.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jW8DN.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -23,19 +23,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Preston Davey's mum speaks out on moment she was told her son had died - 'I'm really sorry to tell you this but Preston's dead'",
-      "Abstract": "\"I just started screaming and said 'he can't be, he's only just turned one, how can he be dead?' They just said 'we can't tell you nothing else, there's an investigation ongoing'.\"",
-      "Url": "https://www.dailystar.co.uk/news/latest-news/preston-daveys-mum-speaks-out-37994123",
-      "ArticleUrl": "https://www.dailystar.co.uk/news/latest-news/preston-daveys-mum-speaks-out-37994123",
-      "ExternalUrl": "https://www.dailystar.co.uk/news/latest-news/preston-daveys-mum-speaks-out-37994123",
-      "PublishedDateTime": "2026-12-19T08:17:09Z",
+      "Title": "AFC Fylde 2 Southend United 1: Coasters’ comeback secures three points at Mill Farm",
+      "Abstract": "AFC Fylde claimed victory in the National League on Friday night.",
+      "Url": "https://www.blackpoolgazette.co.uk/sport/afc-fylde-southend-united-national-league-9516996",
+      "ArticleUrl": "https://www.blackpoolgazette.co.uk/sport/afc-fylde-southend-united-national-league-9516996",
+      "ExternalUrl": "https://www.blackpoolgazette.co.uk/sport/afc-fylde-southend-united-national-league-9516996",
+      "PublishedDateTime": "2026-12-19T14:11:41Z",
       "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
+        "Name": "Blackpool Gazette",
+        "DisplayName": "Blackpool Gazette"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUQFC.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jW19a.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -45,151 +45,107 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "North Staffordshire fish and chip shop back open - 136 days after mystery fire",
-      "Abstract": "Chris Marcou has been running The Bradwell Fryer for 15 years - and he's loving being back open!",
-      "Url": "https://www.stokesentinel.co.uk/whats-on/food-drink/north-staffordshire-fish-chip-shop-11274379",
-      "ArticleUrl": "https://www.stokesentinel.co.uk/whats-on/food-drink/north-staffordshire-fish-chip-shop-11274379",
-      "ExternalUrl": "https://www.stokesentinel.co.uk/whats-on/food-drink/north-staffordshire-fish-chip-shop-11274379",
-      "PublishedDateTime": "2026-12-19T08:00:00Z",
-      "Provider": {
-        "Name": "The Sentinel",
-        "DisplayName": "The Sentinel"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUVNr.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "'Not a good look'- Hull traders facing antisocial behaviour and crime as crackdown snares dozens",
-      "Abstract": "Traders said the behaviour was intimidating and risked putting customers off",
-      "Url": "https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/not-good-look-hull-traders-11286449",
-      "ArticleUrl": "https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/not-good-look-hull-traders-11286449",
-      "ExternalUrl": "https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/not-good-look-hull-traders-11286449",
-      "PublishedDateTime": "2026-12-19T08:10:09Z",
-      "Provider": {
-        "Name": "Hull Live",
-        "DisplayName": "Hull Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jV0E3.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Inside Stoke-on-Trent beauty spot cafe now with its own shop",
-      "Abstract": "Welcome to The Pantry Below",
-      "Url": "https://www.stokesentinel.co.uk/whats-on/inside-stoke-trent-beauty-spot-11282038",
-      "ArticleUrl": "https://www.stokesentinel.co.uk/whats-on/inside-stoke-trent-beauty-spot-11282038",
-      "ExternalUrl": "https://www.stokesentinel.co.uk/whats-on/inside-stoke-trent-beauty-spot-11282038",
-      "PublishedDateTime": "2026-12-19T08:15:00Z",
-      "Provider": {
-        "Name": "The Sentinel",
-        "DisplayName": "The Sentinel"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUGUW.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Staffordshire takeaway selling loaded jacket potatoes now has indoor restaurant",
-      "Abstract": "Stone Spuds has been a rip-roaring success",
-      "Url": "https://www.stokesentinel.co.uk/whats-on/food-drink/staffordshire-takeaway-selling-loaded-jacket-11268002",
-      "ArticleUrl": "https://www.stokesentinel.co.uk/whats-on/food-drink/staffordshire-takeaway-selling-loaded-jacket-11268002",
-      "ExternalUrl": "https://www.stokesentinel.co.uk/whats-on/food-drink/staffordshire-takeaway-selling-loaded-jacket-11268002",
-      "PublishedDateTime": "2026-12-19T08:10:00Z",
-      "Provider": {
-        "Name": "The Sentinel",
-        "DisplayName": "The Sentinel"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jV5nI.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Popular beer sold in Asda, Tesco, Morrisons urgently recalled with warning issued",
-      "Abstract": "A mislabelled batch of Theakston Old Peculier has been recalled as it does not declare that the product contains wheat.",
-      "Url": "https://www.birminghammail.co.uk/whats-on/shopping/popular-beer-sold-asda-tesco-35068572",
-      "ArticleUrl": "https://www.birminghammail.co.uk/whats-on/shopping/popular-beer-sold-asda-tesco-35068572",
-      "ExternalUrl": "https://www.birminghammail.co.uk/whats-on/shopping/popular-beer-sold-asda-tesco-35068572",
-      "PublishedDateTime": "2026-12-19T08:20:00Z",
-      "Provider": {
-        "Name": "Birmingham Live",
-        "DisplayName": "Birmingham Live"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUJj2.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "ALEX BRUMMER: It would be outrageous if a German firm took over Melrose",
-      "Abstract": "Without being overly patriotic, I personally have more reason than most to find this potential buyer of Melrose abhorrent.",
-      "Url": "https://www.thisismoney.co.uk/money/markets/article-16380399/ALEX-BRUMMER-Winston-Churchill-spinning-grave-German-firm-took-British-defence-group-Melrose.html",
-      "ArticleUrl": "https://www.thisismoney.co.uk/money/markets/article-16380399/ALEX-BRUMMER-Winston-Churchill-spinning-grave-German-firm-took-British-defence-group-Melrose.html",
-      "ExternalUrl": "https://www.thisismoney.co.uk/money/markets/article-16380399/ALEX-BRUMMER-Winston-Churchill-spinning-grave-German-firm-took-British-defence-group-Melrose.html",
-      "PublishedDateTime": "2026-12-19T07:54:42Z",
-      "Provider": {
-        "Name": "This Is Money",
-        "DisplayName": "This Is Money"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVi3F.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "What your menstrual cycle could be telling you about your fertility - and when to seek medical advice",
+      "Title": "Ukraine moves closer to EU: Zelenskyy announces next stage of accession talks",
       "Abstract": "",
-      "Url": "https://www.netmums.com/child/what-your-menstrual-cycle-could-be-telling-you-about-your-fertility-and-when-to-seek-medical-advice",
-      "ArticleUrl": "https://www.netmums.com/child/what-your-menstrual-cycle-could-be-telling-you-about-your-fertility-and-when-to-seek-medical-advice",
-      "ExternalUrl": "https://www.netmums.com/child/what-your-menstrual-cycle-could-be-telling-you-about-your-fertility-and-when-to-seek-medical-advice",
-      "PublishedDateTime": "2026-12-17T07:00:42Z",
+      "Url": "https://newsukraine.rbc.ua/news/ukraine-moves-closer-to-eu-zelenskyy-announces-1797683002.html",
+      "ArticleUrl": "https://newsukraine.rbc.ua/news/ukraine-moves-closer-to-eu-zelenskyy-announces-1797683002.html",
+      "ExternalUrl": "https://newsukraine.rbc.ua/news/ukraine-moves-closer-to-eu-zelenskyy-announces-1797683002.html",
+      "PublishedDateTime": "2026-12-19T14:23:22Z",
       "Provider": {
-        "Name": "Netmums",
-        "DisplayName": "Netmums"
+        "Name": "RBC Ukraine",
+        "DisplayName": "RBC Ukraine"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVfsY.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWb5x.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Arne Slot: Liverpool have ‘moved on’ from Mohamed Salah outburst",
+      "Abstract": "Salah sparked crisis at Anfield with an explosive interview a fortnight ago.",
+      "Url": "https://content.api.pressassociation.io/v1/item/c86bf36f-9148-479b-8a97-695816bf314a",
+      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/c86bf36f-9148-479b-8a97-695816bf314a",
+      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/c86bf36f-9148-479b-8a97-695816bf314a",
+      "PublishedDateTime": "2025-12-19T14:18:56Z",
+      "Provider": {
+        "Name": "PA Sport",
+        "DisplayName": "PA Sport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SF8eP.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Who is Hugo De Lisle? The Leicester City youngster Russell Martin 'can't speak highly enough of'",
+      "Abstract": "Hugo De Lisle was named in a League One squad for the first-time at Reading",
+      "Url": "https://www.leicestermercury.co.uk/sport/football/football-news/hugo-de-lisle-leicester-city-11286750",
+      "ArticleUrl": "https://www.leicestermercury.co.uk/sport/football/football-news/hugo-de-lisle-leicester-city-11286750",
+      "ExternalUrl": "https://www.leicestermercury.co.uk/sport/football/football-news/hugo-de-lisle-leicester-city-11286750",
+      "PublishedDateTime": "2026-12-19T14:19:35Z",
+      "Provider": {
+        "Name": "Leicestershire Live",
+        "DisplayName": "Leicestershire Live"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVTVX.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "How war and smartphones are erasing Lebanon’s family memories",
+      "Abstract": "‘I just want the photo album’: How war and smartphones are erasing Lebanon’s family memories - INDEPENDENT ARABIA: Fida Mikdashi reports from Beirut on how bombardment, displacement and the shift to smartphones are threatening the printed photographs that once anchored generations of Lebanese family history",
+      "Url": "https://www.independent.co.uk/news/world/middle-east/lebanon-photo-albums-smartphones-war-family-b3104887.html",
+      "ArticleUrl": "https://www.independent.co.uk/news/world/middle-east/lebanon-photo-albums-smartphones-war-family-b3104887.html",
+      "ExternalUrl": "https://www.independent.co.uk/news/world/middle-east/lebanon-photo-albums-smartphones-war-family-b3104887.html",
+      "PublishedDateTime": "2026-12-19T14:23:52Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jU9Eb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "This is the smelliest thing in the entire world, say experts",
+      "Abstract": "The human nose can have wildly different sensitivities to odour molecules, but there is one chemical that made people vomit and go unconscious",
+      "Url": "https://www.sciencefocus.com/science/smelliest-thing-in-the-world-2",
+      "ArticleUrl": "https://www.sciencefocus.com/science/smelliest-thing-in-the-world-2",
+      "ExternalUrl": "https://www.sciencefocus.com/science/smelliest-thing-in-the-world-2",
+      "PublishedDateTime": "2026-12-19T14:00:00Z",
+      "Provider": {
+        "Name": "BBC Science Focus",
+        "DisplayName": "BBC Science Focus"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVMiY.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -200,18 +156,18 @@
     },
     {
       "Title": "South Africa v England: first men’s cricket Test, day three – live",
-      "Abstract": "Over-by-over report: Will England stay on top against the world Test champions? Join our writers for updates",
+      "Abstract": "Over-by-over report: Will England stay on top against the world Test champions? Join James Wallace for updates",
       "Url": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
       "ArticleUrl": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
       "ExternalUrl": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
-      "PublishedDateTime": "2026-12-19T08:20:00Z",
+      "PublishedDateTime": "2026-12-19T14:23:00Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUbIM.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVEk7.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -221,19 +177,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Binman settles the Sellotape debate — do you need to remove it from wrapping paper?",
-      "Abstract": "Christmas is almost here and with it comes the annual dilemma of what to do with all that wrapping paper and sticky tape.",
-      "Url": "https://www.walesonline.co.uk/whats-on/recycling-wrapping-paper-sticky-tape-35063772",
-      "ArticleUrl": "https://www.walesonline.co.uk/whats-on/recycling-wrapping-paper-sticky-tape-35063772",
-      "ExternalUrl": "https://www.walesonline.co.uk/whats-on/recycling-wrapping-paper-sticky-tape-35063772",
-      "PublishedDateTime": "2026-12-19T01:20:00Z",
+      "Title": "Brentford v Newcastle United: Premier League – live",
+      "Abstract": "Minute-by-minute report: The Bees welcome the Magpies to the Gtech in a meeting of two in-form teams. Join Niall McVeigh for all the action",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+      "PublishedDateTime": "2026-12-19T14:27:00Z",
       "Provider": {
-        "Name": "Wales Online",
-        "DisplayName": "Wales Online"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTSQy.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVJv3.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -243,19 +199,63 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Forget spending a fortune, these stocking fillers are all under £10 each and kids will love them",
-      "Abstract": "",
-      "Url": "https://www.netmums.com/shopping/forget-spending-a-fortune-these-stocking-fillers-are-all-under-10-each-and-kids-will-love-them",
-      "ArticleUrl": "https://www.netmums.com/shopping/forget-spending-a-fortune-these-stocking-fillers-are-all-under-10-each-and-kids-will-love-them",
-      "ExternalUrl": "https://www.netmums.com/shopping/forget-spending-a-fortune-these-stocking-fillers-are-all-under-10-each-and-kids-will-love-them",
-      "PublishedDateTime": "2026-12-17T17:02:47Z",
+      "Title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+      "Abstract": "Football clockwatch: Join Rob Smyth for updates from Saturday afternoon’s matches in the Premier League, EFL and beyond",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+      "PublishedDateTime": "2026-12-19T14:25:00Z",
       "Provider": {
-        "Name": "Netmums",
-        "DisplayName": "Netmums"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUT2g.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVEse.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man rushed to hospital after being attacked by men ‘wearing balaclavas’ in Wakefield",
+      "Abstract": "Three men were reported to have entered a property and assaulted the victim",
+      "Url": "https://www.yorkshireeveningpost.co.uk/news/crime/wakefield-stabbing-police-latest-december-18-9516978",
+      "ArticleUrl": "https://www.yorkshireeveningpost.co.uk/news/crime/wakefield-stabbing-police-latest-december-18-9516978",
+      "ExternalUrl": "https://www.yorkshireeveningpost.co.uk/news/crime/wakefield-stabbing-police-latest-december-18-9516978",
+      "PublishedDateTime": "2026-12-19T14:15:24Z",
+      "Provider": {
+        "Name": "Yorkshire Evening Post",
+        "DisplayName": "Yorkshire Evening Post"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVmZb.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Ex-Hibs man fends off challenge of former Celtic ace to role after leading Euro side to 23-year first",
+      "Abstract": "Former Hibs manager appointed manager of MLS side after success in Belgium.",
+      "Url": "https://www.scotsman.com/sport/football/hibs/latest-hibs-news/ex-hibs-man-fends-off-challenge-of-former-celtic-ace-to-role-after-leading-euro-side-to-23-year-first-9517014",
+      "ArticleUrl": "https://www.scotsman.com/sport/football/hibs/latest-hibs-news/ex-hibs-man-fends-off-challenge-of-former-celtic-ace-to-role-after-leading-euro-side-to-23-year-first-9517014",
+      "ExternalUrl": "https://www.scotsman.com/sport/football/hibs/latest-hibs-news/ex-hibs-man-fends-off-challenge-of-former-celtic-ace-to-role-after-leading-euro-side-to-23-year-first-9517014",
+      "PublishedDateTime": "2026-12-19T14:19:16Z",
+      "Provider": {
+        "Name": "The Scotsman",
+        "DisplayName": "The Scotsman"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWg9m.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
