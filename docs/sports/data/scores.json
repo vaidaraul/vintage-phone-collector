@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-19T18:42:18.211Z",
+  "Updated": "2026-12-19T21:54:25.625Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -117,24 +117,24 @@
           "id": "401879200",
           "name": "Tottenham Hotspur at Liverpool",
           "date": "2026-12-19T17:30Z",
-          "status": "Second Half",
-          "detail": "55'",
-          "state": "in",
-          "completed": false,
+          "status": "Full Time",
+          "detail": "FT",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Liverpool",
             "short": "Liverpool",
             "abbreviation": "LIV",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-            "score": "1",
-            "winner": false
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "Tottenham Hotspur",
             "short": "Spurs",
             "abbreviation": "TOT",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "Anfield"
@@ -205,10 +205,10 @@
           "id": "401882760",
           "name": "Villarreal at Osasuna",
           "date": "2026-12-19T17:30Z",
-          "status": "Second Half",
-          "detail": "48'",
-          "state": "in",
-          "completed": false,
+          "status": "Full Time",
+          "detail": "FT",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Osasuna",
             "short": "Osasuna",
@@ -223,7 +223,7 @@
             "abbreviation": "VIL",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
             "score": "3",
-            "winner": false
+            "winner": true
           },
           "venue": "El Sadar"
         },
@@ -231,16 +231,16 @@
           "id": "401882762",
           "name": "Real Sociedad at Barcelona",
           "date": "2026-12-19T20:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 19th at 3:00 PM EST",
-          "state": "pre",
+          "status": "Second Half",
+          "detail": "87'",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Barcelona",
             "short": "Barcelona",
             "abbreviation": "BAR",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "away": {
@@ -1629,24 +1629,24 @@
           "id": "401892961",
           "name": "Boston Bruins at New Jersey Devils",
           "date": "2026-12-19T17:00Z",
-          "status": "In Progress",
-          "detail": "2:54 - 2nd Period",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "New Jersey Devils",
             "short": "Devils",
             "abbreviation": "NJ",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-            "score": "4",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
           "away": {
             "name": "Boston Bruins",
             "short": "Bruins",
             "abbreviation": "BOS",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-            "score": "1",
+            "score": "2",
             "winner": false
           },
           "venue": "Prudential Center"
@@ -1655,24 +1655,24 @@
           "id": "401892962",
           "name": "Calgary Flames at Florida Panthers",
           "date": "2026-12-19T18:00Z",
-          "status": "In Progress",
-          "detail": "1:24 - 1st Period",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Florida Panthers",
             "short": "Panthers",
             "abbreviation": "FLA",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-            "score": "3",
-            "winner": false
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Calgary Flames",
             "short": "Flames",
             "abbreviation": "CGY",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "Amerant Bank Arena"
@@ -1681,16 +1681,16 @@
           "id": "401892963",
           "name": "Utah Mammoth at Edmonton Oilers",
           "date": "2026-12-19T20:30Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 19th at 3:30 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "11:36 - 2nd Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Edmonton Oilers",
             "short": "Oilers",
             "abbreviation": "EDM",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
