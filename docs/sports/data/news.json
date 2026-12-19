@@ -1,20 +1,70 @@
 {
-  "Updated": "2026-12-18T23:00:48.413Z",
+  "Updated": "2026-12-19T02:27:47.178Z",
   "Value": [
     {
-      "Title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-      "Abstract": "Pochettino: United do not need £300m to survive Mauricio Pochettino has insisted Manchester United do not need to invest up to £300m in January to avoid relegation, citing how when he was in charge of Tottenham, “we didn’t spend one pound” and the Champions League final was reached. United are 19th and could be bottom at Christmas if they lose at Arsenal on Sunday. United’s predicament means Pochettino is seeking to strengthen his squad and...",
-      "Url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-      "PublishedDateTime": "2026-12-18T22:42:02Z",
+      "Title": "Jimmy Thelin says Aberdeen ‘too passive’ after Conference League defeat",
+      "Abstract": "The Dons went down 3-0 to Sparta Prague in the Czech capital.",
+      "Url": "https://content.api.pressassociation.io/v1/item/f50408f7-cfae-4d72-a7d3-9e167ff60728",
+      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/f50408f7-cfae-4d72-a7d3-9e167ff60728",
+      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/f50408f7-cfae-4d72-a7d3-9e167ff60728",
+      "PublishedDateTime": "2025-12-19T00:31:09Z",
+      "Provider": {
+        "Name": "PA Sport",
+        "DisplayName": "PA Sport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SDbA4.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Premier League"
+      ],
+      "Sport": "Premier League",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+      "Abstract": "HANOI, Dec 19 (Reuters) - Vietnamese budget carrier Vietjet said on Saturday it would take delivery of 14 new aircraft over the next 2 weeks, including its first Airbus A330neo wide-body jets, as it expands its fleet to support international growth. • The airline said it would receive two Airbus A330neos, six Airbus A321neo ACFs and six Boeing 737-8 aircraft, marking its largest fleet expansion",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2jTGS2",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jTGS2",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jTGS2",
+      "PublishedDateTime": "2026-12-19T01:13:02Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTE5g.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal",
+      "Abstract": "From the moment it became clear Arsenal were searching for a head coach, Nick Cushing was on the top of their wishlist for one key reason: Women’s Super League experience. His CV features six major trophies and extensive exposure to major domestic cup finals and made Arsenal believe he can deliver the silverware they crave. Arsenal have reportedly paid a release clause of $1.1m (£860,000) to Denver Summit, with whom he was under contract until...",
+      "Url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "PublishedDateTime": "2026-12-18T08:00:04Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jR5PN.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jQ21t.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -24,6 +74,142 @@
         "Football"
       ],
       "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Revealed: Chiefs coach's blunt message to Travis Kelce after NFL legend's sideline meltdown",
+      "Abstract": "Kelce lost his cool with head coach Andy Reid during the Chiefs' loss to the Bengals, with Bieniemy also in the firing line as the 37-year-old made his frustrations clear.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16381123/chiefs-eric-bieniemy-travis-kelce-meltdown.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16381123/chiefs-eric-bieniemy-travis-kelce-meltdown.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16381123/chiefs-eric-bieniemy-travis-kelce-meltdown.html",
+      "PublishedDateTime": "2026-12-18T22:46:18Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTDaV.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "The Chiefs' season could collapse fast: Inside the playoff nightmare waiting in the final 4 weeks",
+      "Abstract": "The Chiefs are still alive in the playoff race, but one nightmare scenario could send Kansas City from contender to eliminated in just four weeks.. The Kansas City Chiefs are back in the AFC conversation in 2026. After a disappointing 2025 season, the franchise made major moves during the offseason and now looks like a team with a revamped offense and a much more aggressive defense. The big question: will it be enough to get back to the...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/19/the-chiefs-season-could-collapse-fast-inside-the-playoff-nightmare-waiting-in-the-final-4-weeks.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/19/the-chiefs-season-could-collapse-fast-inside-the-playoff-nightmare-waiting-in-the-final-4-weeks.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/19/the-chiefs-season-could-collapse-fast-inside-the-playoff-nightmare-waiting-in-the-final-4-weeks.html",
+      "PublishedDateTime": "2026-12-19T00:35:35Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Travis Kelce snubbed! NFL reveals its 10 biggest player influencers and the names are surprising",
+      "Abstract": "The list features a combination of established stars, rising talents and players whose popularity has expanded through their personalities. Travis Kelce might be one of the NFL’s biggest celebrities, but apparently that doesn’t make him one of the league’s most influential players on social media. The NFL Players Association has released its 2026 Influencer Hot List, and the rankings feature some unexpected names, including a surprising...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/19/travis-kelce-snubbed-nfl-reveals-its-10-biggest-player-influencers-and-the-names-are-surprising.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/19/travis-kelce-snubbed-nfl-reveals-its-10-biggest-player-influencers-and-the-names-are-surprising.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/19/travis-kelce-snubbed-nfl-reveals-its-10-biggest-player-influencers-and-the-names-are-surprising.html",
+      "PublishedDateTime": "2026-12-19T00:24:42Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Wiegman says England will not play for draw in crunch Spain qualifier",
+      "Abstract": "Sarina Wiegman insists England will not play for a draw in crunch Spain qualifier - A draw would take England to the finals and leave the holders relying on the play-offs",
+      "Url": "https://www.independent.co.uk/sport/football/england-spain-sarina-wiegman-world-cup-qualifier-b2989660.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/england-spain-sarina-wiegman-world-cup-qualifier-b2989660.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/england-spain-sarina-wiegman-world-cup-qualifier-b2989660.html",
+      "PublishedDateTime": "2026-06-04T14:00:26Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA24PXuo.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "football"
+      ],
+      "Sport": "football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Grand Theft Auto VI draws rave reviews as gamers enter Vice City",
+      "Abstract": "By Aditya Soni and Cordelia Hsu SYDNEY/MIAMI/TOKYO, Nov 19 (Reuters) - After 13 years and an estimated $1 billion or more in production costs, \"Grand Theft Auto VI\" rolled out across the globe on Thursday, gaining rapturous early reviews for the most anticipated video game release in history. The game, which could bring in billions of dollars for its developer, Take-Two Interactive studio",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2hM843",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2hM843",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2hM843",
+      "PublishedDateTime": "2026-11-19T11:50:12Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hJnLh.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Grand Theft Auto VI draws rave reviews as gamers enter Vice City",
+      "Abstract": "By Aditya Soni and Cordelia Hsu SYDNEY, Nov 19 (Reuters) - After 13 years and an estimated $1 billion or more in production costs, \"Grand Theft Auto VI\" rolled out across the globe on Thursday, gaining rapturous early reviews for the most anticipated video game release in history. The game, which could bring in billions of dollars for its developer, Take-Two Interactive studio Rockstar Games,",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2hKL4I",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2hKL4I",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2hKL4I",
+      "PublishedDateTime": "2026-11-19T08:54:49Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hJnLh.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
       "TagEvaluationGroups": []
     },
     {
@@ -52,32 +238,7 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "NCAA make desperate attempt to keep Texas Tech QB Thomas Castellanos out of College Football Playoff",
-      "Abstract": "With only hours remaining before Texas Tech kicks off its College Football Playoff (CFP) game on Saturday, the NCAA is attempting to stop quarterback Thomas Castellanos from taking the field.",
-      "Url": "https://www.dailymail.com/sport/college-football/article-16381005/ncaa-texas-tech-thomas-castellanos-eligibility.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/college-football/article-16381005/ncaa-texas-tech-thomas-castellanos-eligibility.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/college-football/article-16381005/ncaa-texas-tech-thomas-castellanos-eligibility.html",
-      "PublishedDateTime": "2026-12-18T21:54:11Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTHRF.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Jack Grealish will NOT play for Everton in League Cup semi after Man City's clause into loan deal",
+      "Title": "Jack Grealish will NOT play for Everton in League Cup semis after Man City's clause in loan deal",
       "Abstract": "In 2023, Lewis Hall played for Newcastle against parent club Chelsea - but Grealish will be banned from doing similar in Everton's semi-final as City inserted a clause into the loan deal.",
       "Url": "https://www.dailymail.com/sport/football/article-16380623/Jack-Grealish-NOT-given-green-light-play-Everton-Carabao-Cup-semi-final-parent-club-Man-City-inserted-clause-loan-deal-stop-facing-them.html",
       "ArticleUrl": "https://www.dailymail.com/sport/football/article-16380623/Jack-Grealish-NOT-given-green-light-play-Everton-Carabao-Cup-semi-final-parent-club-Man-City-inserted-clause-loan-deal-stop-facing-them.html",
@@ -102,94 +263,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "West Ham Women sack manager Rehanne Skinner after just one win from 11 WSL games",
-      "Abstract": "West Ham United Women have parted company with head coach Rehanne Skinner after a difficult run in the Women’s Super League, with just one win from their opening 11 matches of the 2025-26 season. Sitting second from bottom and struggling at both ends of the pitch, the Hammers have opted for a mid-season reset as they search for a new direction in a bid to improve results.",
-      "Url": "https://www.goal.com/en-gb/lists/west-ham-women-sack-manager-rehanne-skinner-after-just-one-win-from-11-wsl-games/bltdf52853fc1dd3bbd?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/lists/west-ham-women-sack-manager-rehanne-skinner-after-just-one-win-from-11-wsl-games/bltdf52853fc1dd3bbd?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/lists/west-ham-women-sack-manager-rehanne-skinner-after-just-one-win-from-11-wsl-games/bltdf52853fc1dd3bbd?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2025-12-18T18:18:08Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SCwcY.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Premier League"
-      ],
-      "Sport": "Premier League",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Rangers' controversial Easter Road penalty should not have been given, admits referee chief Collum",
-      "Abstract": "Scottish football's head of refereeing Willie Collum has admitted the officials were wrong to award Rangers a second penalty in their 2-1 win over Hibernian at Easter Road earlier this month.",
-      "Url": "https://www.dailymail.com/sport/football/article-16381065/rangers-hibernian-scottish-premiership-easter-road-djeidi-gassama-willie-collum.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16381065/rangers-hibernian-scottish-premiership-easter-road-djeidi-gassama-willie-collum.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16381065/rangers-hibernian-scottish-premiership-easter-road-djeidi-gassama-willie-collum.html",
-      "PublishedDateTime": "2026-12-18T22:12:15Z",
+      "Title": "NCAA fails with desperate attempt to keep Texas Tech QB out of College Football Playoffs",
+      "Abstract": "It marks the latest twist in a long-running battle over the eligibility of fifth-year seniors after the NCAA amended its policyto allow incoming and active players five years of eligibility.",
+      "Url": "https://www.dailymail.com/sport/college-football/article-16381005/ncaa-texas-tech-thomas-castellanos-eligibility.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/college-football/article-16381005/ncaa-texas-tech-thomas-castellanos-eligibility.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/college-football/article-16381005/ncaa-texas-tech-thomas-castellanos-eligibility.html",
+      "PublishedDateTime": "2026-12-18T23:04:16Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTHY0.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTHRF.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Football"
+        "NFL"
       ],
-      "Sport": "Football",
+      "Sport": "NFL",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "David Moyes confirms Jack Grealish blow and issues Christian Kofane Everton transfer update",
-      "Abstract": "David Moyes was speaking to preview Everton's upcoming Premier League game against Nottingham Forest at the City Ground on Sunday afternoon",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-confirms-jack-grealish-35077385",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-confirms-jack-grealish-35077385",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-confirms-jack-grealish-35077385",
-      "PublishedDateTime": "2026-12-18T22:30:00Z",
+      "Title": "Opinion: Are you finding the Premier League entertaining this season?",
+      "Abstract": "Whilst some will make statements to get clicks and views, and others simply want to downplay the achievements of the champions, it would be wrong to dismiss all opinions as being part of an agenda.",
+      "Url": "https://www.yardbarker.com/soccer/articles/opinion_are_you_finding_the_premier_league_entertaining_this_season/s1_15968_44732514",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/opinion_are_you_finding_the_premier_league_entertaining_this_season/s1_15968_44732514",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/opinion_are_you_finding_the_premier_league_entertaining_this_season/s1_15968_44732514",
+      "PublishedDateTime": "2026-12-18T23:13:53Z",
       "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
+        "Name": "Just Arsenal",
+        "DisplayName": "Just Arsenal"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jT63H.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Leandro Trossard compared to Arsenal cult hero by Thierry Henry as former Gunners star admits he's not been completely impressed with Belgium winger",
-      "Abstract": "Leandro Trossard has been in brilliant form for Arsenal this season, establishing himself as a vital and often decisive presence in Mikel Arteta’s team. His intelligence and goal involvements have elevated the team's performances and helped maintain their title challenge, earning him high praise from an Arsenal legend, who has also claimed the Belgium international has more to offer.",
-      "Url": "https://www.goal.com/en-gb/lists/leandro-trossard-compared-to-arsenal-cult-hero-by-thierry-henry-as-former-gunners-star-admits-he-s-not-been-completely-impressed-with-belgium-winger/bltffa2f00a25ab9cf8?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/lists/leandro-trossard-compared-to-arsenal-cult-hero-by-thierry-henry-as-former-gunners-star-admits-he-s-not-been-completely-impressed-with-belgium-winger/bltffa2f00a25ab9cf8?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/lists/leandro-trossard-compared-to-arsenal-cult-hero-by-thierry-henry-as-former-gunners-star-admits-he-s-not-been-completely-impressed-with-belgium-winger/bltffa2f00a25ab9cf8?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2025-12-18T18:29:48Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SCz99.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTtbx.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -227,6 +338,31 @@
       "TagEvaluationGroups": []
     },
     {
+      "Title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "Abstract": "Pochettino: United do not need £300m to survive Mauricio Pochettino has insisted Manchester United do not need to invest up to £300m in January to avoid relegation, citing how when he was in charge of Tottenham, “we didn’t spend one pound” and the Champions League final was reached. United are 19th and could be bottom at Christmas if they lose at Arsenal on Sunday. United’s predicament means Pochettino is seeking to strengthen his squad and...",
+      "Url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+      "PublishedDateTime": "2026-12-18T22:42:02Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jR5PN.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
       "Title": "McIlroy claims stunning double at SPOTY as top three revealed: Live",
       "Abstract": "Sports Personality of the Year 2025 live: McIlroy claims stunning double as top three revealed for BBC award - McIlroy not just won Sports Personality of the Year but saw Europe’s Ryder Cup team win Team of the Year, with England’s Rugby World Cup-winning star Ellie Kildunne second and F1 world champion Lando Norris third",
       "Url": "https://www.independent.co.uk/sport/sports-personality-of-the-year-2025-mcilroy-kelly-norris-bbc-b2887018.html",
@@ -252,156 +388,6 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Grand Theft Auto VI draws rave reviews as gamers enter Vice City",
-      "Abstract": "By Aditya Soni and Cordelia Hsu SYDNEY, Nov 19 (Reuters) - After 13 years and an estimated $1 billion or more in production costs, \"Grand Theft Auto VI\" rolled out across the globe on Thursday, gaining rapturous early reviews for the most anticipated video game release in history. The game, which could bring in billions of dollars for its developer, Take-Two Interactive studio Rockstar Games,",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2hKL4I",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2hKL4I",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2hKL4I",
-      "PublishedDateTime": "2026-11-19T08:54:49Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hJnLh.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Grand Theft Auto VI draws rave reviews as gamers enter Vice City",
-      "Abstract": "By Aditya Soni and Cordelia Hsu SYDNEY, Nov 19 (Reuters) - After 13 years and an estimated $1 billion or more in production costs, \"Grand Theft Auto VI\" began rolling out across the globe on Thursday, gaining rapturous early reviews for the most anticipated video game release in history. The game, which could bring in billions of dollars for its developer, Take-Two Interactive studio Rockstar",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2hJgwa",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2hJgwa",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2hJgwa",
-      "PublishedDateTime": "2026-11-18T20:54:24Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hGIXv.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Grand Theft Auto VI draws rave reviews as gamers enter Vice City",
-      "Abstract": "By Aditya Soni and Cordelia Hsu SYDNEY/MIAMI/TOKYO, Nov 19 (Reuters) - After 13 years and an estimated $1 billion or more in production costs, \"Grand Theft Auto VI\" rolled out across the globe on Thursday, gaining rapturous early reviews for the most anticipated video game release in history. The game, which could bring in billions of dollars for its developer, Take-Two Interactive studio",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2hM843",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2hM843",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2hM843",
-      "PublishedDateTime": "2026-11-19T11:50:12Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hJnLh.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man Utd have four injury issues ahead of Arsenal game",
-      "Abstract": "The fixtures do not get any easier for Manchester United, who face Arsenal in the Premier League this weekend as they look to return to form. They will need a strong performance, particularly with questions over player availability.",
-      "Url": "https://www.yardbarker.com/soccer/articles/man_utd_have_four_injury_issues_ahead_of_arsenal_game/s1_15968_44732381",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_utd_have_four_injury_issues_ahead_of_arsenal_game/s1_15968_44732381",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_utd_have_four_injury_issues_ahead_of_arsenal_game/s1_15968_44732381",
-      "PublishedDateTime": "2026-12-18T22:25:49Z",
-      "Provider": {
-        "Name": "Just Arsenal",
-        "DisplayName": "Just Arsenal"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1UGarT.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "State of the USMNT - Defensive midfield: Who joins Tyler Adams now that the MMA era seems over?",
-      "Abstract": "With the 2026 World Cup just months away, GOAL looks at the state of the midfielders vying for spots next summer",
-      "Url": "https://www.goal.com/en-gb/lists/state-of-the-usmnt-defensive-midfield-who-joins-tyler-adams-now-that-the-mma-era-seems-over/blt238ff8c16371ad4d?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/lists/state-of-the-usmnt-defensive-midfield-who-joins-tyler-adams-now-that-the-mma-era-seems-over/blt238ff8c16371ad4d?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/lists/state-of-the-usmnt-defensive-midfield-who-joins-tyler-adams-now-that-the-mma-era-seems-over/blt238ff8c16371ad4d?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2025-12-18T18:16:01Z",
-      "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SCtvb.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-Sudan seeks automatic 2030 World Cup berth on humanitarian grounds",
-      "Abstract": "Dec 18 (Reuters) - The Sudan Football Association (SFA) has asked FIFA to grant its national team an automatic place on an exceptional basis at the 2030 World Cup, citing the country's humanitarian crisis caused by its ongoing civil war, SFA President Mutasim Jaafar Sir Al-Khatim said on Friday. • The request is based on using football to promote peace, national unity and social cohesion while",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jTaZz",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jTaZz",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jTaZz",
-      "PublishedDateTime": "2026-12-18T21:42:12Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSYB9.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
       "Title": "Patriots QB Tommy DeVito's brash agent Sean Stellato 'is told to tone it down' in New England",
       "Abstract": "The brash agent of New England Patriots quarterback Tommy DeVito has reportedly heeded a message to tone down his act on the sideline, according to one NFL insider.",
       "Url": "https://www.dailymail.com/sport/nfl/article-16381047/Patriots-QB-Tommy-DeVitos-brash-agent-Sean-Stellato-told-tone-New-England-sideline-act-wore-New-York.html",
@@ -415,156 +401,6 @@
       "Images": [
         {
           "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTdF0.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Endrick wants out, but he wouldn’t be the first: Real Madrid’s 5 most shocking january exits this century",
-      "Abstract": "Endrick’s frustration has opened the door to a bigger question: where does his situation rank among Real Madrid’s most surprising January departures?. Endrick has sent shockwaves through Real Madrid. Speaking in the mixed zone after the club's Copa del Rey victory over Real Ávila, the Brazilian forward revealed that he wants to leave immediately in search of regular playing time. So far, Los Blancos have not publicly responded to his comments....",
-      "Url": "https://www.marca.com/en/football/spanish-football/2026/12/18/endrick-wants-out-but-he-wouldn-t-be-the-first-real-madrid-s-5-most-shocking-january-exits-this-century.html",
-      "ArticleUrl": "https://www.marca.com/en/football/spanish-football/2026/12/18/endrick-wants-out-but-he-wouldn-t-be-the-first-real-madrid-s-5-most-shocking-january-exits-this-century.html",
-      "ExternalUrl": "https://www.marca.com/en/football/spanish-football/2026/12/18/endrick-wants-out-but-he-wouldn-t-be-the-first-real-madrid-s-5-most-shocking-january-exits-this-century.html",
-      "PublishedDateTime": "2026-12-18T21:46:19Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSWdh.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Sudan ask Fifa to grant them automatic place at World Cup 2030",
-      "Abstract": "Sudan ask Fifa to grant them automatic place at World Cup 2030 - The request is based on using football to promote peace, national unity and social cohesion, the Sudan Football Association said",
-      "Url": "https://www.independent.co.uk/sport/football/fifa-world-cup-2030-sudan-b3105549.html",
-      "ArticleUrl": "https://www.independent.co.uk/sport/football/fifa-world-cup-2030-sudan-b3105549.html",
-      "ExternalUrl": "https://www.independent.co.uk/sport/football/fifa-world-cup-2030-sudan-b3105549.html",
-      "PublishedDateTime": "2026-12-18T22:00:50Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jT1dY.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Jannik Sinner, Maria Sharapova and Andre Agassi among the biggest scandals in tennis history",
-      "Abstract": "Inside the biggest scandals in tennis history.",
-      "Url": "https://www.tennis365.com/tennis-news/tennis-scandals-jannik-sinner-maria-sharapova-andre-agassi",
-      "ArticleUrl": "https://www.tennis365.com/tennis-news/tennis-scandals-jannik-sinner-maria-sharapova-andre-agassi",
-      "ExternalUrl": "https://www.tennis365.com/tennis-news/tennis-scandals-jannik-sinner-maria-sharapova-andre-agassi",
-      "PublishedDateTime": "2026-12-18T20:34:13Z",
-      "Provider": {
-        "Name": "Tennis365",
-        "DisplayName": "Tennis365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA27GYOh.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Cam Newton sparks outrage with 'ridiculous' Brock Purdy comments as ESPN star fires back",
-      "Abstract": "Former NFL MVP Cam Newton has sparked fierce backlash after floating a hypothetical trade deal between the San Francisco 49ers and Cleveland Browns.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16378771/cam-newton-brock-purdy-comments-backlash.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16378771/cam-newton-brock-purdy-comments-backlash.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16378771/cam-newton-brock-purdy-comments-backlash.html",
-      "PublishedDateTime": "2026-12-18T20:21:19Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTCcp.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Chelsea and Fulham fighting Arsenal for La Liga star Kike Salas",
-      "Abstract": "Kike Salas has emerged as a standout performer for Sevilla in La Liga, and the 24-year-old defender is now attracting interest from Arsenal. The Gunners are constantly looking to identify talented players who can strengthen their squad, and Salas has caught their attention with his performances in the Spanish top flight.",
-      "Url": "https://www.yardbarker.com/soccer/articles/chelsea_and_fulham_fighting_arsenal_for_la_liga_star_kike_salas/s1_15968_44730322",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/chelsea_and_fulham_fighting_arsenal_for_la_liga_star_kike_salas/s1_15968_44730322",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/chelsea_and_fulham_fighting_arsenal_for_la_liga_star_kike_salas/s1_15968_44730322",
-      "PublishedDateTime": "2026-12-18T20:40:30Z",
-      "Provider": {
-        "Name": "Just Arsenal",
-        "DisplayName": "Just Arsenal"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jDD2o.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "NFL outcast who spat at a rival lands new job as a high school football coach",
-      "Abstract": "Free agent safety and Super Bowl champion CJ Gardner-Johnson may have indicated that his playing days are over.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16380067/cj-gardner-johnson-buffalo-bills-florida-high-school-coach.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16380067/cj-gardner-johnson-buffalo-bills-florida-high-school-coach.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16380067/cj-gardner-johnson-buffalo-bills-florida-high-school-coach.html",
-      "PublishedDateTime": "2026-12-18T18:54:53Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTHcR.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
