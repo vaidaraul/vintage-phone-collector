@@ -1,20 +1,20 @@
 {
-  "Updated": "2026-12-20T00:30:13.866Z",
+  "Updated": "2026-12-20T05:33:38.148Z",
   "Value": [
     {
-      "Title": "Liverpool Consider Bringing £33m Star Back to the Premier League in January",
-      "Abstract": "Liverpool have their eyes on a Newcastle United target ahead of January.",
-      "Url": "https://www.givemesport.com/liverpool-scouting-el-khannouss-newcastle-january/",
-      "ArticleUrl": "https://www.givemesport.com/liverpool-scouting-el-khannouss-newcastle-january/",
-      "ExternalUrl": "https://www.givemesport.com/liverpool-scouting-el-khannouss-newcastle-january/",
-      "PublishedDateTime": "2026-12-19T21:15:13Z",
+      "Title": "Man Utd guaranteed to be without four players vs Arsenal as squad confirmed",
+      "Abstract": "Manchester United manager Mauricio Pochettino has provided an injury update ahead of Sunday's Premier League clash with Arsenal.",
+      "Url": "https://www.express.co.uk/sport/football/2275637/Man-Utd-injury-news-update-Arsenal-2275637",
+      "ArticleUrl": "https://www.express.co.uk/sport/football/2275637/Man-Utd-injury-news-update-Arsenal-2275637",
+      "ExternalUrl": "https://www.express.co.uk/sport/football/2275637/Man-Utd-injury-news-update-Arsenal-2275637",
+      "PublishedDateTime": "2026-12-20T05:30:00Z",
       "Provider": {
-        "Name": "GiveMeSport",
-        "DisplayName": "GiveMeSport"
+        "Name": "Daily Express",
+        "DisplayName": "Daily Express"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jfHUm.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jYbYQ.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -27,19 +27,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Arsenal vs Manchester United Head-to-Head Premier League Record",
-      "Abstract": "Arsenal and Manchester United have had several titanic Premier League battles over the years - here is the complete history",
-      "Url": "https://www.givemesport.com/arsenal-man-utd-premier-league-head-to-head/",
-      "ArticleUrl": "https://www.givemesport.com/arsenal-man-utd-premier-league-head-to-head/",
-      "ExternalUrl": "https://www.givemesport.com/arsenal-man-utd-premier-league-head-to-head/",
-      "PublishedDateTime": "2026-12-19T21:00:13Z",
+      "Title": "Manchester United guaranteed to be without four players vs Arsenal but three could be back",
+      "Abstract": "Man United know they are staring at the possibility of being bottom of the Premier League table at Christmas if they don't beat Arsenal today.",
+      "Url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-guaranteed-without-four-35073237",
+      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-guaranteed-without-four-35073237",
+      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-guaranteed-without-four-35073237",
+      "PublishedDateTime": "2026-12-20T05:00:00Z",
       "Provider": {
-        "Name": "GiveMeSport",
-        "DisplayName": "GiveMeSport"
+        "Name": "Manchester Evening News",
+        "DisplayName": "Manchester Evening News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXokI.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXqcj.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -52,44 +52,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Adam Idah’s late winner sees Swansea claim Welsh bragging rights over Wrexham",
-      "Abstract": "The Swans’ victory takes them to within two points of their Welsh rivals in the Championship table.",
-      "Url": "https://content.api.pressassociation.io/v1/item/fbf8a3a6-5d4d-4ee0-b957-d9bdcc06df25",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/fbf8a3a6-5d4d-4ee0-b957-d9bdcc06df25",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/fbf8a3a6-5d4d-4ee0-b957-d9bdcc06df25",
-      "PublishedDateTime": "2025-12-19T22:15:51Z",
+      "Title": "Enzo Maresca is sleepwalking into a Gianluigi Donnarumma problem at Man City - 'brain fade'",
+      "Abstract": "Gianluigi Donnarumma made another mistake in Manchester City's win over Hull City in the Premier League",
+      "Url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-sleepwalking-gianluigi-donnarumma-35080162",
+      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-sleepwalking-gianluigi-donnarumma-35080162",
+      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-sleepwalking-gianluigi-donnarumma-35080162",
+      "PublishedDateTime": "2026-12-20T05:00:00Z",
       "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
+        "Name": "Manchester Evening News",
+        "DisplayName": "Manchester Evening News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SHbJP.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Premier League"
-      ],
-      "Sport": "Premier League",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Arsenal tipped to sign Newcastle winger after RB Leipzig reach brutal Antonio Nusa decision",
-      "Abstract": "The Premier League champions have been told to forget about the RB Leipzig winger and focus on the Newcastle star instead",
-      "Url": "https://www.teamtalk.com/arsenal/harvey-barnes-newcastle-united-arsenal-january-transfer-antonio-nusa-alternative",
-      "ArticleUrl": "https://www.teamtalk.com/arsenal/harvey-barnes-newcastle-united-arsenal-january-transfer-antonio-nusa-alternative",
-      "ExternalUrl": "https://www.teamtalk.com/arsenal/harvey-barnes-newcastle-united-arsenal-january-transfer-antonio-nusa-alternative",
-      "PublishedDateTime": "2026-12-19T17:13:48Z",
-      "Provider": {
-        "Name": "TEAMtalk",
-        "DisplayName": "TEAMtalk"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWGsP.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXnSU.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -102,19 +77,87 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Bayern Munich want to sign Man Utd forward to replace Harry Kane",
-      "Abstract": "The Bundesliga champions have been linked with a forward that the Red Devils are willing to sell in the January transfer window",
-      "Url": "https://www.teamtalk.com/manchester-united/joshua-zirkzee-bayern-munich-man-utd-january-2027-transfer-latest",
-      "ArticleUrl": "https://www.teamtalk.com/manchester-united/joshua-zirkzee-bayern-munich-man-utd-january-2027-transfer-latest",
-      "ExternalUrl": "https://www.teamtalk.com/manchester-united/joshua-zirkzee-bayern-munich-man-utd-january-2027-transfer-latest",
-      "PublishedDateTime": "2026-12-19T23:04:10Z",
+      "Title": "Bills fans steal the spotlight from Bears game with fight inside the stadium",
+      "Abstract": "Week 15.. This Saturday, December 19, the Buffalo Bills hosted the Chicago Bears at Highmark Stadium in Orchard Park, New York, in one of the most anticipated matchups of NFL Week 15. Both teams had plenty at stake and were looking to take an important step toward the playoffs. Buffalo entered the game after defeating the Green Bay Packers, with a record of 11 wins and two losses. Chicago, meanwhile, also held an 11-2 record, along with an...",
+      "Url": "https://www.marca.com/en/nfl/buffalo-bills/2026/12/20/bills-fans-steal-the-spotlight-from-bears-game-with-fight-inside-the-stadium.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/buffalo-bills/2026/12/20/bills-fans-steal-the-spotlight-from-bears-game-with-fight-inside-the-stadium.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/buffalo-bills/2026/12/20/bills-fans-steal-the-spotlight-from-bears-game-with-fight-inside-the-stadium.html",
+      "PublishedDateTime": "2026-12-20T05:06:17Z",
       "Provider": {
-        "Name": "TEAMtalk",
-        "DisplayName": "TEAMtalk"
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jX2kh.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXZva.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Donnarumma’s costly blunder raises new questions about his future at Manchester City",
+      "Abstract": "The biggest concern for Manchester City is that the Hull incident was not an isolated occurrence. Manchester City secured a 2-1 victory over Hull City at the Etihad Stadium, but the result came with an uncomfortable reminder of a problem that is becoming increasingly difficult to ignore: Gianluigi Donnarumma’s costly mistakes. With City seemingly in control and heading toward a routine victory, the Italian goalkeeper produced another...",
+      "Url": "https://www.marca.com/en/football/premier-league/2026/12/20/donnarumma-s-costly-blunder-raises-new-questions-about-his-future-at-manchester-city.html",
+      "ArticleUrl": "https://www.marca.com/en/football/premier-league/2026/12/20/donnarumma-s-costly-blunder-raises-new-questions-about-his-future-at-manchester-city.html",
+      "ExternalUrl": "https://www.marca.com/en/football/premier-league/2026/12/20/donnarumma-s-costly-blunder-raises-new-questions-about-his-future-at-manchester-city.html",
+      "PublishedDateTime": "2026-12-20T04:57:03Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Pizza-throwing rivalry has gone cold but Arsenal’s revival offers Pochettino a blueprint",
+      "Abstract": "On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of scoring on several occasions,” Cricket and Football Field reported, before Alf Farman struck for the Heathens on the half-hour. “After the restart Crewe pressed, [John] Pearson and [Billy] Lewis were conspicuous but had hard lines.” Newton Heath won 1-0. In...",
+      "Url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+      "PublishedDateTime": "2026-12-19T20:00:45Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jX3HJ.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Cricket"
+      ],
+      "Sport": "Cricket",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Gaffer For A Day: What have Portsmouth done to Chelsea’s Ryan Kavuma-McQueen? He’s not the same player",
+      "Abstract": "Gaffer For A Day, Glyn Tookey, aged 58 from Avignon, France, assesses Pompey’s 1-0 defeat at Middlesbrough...",
+      "Url": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/portsmouth-fc-gaffer-middlesbrough-9517510",
+      "ArticleUrl": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/portsmouth-fc-gaffer-middlesbrough-9517510",
+      "ExternalUrl": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/portsmouth-fc-gaffer-middlesbrough-9517510",
+      "PublishedDateTime": "2026-12-20T04:55:36Z",
+      "Provider": {
+        "Name": "Portsmouth News",
+        "DisplayName": "Portsmouth News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXq4T.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -127,19 +170,173 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Trading James Harden Should Be The Cleveland Cavaliers' No. 1 Priority",
-      "Abstract": "The Cleveland Cavaliers have notably underperformed to open the 2026-27 campaign, but there's still a path to right the ship for the playoff hopefuls.",
-      "Url": "https://www.givemesport.com/trading-james-harden-should-be-the-cleveland-cavaliers-no-1-priority-nba/",
-      "ArticleUrl": "https://www.givemesport.com/trading-james-harden-should-be-the-cleveland-cavaliers-no-1-priority-nba/",
-      "ExternalUrl": "https://www.givemesport.com/trading-james-harden-should-be-the-cleveland-cavaliers-no-1-priority-nba/",
-      "PublishedDateTime": "2026-12-19T20:50:12Z",
+      "Title": "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rashford returns",
+      "Abstract": "Man United face the daunting task of a trip to Arsenal today as they try to avoid being bottom of the Premier League table at Christmas.",
+      "Url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-line-up-vs-35069980",
+      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-line-up-vs-35069980",
+      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-line-up-vs-35069980",
+      "PublishedDateTime": "2026-12-20T04:00:00Z",
       "Provider": {
-        "Name": "GiveMeSport",
-        "DisplayName": "GiveMeSport"
+        "Name": "Manchester Evening News",
+        "DisplayName": "Manchester Evening News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWHRz.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXEy4.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Texas Tech QB takes to the field for playoffs... after last-ditch legal bid to keep him out failed",
+      "Abstract": "Thomas Castellanos led Texas Tech into their College Football Playoff clash with Miami - despite the NCAA's last-minute legal bid to stop the quarterback from playing.",
+      "Url": "https://www.dailymail.com/sport/college-football/article-16383071/texas-tech-thomas-castellanos-ncaa-playoff-miami.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/college-football/article-16383071/texas-tech-thomas-castellanos-ncaa-playoff-miami.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/college-football/article-16383071/texas-tech-thomas-castellanos-ncaa-playoff-miami.html",
+      "PublishedDateTime": "2026-12-20T02:21:58Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXOlJ.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Rodrigo De Paul marries Tini Stoessel as Messi's presence sparks excitement",
+      "Abstract": "The Argentine soccer star was reportedly among the guests at a celebration bringing together major names from the worlds of entertainment and sports.. Rumors of a possible wedding between Tini Stoessel and Rodrigo De Paul first began circulating in 2025, but it was in May 2026 that the couple confirmed their engagement by sharing a photograph showing off the ring. The picture put an end to speculation and officially started the countdown to one...",
+      "Url": "https://www.marca.com/en/football/mls/2026/12/20/rodrigo-paul-marries-tini-stoessel-as-messi-s-presence-sparks-excitement.html",
+      "ArticleUrl": "https://www.marca.com/en/football/mls/2026/12/20/rodrigo-paul-marries-tini-stoessel-as-messi-s-presence-sparks-excitement.html",
+      "ExternalUrl": "https://www.marca.com/en/football/mls/2026/12/20/rodrigo-paul-marries-tini-stoessel-as-messi-s-presence-sparks-excitement.html",
+      "PublishedDateTime": "2026-12-20T03:31:28Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Joe Burrow reveals the best Christmas gift he has ever received",
+      "Abstract": "A fifth-grade memory resurfaced in an old interview with the quarterback and featured a very special surprise.. Some gifts stay with us even after many years have passed, and Joe Burrow recently brought back one of those stories that offers a glimpse of his life beyond the football field. An old conversation with the Cincinnati Bengals quarterback has resurfaced, bringing back a funny Christmas memory from his childhood. The Christmas gift that...",
+      "Url": "https://www.marca.com/en/nfl/cincinnati-bengals/2026/12/20/joe-burrow-reveals-the-best-christmas-gift-he-has-ever-received.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/cincinnati-bengals/2026/12/20/joe-burrow-reveals-the-best-christmas-gift-he-has-ever-received.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/cincinnati-bengals/2026/12/20/joe-burrow-reveals-the-best-christmas-gift-he-has-ever-received.html",
+      "PublishedDateTime": "2026-12-20T03:11:49Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXrLy.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Christian McCaffrey discovers who his biggest fan is, and she's closer than you might think",
+      "Abstract": "The 49ers are having an extraordinary season, and the running back has a little admirer who never misses a chance to watch him play.. Christian McCaffrey has plenty of reasons to smile this season, as the San Francisco 49ers have recorded 13 wins and just one loss in the NFL. But amid this impressive run, the running back has also discovered who his biggest fan is. And she's much closer than you might think. Who is Christian McCaffrey's biggest...",
+      "Url": "https://www.marca.com/en/nfl/san-francisco-49ers/2026/12/20/christian-mccaffrey-discovers-who-his-biggest-fan-is-and-she-s-closer-than-you-might-think.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/san-francisco-49ers/2026/12/20/christian-mccaffrey-discovers-who-his-biggest-fan-is-and-she-s-closer-than-you-might-think.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/san-francisco-49ers/2026/12/20/christian-mccaffrey-discovers-who-his-biggest-fan-is-and-she-s-closer-than-you-might-think.html",
+      "PublishedDateTime": "2026-12-20T03:15:36Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXrLx.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "From Super Bowl contenders to disaster: The NFL teams that have fallen apart",
+      "Abstract": "The franchises started the season with hopes of winning a championship but the dream turned into a nightmare. The NFL season has produced its share of surprises, but not all of them have been positive. Several teams that entered the year with legitimate playoff and even Super Bowl aspirations have watched their campaigns unravel. The Los Angeles Chargers, Baltimore Ravens, Dallas Cowboys, Indianapolis Colts, Los Angeles Rams and Green Bay...",
+      "Url": "https://www.marca.com/en/nfl/2026/12/20/from-super-bowl-contenders-to-disaster-the-nfl-teams-that-have-fallen-apart.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/2026/12/20/from-super-bowl-contenders-to-disaster-the-nfl-teams-that-have-fallen-apart.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/2026/12/20/from-super-bowl-contenders-to-disaster-the-nfl-teams-that-have-fallen-apart.html",
+      "PublishedDateTime": "2026-12-20T03:11:12Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Joe Milton Injury Update: Eagles hold their breath after quarterback goes down",
+      "Abstract": "The Eagles’ season took another shocking turn when Joe Milton went down with a scary injury late in the fourth quarter. Now, Philadelphia is waiting for answers.. The Philadelphia Eagles suffered a brutal blow at the worst possible moment when starting quarterback Joe Milton left their game against the Seattle Seahawks in the fourth quarter with an apparent ankle injury. The injury came as Philadelphia was trying to stay alive in the game....",
+      "Url": "https://www.marca.com/en/nfl/philadelphia-eagles/2026/12/20/joe-milton-injury-update-eagles-hold-their-breath-after-quarterback-goes-down.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/philadelphia-eagles/2026/12/20/joe-milton-injury-update-eagles-hold-their-breath-after-quarterback-goes-down.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/philadelphia-eagles/2026/12/20/joe-milton-injury-update-eagles-hold-their-breath-after-quarterback-goes-down.html",
+      "PublishedDateTime": "2026-12-20T02:19:03Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Bucks stripped of first-round picks after being found guilty of salary cap breach in NBA bombshell",
+      "Abstract": "The Milwaukee Bucks have been handed a series of damning punishments by the NBA after being found guilty of salary cap circumvention over Gary Trent Jr's contract.",
+      "Url": "https://www.dailymail.com/sport/nba/article-16383077/milwaukee-bucks-salary-cap-breach.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nba/article-16383077/milwaukee-bucks-salary-cap-breach.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nba/article-16383077/milwaukee-bucks-salary-cap-breach.html",
+      "PublishedDateTime": "2026-12-20T02:11:57Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXhWL.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -152,44 +349,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Pep Guardiola insists he wants to stay at Man City amid reports about his future",
-      "Abstract": "Reports have emerged suggesting City have started making contingency plans in case their long-serving manager decides to end his trophy-laden tenure.",
-      "Url": "https://content.api.pressassociation.io/v1/item/15635b06-daca-42cb-8019-70caf8840ef8",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/15635b06-daca-42cb-8019-70caf8840ef8",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/15635b06-daca-42cb-8019-70caf8840ef8",
-      "PublishedDateTime": "2025-12-19T22:30:40Z",
+      "Title": "Jannik Sinner, Maria Sharapova and Andre Agassi among the biggest scandals in tennis history",
+      "Abstract": "Inside the biggest scandals in tennis history.",
+      "Url": "https://www.tennis365.com/tennis-news/tennis-scandals-jannik-sinner-maria-sharapova-andre-agassi",
+      "ArticleUrl": "https://www.tennis365.com/tennis-news/tennis-scandals-jannik-sinner-maria-sharapova-andre-agassi",
+      "ExternalUrl": "https://www.tennis365.com/tennis-news/tennis-scandals-jannik-sinner-maria-sharapova-andre-agassi",
+      "PublishedDateTime": "2026-12-18T20:34:13Z",
       "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
+        "Name": "Tennis365",
+        "DisplayName": "Tennis365"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SHlgp.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jVIIf.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Premier League"
+        "Tennis"
       ],
-      "Sport": "Premier League",
+      "Sport": "Tennis",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Arsenal History: Remembering the Gunners’ dramatic final visit to Upton Park",
-      "Abstract": "On 9 April 2016, at Upton Park, Arsenal featured in one of their most memorable Premier League encounters, perhaps not for the betterment of the overall scoreline or its impact on their season.",
-      "Url": "https://www.yardbarker.com/soccer/articles/arsenal_history_remembering_the_gunners_dramatic_final_visit_to_upton_park/s1_15968_44736464",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/arsenal_history_remembering_the_gunners_dramatic_final_visit_to_upton_park/s1_15968_44736464",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/arsenal_history_remembering_the_gunners_dramatic_final_visit_to_upton_park/s1_15968_44736464",
-      "PublishedDateTime": "2026-12-19T23:42:04Z",
+      "Title": "Zlatan Ibrahimovic Once Accused English Team Of Being Made Up of 'Babies'",
+      "Abstract": "Zlatan Ibrahimovic once accused a Premier League team of being made up of 'babies', and Jamie Carragher agreed.",
+      "Url": "https://www.givemesport.com/zlatan-ibrahimovic-called-chelsea-babies-psg-red-card/",
+      "ArticleUrl": "https://www.givemesport.com/zlatan-ibrahimovic-called-chelsea-babies-psg-red-card/",
+      "ExternalUrl": "https://www.givemesport.com/zlatan-ibrahimovic-called-chelsea-babies-psg-red-card/",
+      "PublishedDateTime": "2026-12-19T23:00:13Z",
       "Provider": {
-        "Name": "Just Arsenal",
-        "DisplayName": "Just Arsenal"
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWxIP.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWvo8.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -202,12 +399,12 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Taylor Swift and Travis Kelce get caught right after a comment about pregnancy",
-      "Abstract": "There’s no doubt that Travis Kelce and Taylor Swift are the couple of the moment, and every move they make now draws attention from around the world as speculation continues to grow about a possible pregnancy.. I’ll admit it: I already have the Chiefs schedule marked on my calendar, and it’s not just because of football. This week, Kansas City hosts the New England Patriots on Monday Night Football, and all eyes are on one place in particular:...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/20/taylor-swift-and-travis-kelce-get-caught-right-after-comment-about-pregnancy.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/20/taylor-swift-and-travis-kelce-get-caught-right-after-comment-about-pregnancy.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/20/taylor-swift-and-travis-kelce-get-caught-right-after-comment-about-pregnancy.html",
-      "PublishedDateTime": "2026-12-19T23:24:23Z",
+      "Title": "Taylor Swift steals the show before Chiefs game amid swirling pregnancy rumors",
+      "Abstract": "The NFL’s most talked-about couple is facing a wave of speculation surrounding rumors that they could be expecting a baby.. There's no doubt about it: Travis Kelce and Taylor Swift are the couple of the moment. And when two of the world's biggest stars are together, every move becomes a headline. Now, with the Kansas City Chiefs set to host the New England Patriots on Monday Night Football, the question dominating the conversation isn't just...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/20/taylor-swift-steals-the-show-before-chiefs-game-amid-swirling-pregnancy-rumors.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/20/taylor-swift-steals-the-show-before-chiefs-game-amid-swirling-pregnancy-rumors.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/20/taylor-swift-steals-the-show-before-chiefs-game-amid-swirling-pregnancy-rumors.html",
+      "PublishedDateTime": "2026-12-20T01:42:24Z",
       "Provider": {
         "Name": "MARCA",
         "DisplayName": "MARCA"
@@ -217,6 +414,106 @@
         "NFL"
       ],
       "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Predicting The 2026 NFL Playoff Bracket Ahead Of Week 15 Slate",
+      "Abstract": "Let's determine which NFL teams will represent their respective conferences in the playoffs this season.",
+      "Url": "https://www.givemesport.com/predicting-the-2026-nfl-playoff-bracket-ahead-of-week-15-slate/",
+      "ArticleUrl": "https://www.givemesport.com/predicting-the-2026-nfl-playoff-bracket-ahead-of-week-15-slate/",
+      "ExternalUrl": "https://www.givemesport.com/predicting-the-2026-nfl-playoff-bracket-ahead-of-week-15-slate/",
+      "PublishedDateTime": "2026-12-19T22:28:03Z",
+      "Provider": {
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWIqv.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
+      "Abstract": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
+      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820",
+      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820",
+      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820",
+      "PublishedDateTime": "2026-12-20T01:00:00Z",
+      "Provider": {
+        "Name": "Liverpool Echo",
+        "DisplayName": "Liverpool Echo"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWIee.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "10 Most Intimidating Stadiums in British Football History [Ranked] - Celtic Park 3rd",
+      "Abstract": "From the iconic Upton Park to the world famous Anfield, here are the most intimidating stadiums in British football history.",
+      "Url": "https://www.givemesport.com/most-intimidating-british-football-stadiums-in-history/",
+      "ArticleUrl": "https://www.givemesport.com/most-intimidating-british-football-stadiums-in-history/",
+      "ExternalUrl": "https://www.givemesport.com/most-intimidating-british-football-stadiums-in-history/",
+      "PublishedDateTime": "2026-12-19T22:00:13Z",
+      "Provider": {
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWVse.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Which British Stars Married Their Childhood Sweethearts?",
+      "Abstract": "Some British singers, actors, and a football manager married someone they knew from school or from their teenage years. Here is how they met, and what has been reported about the weddings.",
+      "Url": "https://lilyon.com/british-stars-married-childhood-sweethearts/",
+      "ArticleUrl": "https://lilyon.com/british-stars-married-childhood-sweethearts/",
+      "ExternalUrl": "https://lilyon.com/british-stars-married-childhood-sweethearts/",
+      "PublishedDateTime": "2026-12-20T01:00:00Z",
+      "Provider": {
+        "Name": "Lilyon",
+        "DisplayName": "Lilyon"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWXL0.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
       "TagEvaluationGroups": []
     },
     {
@@ -242,267 +539,6 @@
         "NFL"
       ],
       "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Waking up with no alarm, journal entries and more 'control': Arteta opens up on seven-year reign",
-      "Abstract": "ISAAN KHAN: The toll of chasing Premier League titles is a heavy one, as the intensive schedule of Mikel Arteta suggests.",
-      "Url": "https://www.dailymail.com/sport/football/article-16382169/Waking-5-30am-no-alarm-writing-journal-entries-outdoor-fire-annoying-family-falling-asleep-watching-films-Mikel-Arteta-opens-secrets-seven-years-charge-Arsenal.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16382169/Waking-5-30am-no-alarm-writing-journal-entries-outdoor-fire-annoying-family-falling-asleep-watching-films-Mikel-Arteta-opens-secrets-seven-years-charge-Arsenal.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16382169/Waking-5-30am-no-alarm-writing-journal-entries-outdoor-fire-annoying-family-falling-asleep-watching-films-Mikel-Arteta-opens-secrets-seven-years-charge-Arsenal.html",
-      "PublishedDateTime": "2026-12-19T22:35:49Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jX9qv.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "NFL star falls victim to $10m 'sextortion' plot after intimate tape was leaked",
-      "Abstract": "It's claimed the wide receiver went through a 'month-long campaign of terror' at the hands of the woman, who accused Williams of assault and 'threatened to ruin his NFL career.'",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16382343/jameson-williams-nfl-sextortion-detroit-lions.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16382343/jameson-williams-nfl-sextortion-detroit-lions.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16382343/jameson-williams-nfl-sextortion-detroit-lions.html",
-      "PublishedDateTime": "2026-12-19T22:22:53Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXlLZ.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "UK's Prince William takes his Earthshot Prize to Australia in 2027",
-      "Abstract": "SYDNEY, Dec 20 (Reuters) - Britain's Prince William was joined by Australian celebrities to announce on Sunday that he would take the annual awards ceremony for his multimillion-dollar environmental prize to Sydney next year. The heir to the throne launched the Earthshot Prize in 2020, with the aim of taking big steps towards fixing environmental problems within a decade. \"I'm really excited to",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jWRZT",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jWRZT",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jWRZT",
-      "PublishedDateTime": "2026-12-19T23:03:44Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWn82.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Formula 1"
-      ],
-      "Sport": "Formula 1",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Arsenal Urged to Sign Long-Term Transfer Target From Newcastle Instead of Nusa",
-      "Abstract": "A Sky Sports journalist has told Arsenal to ditch their pursuit of Antonio Nusa and make a move for a proven Premier League star instead.",
-      "Url": "https://www.givemesport.com/forget-nusa-arsenal-told-to-sign-barnes-insead/",
-      "ArticleUrl": "https://www.givemesport.com/forget-nusa-arsenal-told-to-sign-barnes-insead/",
-      "ExternalUrl": "https://www.givemesport.com/forget-nusa-arsenal-told-to-sign-barnes-insead/",
-      "PublishedDateTime": "2026-12-19T20:15:13Z",
-      "Provider": {
-        "Name": "GiveMeSport",
-        "DisplayName": "GiveMeSport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXbNu.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
-      "Abstract": "The difference-maker between Liverpool and Spurs was inevitable - and somehow neither of the £190m worth of struggling strikers who started.",
-      "Url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
-      "ArticleUrl": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
-      "ExternalUrl": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
-      "PublishedDateTime": "2026-12-19T22:17:07Z",
-      "Provider": {
-        "Name": "Football365",
-        "DisplayName": "Football365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWq5b.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-Raphinha double helps 10-man Barca beat Sociedad and go 11 points clear",
-      "Abstract": "BARCELONA, Spain, Dec 19 (Reuters) - Barcelona forward Raphinha struck twice in a blistering early spell as the hosts shrugged off Gerard Martin's first-half dismissal to beat visitors Real Sociedad 3-0 on Saturday and stretch their lead atop LaLiga to 11 points. Joao Cancelo added a third with a powerful strike after halftime as Barca secured their 17th victory in 18 league matches to head into",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2jX9r6",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2jX9r6",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2jX9r6",
-      "PublishedDateTime": "2026-12-19T22:39:24Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jX1ZX.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Roger Federer in agony on court with Andy Murray as crowd erupt into boos",
-      "Abstract": "The Swiss tennis legend reunited with a great friend on an emotional occasion.",
-      "Url": "https://www.express.co.uk/sport/tennis/2275644/roger-federer-andy-murray-wawrinka-2275644",
-      "ArticleUrl": "https://www.express.co.uk/sport/tennis/2275644/roger-federer-andy-murray-wawrinka-2275644",
-      "ExternalUrl": "https://www.express.co.uk/sport/tennis/2275644/roger-federer-andy-murray-wawrinka-2275644",
-      "PublishedDateTime": "2026-12-19T22:59:00Z",
-      "Provider": {
-        "Name": "Daily Express",
-        "DisplayName": "Daily Express"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXjfe.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Super Bowl preview? NFL.com analyst backs Bills to beat the surging Bears",
-      "Abstract": "Caleb Williams presents an equally difficult challenge for Buffalo. The Chicago Bears and Buffalo Bills are preparing for a matchup that has the feel of a possible Super Bowl preview, with two of the NFL’s most dynamic quarterbacks set to share the spotlight. But while the contest appears close on paper, NFL.com senior staff editor Brooke Cersosimo is giving Buffalo the edge. Cersosimo picked the Bills to win Saturday night’s game at Highmark...",
-      "Url": "https://www.marca.com/en/nfl/super-bowl/2026/12/19/super-bowl-preview-nfl-com-analyst-backs-bills-to-beat-the-surging-bears.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/super-bowl/2026/12/19/super-bowl-preview-nfl-com-analyst-backs-bills-to-beat-the-surging-bears.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/super-bowl/2026/12/19/super-bowl-preview-nfl-com-analyst-backs-bills-to-beat-the-surging-bears.html",
-      "PublishedDateTime": "2026-12-19T22:42:06Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Shedeur Sanders faces J.J. McCarthy in a game that could change his NFL future forever",
-      "Abstract": "The young quarterback now appears to have control of his own destiny — including the possibility of landing a massive NFL contract.. Putting the numbers into perspective: Cleveland Browns quarterback Shedeur Sanders is only in the second year of the four-year, $4 million contract he signed before his rookie season. In other words, no matter what happens over the rest of this season — and even next year — he will remain one of the cheapest...",
-      "Url": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/19/shedeur-sanders-faces-j-j-mccarthy-in-game-that-could-change-his-nfl-future-forever.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/19/shedeur-sanders-faces-j-j-mccarthy-in-game-that-could-change-his-nfl-future-forever.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/cleveland-browns/2026/12/19/shedeur-sanders-faces-j-j-mccarthy-in-game-that-could-change-his-nfl-future-forever.html",
-      "PublishedDateTime": "2026-12-19T22:52:19Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "Abstract": "Tottenham wanted Cody Gakpo in the summer but the Netherlands international did not want them. It was the same story at Anfield, where Gakpo spurned Spurs’ advances once again. Liverpool continue to reap the benefits of the 27-year-old staying put, having had opportunities to join Spurs and Manchester City during the last transfer window, as his two goals delivered an important win for Andoni Iraola’s team and lifted them to third in the table....",
-      "Url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "PublishedDateTime": "2026-12-19T19:46:49Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWrln.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-      "Abstract": "Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull. The Tigers arrived in buoyant form but proved more of the paper variety than the big cat. Erling Haaland’s double came in minutes 42 and 77 but Sergej Jakirovic’s men carried scant belief they could get something from the game until a consolation handed them...",
-      "Url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-      "PublishedDateTime": "2026-12-19T17:07:16Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jW9Ol.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
       "TagEvaluationGroups": []
     }
   ]
