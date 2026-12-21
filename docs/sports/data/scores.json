@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-21T04:03:59.661Z",
+  "Updated": "2026-12-21T12:11:32.955Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -10,108 +10,30 @@
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "events": [
         {
-          "id": "401878739",
-          "name": "Ipswich Town at Brighton & Hove Albion",
-          "date": "2026-12-20T14:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
+          "id": "401879202",
+          "name": "Aston Villa at Chelsea",
+          "date": "2026-12-21T20:00Z",
+          "status": "Scheduled",
+          "detail": "Mon, December 21st at 3:00 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Brighton & Hove Albion",
-            "short": "Brighton",
-            "abbreviation": "BHA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-            "score": "4",
-            "winner": true
-          },
-          "away": {
-            "name": "Ipswich Town",
-            "short": "Ipswich",
-            "abbreviation": "IPS",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+            "name": "Chelsea",
+            "short": "Chelsea",
+            "abbreviation": "CHE",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
             "score": "0",
             "winner": false
           },
-          "venue": "American Express Stadium"
-        },
-        {
-          "id": "401879198",
-          "name": "Everton at Nottingham Forest",
-          "date": "2026-12-20T14:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Nottingham Forest",
-            "short": "Nottm Forest",
-            "abbreviation": "NFO",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-            "score": "2",
-            "winner": true
-          },
           "away": {
-            "name": "Everton",
-            "short": "Everton",
-            "abbreviation": "EVE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-            "score": "1",
+            "name": "Aston Villa",
+            "short": "Aston Villa",
+            "abbreviation": "AVL",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+            "score": "0",
             "winner": false
           },
-          "venue": "The City Ground"
-        },
-        {
-          "id": "401878738",
-          "name": "Crystal Palace at Sunderland",
-          "date": "2026-12-20T14:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Sunderland",
-            "short": "Sunderland",
-            "abbreviation": "SUN",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-            "score": "2",
-            "winner": false
-          },
-          "away": {
-            "name": "Crystal Palace",
-            "short": "C Palace",
-            "abbreviation": "CRY",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-            "score": "2",
-            "winner": false
-          },
-          "venue": "Stadium of Light"
-        },
-        {
-          "id": "401879204",
-          "name": "Manchester United at Arsenal",
-          "date": "2026-12-20T16:30Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Arsenal",
-            "short": "Arsenal",
-            "abbreviation": "ARS",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-            "score": "3",
-            "winner": true
-          },
-          "away": {
-            "name": "Manchester United",
-            "short": "Man Utd",
-            "abbreviation": "MAN",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-            "score": "2",
-            "winner": false
-          },
-          "venue": "Emirates Stadium"
+          "venue": "Stamford Bridge"
         }
       ]
     },
@@ -124,134 +46,30 @@
       "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "events": [
         {
-          "id": "401882759",
-          "name": "Málaga at Rayo Vallecano",
-          "date": "2026-12-20T13:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
+          "id": "401882765",
+          "name": "Real Betis at Athletic Club",
+          "date": "2026-12-21T20:00Z",
+          "status": "Scheduled",
+          "detail": "Mon, December 21st at 3:00 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Rayo Vallecano",
-            "short": "Rayo",
-            "abbreviation": "RAY",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-            "score": "3",
-            "winner": true
-          },
-          "away": {
-            "name": "Málaga",
-            "short": "Málaga",
-            "abbreviation": "MCF",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-            "score": "2",
-            "winner": false
-          },
-          "venue": "Estadio de Vallecas"
-        },
-        {
-          "id": "401882764",
-          "name": "Atlético Madrid at Celta Vigo",
-          "date": "2026-12-20T15:15Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Celta Vigo",
-            "short": "Celta Vigo",
-            "abbreviation": "CEL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+            "name": "Athletic Club",
+            "short": "Athletic",
+            "abbreviation": "ATH",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
             "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Atlético Madrid",
-            "short": "Atlético",
-            "abbreviation": "ATM",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-            "score": "2",
-            "winner": true
-          },
-          "venue": "Balaidos"
-        },
-        {
-          "id": "401882766",
-          "name": "Elche at Alavés",
-          "date": "2026-12-20T17:30Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Alavés",
-            "short": "Alavés",
-            "abbreviation": "ALA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-            "score": "2",
-            "winner": true
-          },
-          "away": {
-            "name": "Elche",
-            "short": "Elche",
-            "abbreviation": "ELC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+            "name": "Real Betis",
+            "short": "Betis",
+            "abbreviation": "BET",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
             "score": "0",
             "winner": false
           },
-          "venue": "Mendizorrotza"
-        },
-        {
-          "id": "401882761",
-          "name": "Levante at Getafe",
-          "date": "2026-12-20T17:30Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Getafe",
-            "short": "Getafe",
-            "abbreviation": "GET",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-            "score": "1",
-            "winner": true
-          },
-          "away": {
-            "name": "Levante",
-            "short": "Levante",
-            "abbreviation": "LEV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-            "score": "0",
-            "winner": false
-          },
-          "venue": "Estadio Coliseum"
-        },
-        {
-          "id": "401882763",
-          "name": "Real Madrid at Deportivo",
-          "date": "2026-12-20T20:00Z",
-          "status": "Full Time",
-          "detail": "FT",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Deportivo",
-            "short": "Deportivo",
-            "abbreviation": "DEP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "Real Madrid",
-            "short": "Real Madrid",
-            "abbreviation": "RMA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-            "score": "3",
-            "winner": true
-          },
-          "venue": "Riazor"
+          "venue": "San Mamés"
         }
       ]
     },
@@ -660,30 +478,108 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
       "events": [
         {
-          "id": "401873138",
-          "name": "Detroit Lions at Minnesota Vikings",
-          "date": "2026-12-21T01:20Z",
-          "status": "In Progress",
-          "detail": "2:12 - 4th Quarter",
-          "state": "in",
+          "id": "401873139",
+          "name": "New England Patriots at Kansas City Chiefs",
+          "date": "2026-12-22T01:15Z",
+          "status": "Scheduled",
+          "detail": "Mon, December 21st at 8:15 PM EST",
+          "state": "pre",
           "completed": false,
           "home": {
-            "name": "Minnesota Vikings",
-            "short": "Vikings",
-            "abbreviation": "MIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+            "name": "Kansas City Chiefs",
+            "short": "Chiefs",
+            "abbreviation": "KC",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "New England Patriots",
+            "short": "Patriots",
+            "abbreviation": "NE",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Arrowhead Stadium"
+        },
+        {
+          "id": "401873124",
+          "name": "San Francisco 49ers at Los Angeles Chargers",
+          "date": "2026-12-18T01:15Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Los Angeles Chargers",
+            "short": "Chargers",
+            "abbreviation": "LAC",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+            "score": "21",
+            "winner": false
+          },
+          "away": {
+            "name": "San Francisco 49ers",
+            "short": "49ers",
+            "abbreviation": "SF",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+            "score": "31",
+            "winner": true
+          },
+          "venue": "SoFi Stadium"
+        },
+        {
+          "id": "401873125",
+          "name": "Seattle Seahawks at Philadelphia Eagles",
+          "date": "2026-12-19T22:00Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Philadelphia Eagles",
+            "short": "Eagles",
+            "abbreviation": "PHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
             "score": "17",
             "winner": false
           },
           "away": {
-            "name": "Detroit Lions",
-            "short": "Lions",
-            "abbreviation": "DET",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-            "score": "27",
+            "name": "Seattle Seahawks",
+            "short": "Seahawks",
+            "abbreviation": "SEA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+            "score": "25",
+            "winner": true
+          },
+          "venue": "Lincoln Financial Field"
+        },
+        {
+          "id": "401873126",
+          "name": "Chicago Bears at Buffalo Bills",
+          "date": "2026-12-20T01:20Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Buffalo Bills",
+            "short": "Bills",
+            "abbreviation": "BUF",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+            "score": "34",
+            "winner": true
+          },
+          "away": {
+            "name": "Chicago Bears",
+            "short": "Bears",
+            "abbreviation": "CHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+            "score": "28",
             "winner": false
           },
-          "venue": "U.S. Bank Stadium"
+          "venue": "Highmark Stadium"
         },
         {
           "id": "401873133",
@@ -972,108 +868,30 @@
           "venue": "SoFi Stadium"
         },
         {
-          "id": "401873124",
-          "name": "San Francisco 49ers at Los Angeles Chargers",
-          "date": "2026-12-18T01:15Z",
+          "id": "401873138",
+          "name": "Detroit Lions at Minnesota Vikings",
+          "date": "2026-12-21T01:20Z",
           "status": "Final",
           "detail": "Final",
           "state": "post",
           "completed": true,
           "home": {
-            "name": "Los Angeles Chargers",
-            "short": "Chargers",
-            "abbreviation": "LAC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-            "score": "21",
+            "name": "Minnesota Vikings",
+            "short": "Vikings",
+            "abbreviation": "MIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+            "score": "24",
             "winner": false
           },
           "away": {
-            "name": "San Francisco 49ers",
-            "short": "49ers",
-            "abbreviation": "SF",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-            "score": "31",
+            "name": "Detroit Lions",
+            "short": "Lions",
+            "abbreviation": "DET",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+            "score": "27",
             "winner": true
           },
-          "venue": "SoFi Stadium"
-        },
-        {
-          "id": "401873125",
-          "name": "Seattle Seahawks at Philadelphia Eagles",
-          "date": "2026-12-19T22:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Philadelphia Eagles",
-            "short": "Eagles",
-            "abbreviation": "PHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-            "score": "17",
-            "winner": false
-          },
-          "away": {
-            "name": "Seattle Seahawks",
-            "short": "Seahawks",
-            "abbreviation": "SEA",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-            "score": "25",
-            "winner": true
-          },
-          "venue": "Lincoln Financial Field"
-        },
-        {
-          "id": "401873126",
-          "name": "Chicago Bears at Buffalo Bills",
-          "date": "2026-12-20T01:20Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Buffalo Bills",
-            "short": "Bills",
-            "abbreviation": "BUF",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-            "score": "34",
-            "winner": true
-          },
-          "away": {
-            "name": "Chicago Bears",
-            "short": "Bears",
-            "abbreviation": "CHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-            "score": "28",
-            "winner": false
-          },
-          "venue": "Highmark Stadium"
-        },
-        {
-          "id": "401873139",
-          "name": "New England Patriots at Kansas City Chiefs",
-          "date": "2026-12-22T01:15Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 21st at 8:15 PM EST",
-          "state": "pre",
-          "completed": false,
-          "home": {
-            "name": "Kansas City Chiefs",
-            "short": "Chiefs",
-            "abbreviation": "KC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "New England Patriots",
-            "short": "Patriots",
-            "abbreviation": "NE",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-            "score": "0",
-            "winner": false
-          },
-          "venue": "Arrowhead Stadium"
+          "venue": "U.S. Bank Stadium"
         }
       ]
     },
@@ -1323,16 +1141,16 @@
           "id": "401910158",
           "name": "Indiana Pacers at LA Clippers",
           "date": "2026-12-21T03:00Z",
-          "status": "In Progress",
-          "detail": "1:33 - 2nd Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "LA Clippers",
             "short": "Clippers",
             "abbreviation": "LAC",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-            "score": "62",
+            "score": "124",
             "winner": false
           },
           "away": {
@@ -1340,8 +1158,8 @@
             "short": "Pacers",
             "abbreviation": "IND",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-            "score": "63",
-            "winner": false
+            "score": "132",
+            "winner": true
           },
           "venue": "Intuit Dome"
         }
