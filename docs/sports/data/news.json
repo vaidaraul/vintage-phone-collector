@@ -1,431 +1,88 @@
 {
-  "Updated": "2026-12-22T17:24:19.670Z",
+  "Updated": "2026-12-22T22:17:44.910Z",
   "Value": [
     {
-      "Title": "Leeds Rhinos World Cup winner joins Wheelchair Super League rivals Hull FC",
-      "Abstract": "He spent two years with Leeds Rhinos but has now returned to his previous club",
-      "Url": "https://www.yorkshireeveningpost.co.uk/sport/rugby-league/leeds-rhinos/leeds-rhinos-world-cup-winner-joins-wheelchair-super-league-rivals-hull-fc-9523044",
-      "ArticleUrl": "https://www.yorkshireeveningpost.co.uk/sport/rugby-league/leeds-rhinos/leeds-rhinos-world-cup-winner-joins-wheelchair-super-league-rivals-hull-fc-9523044",
-      "ExternalUrl": "https://www.yorkshireeveningpost.co.uk/sport/rugby-league/leeds-rhinos/leeds-rhinos-world-cup-winner-joins-wheelchair-super-league-rivals-hull-fc-9523044",
-      "PublishedDateTime": "2026-12-22T17:08:21Z",
-      "Provider": {
-        "Name": "Yorkshire Evening Post",
-        "DisplayName": "Yorkshire Evening Post"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8Eft.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Cricket-Patel helps India beat Sri Lanka by five wickets in T20 opener",
-      "Abstract": "Dec 22 (Reuters) - India spinner Axar Patel claimed four wickets as the hosts eased to a five-wicket victory over Sri Lanka in the opening Twenty20 international in Rajkot on Tuesday, taking a 1-0 lead in the three-match series. Patel's figures of 4-26 helped restrict Sri Lanka to 168-8 before India chased down the target in 16.3 overs, overcoming a brief middle-order wobble to seal the win.",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2k98Mu",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2k98Mu",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2k98Mu",
-      "PublishedDateTime": "2026-12-22T17:17:45Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [],
-      "Categories": [
-        "Cricket"
-      ],
-      "Sport": "Cricket",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Top 10 fastest Prem players: Newcastle flier speeds away from Liverpool wingers",
-      "Abstract": "Liverpool have two representatives in the top four fastest players this season, but both trail a Newcastle winger...",
-      "Url": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
-      "ArticleUrl": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
-      "ExternalUrl": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
-      "PublishedDateTime": "2026-12-22T16:46:00Z",
-      "Provider": {
-        "Name": "Football365",
-        "DisplayName": "Football365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i852K.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Espanyol want to keep Roberto Fernandez amid Manchester United links",
-      "Abstract": "United are keen on Ollie Watkins, the Press Association understands.",
-      "Url": "https://content.api.pressassociation.io/v1/item/be965082-6ae4-4f52-9121-2757240f7de5",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/be965082-6ae4-4f52-9121-2757240f7de5",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/be965082-6ae4-4f52-9121-2757240f7de5",
-      "PublishedDateTime": "2026-12-22T17:06:22Z",
-      "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8TFo.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Soccer-Kerr returns to Chelsea after brief Gotham stint",
-      "Abstract": "NEW YORK, Dec 22 (Reuters) - Australian striker Sam Kerr will return to Women's Super League side Chelsea after a brief stint with New York's Gotham FC, the two teams said on Tuesday. Kerr, Gotham's all-time leading scorer, began her second stint with the National Women's Soccer League team in July and will rejoin Chelsea on a permanent transfer in January. \"Chelsea is my home - I made the best",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2k8LE1",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2k8LE1",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2k8LE1",
-      "PublishedDateTime": "2026-12-22T16:56:45Z",
-      "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8qes.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Spain's Supreme Court upholds ex-football chief's sexual assault conviction",
-      "Abstract": "Luis Rubiales stepped down from his position amid global outcry following the incident at the 2023 women's World Cup final medal ceremony. View on euronews",
-      "Url": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction?utm_source=microsoft&utm_campaign=feeds_sport&utm_medium=referral",
-      "ArticleUrl": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction?utm_source=microsoft&utm_campaign=feeds_sport&utm_medium=referral",
-      "ExternalUrl": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction?utm_source=microsoft&utm_campaign=feeds_sport&utm_medium=referral",
-      "PublishedDateTime": "2026-12-22T17:09:28Z",
-      "Provider": {
-        "Name": "Euronews (English)",
-        "DisplayName": "Euronews (English)"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8YPI.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Spain's Supreme Court upholds ex-football chief's sexual assault conviction",
-      "Abstract": "Luis Rubiales stepped down from his position amid global outcry following the incident at the 2023 women's World Cup final medal ceremony. View on euronews",
-      "Url": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction?utm_source=microsoft&utm_campaign=feeds_sport&utm_medium=referral",
-      "ArticleUrl": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction?utm_source=microsoft&utm_campaign=feeds_sport&utm_medium=referral",
-      "ExternalUrl": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction?utm_source=microsoft&utm_campaign=feeds_sport&utm_medium=referral",
-      "PublishedDateTime": "2026-12-22T17:09:28Z",
-      "Provider": {
-        "Name": "Euronews",
-        "DisplayName": "Euronews"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8YPI.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Espanyol want to keep Roberto Fernandez amid Manchester United links",
-      "Abstract": "United are keen on Ollie Watkins, the Press Association understands.",
-      "Url": "https://www.irishnews.com/sport/soccer/espanyol-want-to-keep-roberto-fernandez-amid-manchester-united-links-Y5DGHRNQVNLTXPQEOOA6F55HL4/",
-      "ArticleUrl": "https://www.irishnews.com/sport/soccer/espanyol-want-to-keep-roberto-fernandez-amid-manchester-united-links-Y5DGHRNQVNLTXPQEOOA6F55HL4/",
-      "ExternalUrl": "https://www.irishnews.com/sport/soccer/espanyol-want-to-keep-roberto-fernandez-amid-manchester-united-links-Y5DGHRNQVNLTXPQEOOA6F55HL4/",
-      "PublishedDateTime": "2026-12-22T17:06:22Z",
-      "Provider": {
-        "Name": "The Irish News",
-        "DisplayName": "The Irish News"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k96iu.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
-      "Abstract": "Warning: this review contains spoilers. Never seen a tough guy cry? Buy a ticket for Mr Irrelevant, a sports flick timed for Christmas that is bound to have hard hearts the world over kvelling over the meaning of football. The term Mr Irrelevant is the sardonic nickname for the player selected dead last in the NFL draft, an enduring bit of American sports blooperdom. The gag was that these college prospects had fat chance of making a team, so...",
-      "Url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
-      "ArticleUrl": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
-      "ExternalUrl": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
-      "PublishedDateTime": "2026-12-22T16:32:30Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8zsL.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Football legend Kevin Ball brings festive cheer to Sunderland hospital patients",
-      "Abstract": "Football legend brings festive cheer to Sunderland hospital patients",
-      "Url": "https://www.sunderlandecho.com/news/football-legend-brings-festive-cheer-to-hospital-patients-9521509",
-      "ArticleUrl": "https://www.sunderlandecho.com/news/football-legend-brings-festive-cheer-to-hospital-patients-9521509",
-      "ExternalUrl": "https://www.sunderlandecho.com/news/football-legend-brings-festive-cheer-to-hospital-patients-9521509",
-      "PublishedDateTime": "2026-12-22T16:45:14Z",
-      "Provider": {
-        "Name": "Sunderland Echo",
-        "DisplayName": "Sunderland Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8cTm.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Four Manchester United games moved including Arsenal clash as Reds handed fresh schedule",
-      "Abstract": "Manchester United's February fixture list has been confirmed after the Premier League released the latest changes",
-      "Url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/four-manchester-united-games-moved-35092963",
-      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/football-news/four-manchester-united-games-moved-35092963",
-      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/football-news/four-manchester-united-games-moved-35092963",
-      "PublishedDateTime": "2026-12-22T16:35:54Z",
-      "Provider": {
-        "Name": "Manchester Evening News",
-        "DisplayName": "Manchester Evening News"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jShiM.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Six members of Diego Maradona's medical team jailed after football legend's death",
-      "Abstract": "Diego Maradona, who was the captain of Argentina's 1986 World Cup-winning team, died at 60 in November 2020 following heart failure",
-      "Url": "https://www.mirror.co.uk/news/world-news/diego-maradona-death-medical-team-38004558",
-      "ArticleUrl": "https://www.mirror.co.uk/news/world-news/diego-maradona-death-medical-team-38004558",
-      "ExternalUrl": "https://www.mirror.co.uk/news/world-news/diego-maradona-death-medical-team-38004558",
-      "PublishedDateTime": "2026-12-22T16:06:16Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8Qy9.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "'There is a real opportunity': Former Irish League manager appointed to new NIFL role",
-      "Abstract": "Former Larne boss Tiernan Lynch has been appointed to lead the Northern Ireland Football League’s (NIFL) development of a new academy structure.",
-      "Url": "https://www.newsletter.co.uk/sport/football/northern-ireland/there-is-a-real-opportunity-former-irish-league-manager-appointed-to-new-nifl-role-9522965",
-      "ArticleUrl": "https://www.newsletter.co.uk/sport/football/northern-ireland/there-is-a-real-opportunity-former-irish-league-manager-appointed-to-new-nifl-role-9522965",
-      "ExternalUrl": "https://www.newsletter.co.uk/sport/football/northern-ireland/there-is-a-real-opportunity-former-irish-league-manager-appointed-to-new-nifl-role-9522965",
-      "PublishedDateTime": "2026-12-22T16:50:30Z",
-      "Provider": {
-        "Name": "News Letter",
-        "DisplayName": "News Letter"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8LBT.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Two Everton games moved after Premier League decision as Man City semi-final dates confirmed",
-      "Abstract": "Two Everton Premier League games have been moved for TV broadcast while the scheduling of their Carabao Cup semi-final clash with Manchester City has also been confirmed",
-      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/two-everton-games-moved-after-35091971",
-      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/two-everton-games-moved-after-35091971",
-      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/two-everton-games-moved-after-35091971",
-      "PublishedDateTime": "2026-12-22T16:20:35Z",
-      "Provider": {
-        "Name": "Liverpool Echo",
-        "DisplayName": "Liverpool Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8kjw.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Brighton fixture changes: Albion face new dates for Manchester United and Tottenham clashes",
-      "Abstract": "All the latest team and fixture news for Brighton and Hove Albion and across the Premier League",
-      "Url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-fixture-changes-albion-face-new-dates-for-manchester-united-and-tottenham-clashes-9522964",
-      "ArticleUrl": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-fixture-changes-albion-face-new-dates-for-manchester-united-and-tottenham-clashes-9522964",
-      "ExternalUrl": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-fixture-changes-albion-face-new-dates-for-manchester-united-and-tottenham-clashes-9522964",
-      "PublishedDateTime": "2026-12-22T16:46:02Z",
-      "Provider": {
-        "Name": "SussexWorld",
-        "DisplayName": "SussexWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8GI9.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Chelsea’s disappointing crossing: Two players connect with just 1 of 9 crosses",
-      "Abstract": "Chelsea were crossing the ball all night against Aston Villa but not connecting with their targets, as the stats show. Chelsea were terrible in attack against Aston Villa tonight.",
-      "Url": "https://www.yardbarker.com/soccer/articles/chelseas_disappointing_crossing_two_players_connect_with_just_1_of_9_crosses/s1_15956_44745393",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/chelseas_disappointing_crossing_two_players_connect_with_just_1_of_9_crosses/s1_15956_44745393",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/chelseas_disappointing_crossing_two_players_connect_with_just_1_of_9_crosses/s1_15956_44745393",
-      "PublishedDateTime": "2026-12-22T16:45:49Z",
-      "Provider": {
-        "Name": "Chelsea News",
-        "DisplayName": "Chelsea News"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8QRe.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Caitlin Clark sends a direct message of her move in the close future in Indiana",
-      "Abstract": "Clark's rookie contract will expire at the end of next season, her fourth in the WNBA. Since Nike unleashed the debut Nike Caitlin 1 in October 2026, the Indiana Fever superstar’s signature line has quickly turned into one of the most aggressive commercial bets in modern basketball. That push took center stage this Monday during ESPN’s Monday Night Football pregame broadcast ahead of the Kansas City Chiefs vs. New England Patriots showdown....",
-      "Url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/22/caitlin-clark-sends-direct-message-of-her-move-in-the-close-future-in-indiana.html",
-      "ArticleUrl": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/22/caitlin-clark-sends-direct-message-of-her-move-in-the-close-future-in-indiana.html",
-      "ExternalUrl": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/22/caitlin-clark-sends-direct-message-of-her-move-in-the-close-future-in-indiana.html",
-      "PublishedDateTime": "2026-12-22T16:42:59Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Tennis player banned for seven years in ‘largest sanction ever issued’",
-      "Abstract": "Tennis player banned for seven years in ‘largest anti-doping sanction ever issued’ - Akira Santillan admitted to using a prohibited substance as well as tampering with evidence, and waived his right to a hearing",
-      "Url": "https://www.independent.co.uk/sport/tennis/akira-santillan-doping-ban-clenbuterol-b3107199.html",
-      "ArticleUrl": "https://www.independent.co.uk/sport/tennis/akira-santillan-doping-ban-clenbuterol-b3107199.html",
-      "ExternalUrl": "https://www.independent.co.uk/sport/tennis/akira-santillan-doping-ban-clenbuterol-b3107199.html",
-      "PublishedDateTime": "2026-12-22T16:42:45Z",
+      "Title": "Crystal Palace target Everton defender in bid to beat relegation",
+      "Abstract": "Crystal Palace target Everton’s Michael Keane to boost relegation battle - The Toffees defender could bring immense experience to Palace’s bid to beat off relegation from the Premier League under Thomas Frank",
+      "Url": "https://www.independent.co.uk/sport/football/crystal-palace-michael-keane-everton-transfer-news-b3107338.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/crystal-palace-michael-keane-everton-transfer-news-b3107338.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/crystal-palace-michael-keane-everton-transfer-news-b3107338.html",
+      "PublishedDateTime": "2026-12-22T22:10:36Z",
       "Provider": {
         "Name": "The Independent",
         "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8kpa.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k9us5.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "LeBron James delivers an unmistakable message to Luka Doncic ahead of the Lakers’ Christmas clash with the 76ers",
+      "Abstract": "LeBron knows just how dangerous his former teammate can be, even admitting that when Luka is at his best, there's simply no stopping him.. LeBron James is heading back to Los Angeles, but this time, he'll be the visiting star. On Christmas Day, he'll lead the Philadelphia 76ers into Crypto.com Arena for a marquee showdown against the Los Angeles Lakers. Just days before his 42nd birthday, James will face the Lakers in Los Angeles for the first...",
+      "Url": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/22/lebron-james-delivers-an-unmistakable-message-to-luka-doncic-ahead-of-the-lakers-christmas-clash-with-the-76ers.html",
+      "ArticleUrl": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/22/lebron-james-delivers-an-unmistakable-message-to-luka-doncic-ahead-of-the-lakers-christmas-clash-with-the-76ers.html",
+      "ExternalUrl": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/22/lebron-james-delivers-an-unmistakable-message-to-luka-doncic-ahead-of-the-lakers-christmas-clash-with-the-76ers.html",
+      "PublishedDateTime": "2026-12-22T22:07:34Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "City fan groups beg Premier League to consider impact of severe sanctions on club staff livelihoods",
+      "Abstract": "Manchester City supporter groups have written to Premier League chief executive Richard Masters asking him to consider the livelihoods of club staff if sanctions are handed down over the coming months.",
+      "Url": "https://www.dailymail.com/sport/football/article-16389159/Think-fans-Manchester-City-supporter-groups-beg-Premier-League-consider-impact-severe-sanctions-paying-public-livelihoods-club-staff.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16389159/Think-fans-Manchester-City-supporter-groups-beg-Premier-League-consider-impact-severe-sanctions-paying-public-livelihoods-club-staff.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16389159/Think-fans-Manchester-City-supporter-groups-beg-Premier-League-consider-impact-severe-sanctions-paying-public-livelihoods-club-staff.html",
+      "PublishedDateTime": "2026-12-22T20:38:29Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k87Y0.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Jannik Sinner’s 2027 tennis schedule",
+      "Abstract": "Where will Jannik Sinner play in 2027?",
+      "Url": "https://www.tennis365.com/tennis-features/jannik-sinner-2027-schedule-tennis",
+      "ArticleUrl": "https://www.tennis365.com/tennis-features/jannik-sinner-2027-schedule-tennis",
+      "ExternalUrl": "https://www.tennis365.com/tennis-features/jannik-sinner-2027-schedule-tennis",
+      "PublishedDateTime": "2026-12-22T21:00:29Z",
+      "Provider": {
+        "Name": "Tennis365",
+        "DisplayName": "Tennis365"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA295c10.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -438,69 +95,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "‘60 Minutes’ with delayed ‘Inside CECOT’ report draws abysmal ratings",
-      "Abstract": "‘60 Minutes’ broadcast with delayed ‘Inside CECOT’ report pulls in abysmal ratings against NFL playoffs - Critics have said that CBS News and editor-in-chief Bari Weiss were looking to bury the controversially delayed report on a broadcast that was always going to pull low ratings",
-      "Url": "https://www.independent.co.uk/news/world/americas/us-politics/60-minutes-ratings-inside-cecot-b2905705.html",
-      "ArticleUrl": "https://www.independent.co.uk/news/world/americas/us-politics/60-minutes-ratings-inside-cecot-b2905705.html",
-      "ExternalUrl": "https://www.independent.co.uk/news/world/americas/us-politics/60-minutes-ratings-inside-cecot-b2905705.html",
-      "PublishedDateTime": "2026-01-22T15:28:37Z",
+      "Title": "LeBron James Makes Huge Decision After Nike Terminate Kevin Durant’s Lifetime Contract",
+      "Abstract": "LeBron James has reportedly decided to stay with Nike and dissolve his partnership with Futures League following Kevin Durant's shock split.",
+      "Url": "https://www.givemesport.com/lebron-james-decision-relationship-nike-terminate-kevin-durant-contract/",
+      "ArticleUrl": "https://www.givemesport.com/lebron-james-decision-relationship-nike-terminate-kevin-durant-contract/",
+      "ExternalUrl": "https://www.givemesport.com/lebron-james-decision-relationship-nike-terminate-kevin-durant-contract/",
+      "PublishedDateTime": "2026-12-22T18:52:00Z",
       "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1UKjk5.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "23-year-old wide player waiting for Liverpool move with La Liga future increasingly uncertain",
-      "Abstract": "Liverpool have reportedly emerged as the preferred destination for Barcelona defender Alejandro Balde, with the Spanish international prepared to consider a January departure if the Premier League side can reach an agreement with the Catalan giants.",
-      "Url": "https://www.yardbarker.com/soccer/articles/23_year_old_wide_player_waiting_for_liverpool_move_with_la_liga_future_increasingly_uncertain/s1_15953_44748158",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/23_year_old_wide_player_waiting_for_liverpool_move_with_la_liga_future_increasingly_uncertain/s1_15953_44748158",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/23_year_old_wide_player_waiting_for_liverpool_move_with_la_liga_future_increasingly_uncertain/s1_15953_44748158",
-      "PublishedDateTime": "2026-12-22T16:13:18Z",
-      "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k86YT.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Knicks star Josh Hart sounds trade alarm amid NBA Champions' worrying form",
-      "Abstract": "The reigning NBA champions fell to their 14th defeat of the regular season on Monday night following a brutal 107-100 loss against the Cleveland Cavaliers.",
-      "Url": "https://www.dailymail.com/sport/nba/article-16388335/josh-hart-knicks-trade-rumors.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nba/article-16388335/josh-hart-knicks-trade-rumors.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nba/article-16388335/josh-hart-knicks-trade-rumors.html",
-      "PublishedDateTime": "2026-12-22T15:04:50Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8NJq.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k9utO.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -513,44 +120,348 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "David Cameron spotted with masked Mexican wrestlers after watching match",
-      "Abstract": "A source close to the UK's Prime Minister from 2010 to 2016 joked that he went to the La Catedral de la Lucha Libre venue expecting 'Nine Lessons and Carols'.",
-      "Url": "https://www.mirror.co.uk/news/politics/david-cameron-mexican-wrestling-pictures-38004147",
-      "ArticleUrl": "https://www.mirror.co.uk/news/politics/david-cameron-mexican-wrestling-pictures-38004147",
-      "ExternalUrl": "https://www.mirror.co.uk/news/politics/david-cameron-mexican-wrestling-pictures-38004147",
-      "PublishedDateTime": "2026-12-22T15:31:50Z",
+      "Title": "Nike mulls cutting ties with LeBron James, Bloomberg News reports",
+      "Abstract": "Dec 22 (Reuters) - Nike has considered cutting ties with NBA star LeBron James over his investment in the rival Futures Basketball League, Bloomberg News reported on Tuesday, citing people familiar with the matter. The sportswear giant held talks over the past two weeks about dropping the athlete as a lifetime endorser if he keeps his investment in the rival league, according to the report. The",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2k9BBv",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2k9BBv",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2k9BBv",
+      "PublishedDateTime": "2026-12-22T21:47:59Z",
       "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8uxu.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k9usH.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "La Liga"
+        "NBA"
       ],
-      "Sport": "La Liga",
+      "Sport": "NBA",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "'Shameful' Patrick Mahomes enrages NFL fans with his immediate reaction to brutal hit in Chiefs loss",
-      "Abstract": "The three-time Super Bowl winner was desperately trying to spark the Chiefs offense into life as the clock ticked down on Monday Night Football with the Patriots leading 23-20.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16388269/patrick-mahomes-chiefs-patriots-nfl-reaction.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16388269/patrick-mahomes-chiefs-patriots-nfl-reaction.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16388269/patrick-mahomes-chiefs-patriots-nfl-reaction.html",
-      "PublishedDateTime": "2026-12-22T14:27:45Z",
+      "Title": "Man City reportedly agree new long-term Nico O'Reilly deal amid Chelsea interest and looming Premier League appeal verdict",
+      "Abstract": "Manchester City have reportedly agreed a new long-term contract with Nico O'Reilly, rewarding the England left-back with a higher salary despite interest from Chelsea. The academy graduate is set to commit his future to the Etihad Stadium even as Enzo Maresca's side await the verdict on their appeal against being found guilty of breaching 114 Premier League financial rules.",
+      "Url": "https://www.goal.com/en-gb/news/man-city-reportedly-agree-new-long-term-nico-oreilly-deal-chelsea-interest-looming-premier-league-appeal-verdict/blt6c3c8fa362d526f8?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ArticleUrl": "https://www.goal.com/en-gb/news/man-city-reportedly-agree-new-long-term-nico-oreilly-deal-chelsea-interest-looming-premier-league-appeal-verdict/blt6c3c8fa362d526f8?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "ExternalUrl": "https://www.goal.com/en-gb/news/man-city-reportedly-agree-new-long-term-nico-oreilly-deal-chelsea-interest-looming-premier-league-appeal-verdict/blt6c3c8fa362d526f8?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
+      "PublishedDateTime": "2026-12-22T21:42:10Z",
+      "Provider": {
+        "Name": "GOAL",
+        "DisplayName": "GOAL"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k9O8d.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "F1 Crowds Hit a Record 7.2 Million as Silverstone Draws the Biggest Grand Prix Crowd in History",
+      "Abstract": "If you couldn’t get a ticket for a Grand Prix this year, you weren’t alone. Formula 1 has confirmed that every one of its 23 races in 2026 sold out, and a record 7.2 million spectators passed through the gates across the season. The biggest crowd of all was at Silverstone, where 564,000 fans made…",
+      "Url": "https://motoringchronicle.com/f1-record-attendance-2026-silverstone-british-grand-prix/",
+      "ArticleUrl": "https://motoringchronicle.com/f1-record-attendance-2026-silverstone-british-grand-prix/",
+      "ExternalUrl": "https://motoringchronicle.com/f1-record-attendance-2026-silverstone-british-grand-prix/",
+      "PublishedDateTime": "2026-12-22T21:45:26Z",
+      "Provider": {
+        "Name": "Motoring Chronicle",
+        "DisplayName": "Motoring Chronicle"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k92xe.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "“Anything for Attention”: Jason Kelce faces backlash over latest move at Chiefs game",
+      "Abstract": "Even in retirement, Jason Kelce knows how to steal the spotlight. Jason Kelce is no longer playing in the NFL, but his presence around the league continues to draw attention. The former Philadelphia Eagles center has become a familiar face on ESPN’s Monday Night Countdown, while his appearances alongside his brother Travis remain a talking point among fans. That attention has not always been positive. Some viewers believe Jason is increasingly...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/22/anything-for-attention-jason-kelce-faces-backlash-over-latest-move-at-chiefs-game.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/22/anything-for-attention-jason-kelce-faces-backlash-over-latest-move-at-chiefs-game.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/22/anything-for-attention-jason-kelce-faces-backlash-over-latest-move-at-chiefs-game.html",
+      "PublishedDateTime": "2026-12-22T21:31:17Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Anthony Barry emerges as frontrunner for Ipswich Town job",
+      "Abstract": "England assistant Anthony Barry emerges as frontrunner for Ipswich Town job - Ipswich have made contact with the Football Association as negotiations move closer to securing the 40-year-old for his first senior managerial role",
+      "Url": "https://www.independent.co.uk/sport/football/anthony-barry-ipswich-head-coach-england-b3107335.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/anthony-barry-ipswich-head-coach-england-b3107335.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/anthony-barry-ipswich-head-coach-england-b3107335.html",
+      "PublishedDateTime": "2026-12-22T21:32:24Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k37az.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "Abstract": "Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Premier League season. Talks are understood to be ongoing between Ipswich, Barry and the Football Association to rubber-stamp the 40-year-old’s first senior managerial role. Should all parties reach agreement Barry will replace Gary O’Neil, who was sacked on Sunday after a...",
+      "Url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "PublishedDateTime": "2026-12-22T20:58:10Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8XPx.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Romano: Man Utd Make Call To Sign Cristiano Ronaldo’s Teammate In January",
+      "Abstract": "Manchester United are eyeing up a move for a defender who has been playing in the Saudi Pro League for the last two-and-a-half years",
+      "Url": "https://www.givemesport.com/romano-man-utd-ronaldo-transfer/",
+      "ArticleUrl": "https://www.givemesport.com/romano-man-utd-ronaldo-transfer/",
+      "ExternalUrl": "https://www.givemesport.com/romano-man-utd-ronaldo-transfer/",
+      "PublishedDateTime": "2026-12-22T18:15:14Z",
+      "Provider": {
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k4X9B.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Maradona’s doctor sentenced to 10 years in prison over football legend’s death",
+      "Abstract": "Diego Maradona’s personal doctor, neurosurgeon Leopoldo Luque, has been sentenced to 10 years in prison after an Argentine court found six members of the football legend’s medical team criminally responsible for his death in 2020. A three-judge panel in San Isidro, on the outskirts of Buenos Aires, delivered its unanimous verdict on Tuesday (22 December) after an eight-month trial that heard from more than 70 witnesses. Luque, psychiatrist...",
+      "Url": "https://www.thepinknews.com/2026/12/22/maradona-doctor-sentence-2026/",
+      "ArticleUrl": "https://www.thepinknews.com/2026/12/22/maradona-doctor-sentence-2026/",
+      "ExternalUrl": "https://www.thepinknews.com/2026/12/22/maradona-doctor-sentence-2026/",
+      "PublishedDateTime": "2026-12-22T20:41:07Z",
+      "Provider": {
+        "Name": "PinkNews",
+        "DisplayName": "PinkNews"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k9uiG.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "‘An enigma’ – Former world No 1 baffled by mysterious absence of WTA star who beat Serena Williams and Coco Gauff",
+      "Abstract": "\"I don't know what's going on.\"",
+      "Url": "https://www.tennis365.com/tennis-news/enigma-no-1-baffled-mysterious-absence-wta-star-beat-serena-williams-coco-gauff",
+      "ArticleUrl": "https://www.tennis365.com/tennis-news/enigma-no-1-baffled-mysterious-absence-wta-star-beat-serena-williams-coco-gauff",
+      "ExternalUrl": "https://www.tennis365.com/tennis-news/enigma-no-1-baffled-mysterious-absence-wta-star-beat-serena-williams-coco-gauff",
+      "PublishedDateTime": "2026-12-22T20:00:00Z",
+      "Provider": {
+        "Name": "Tennis365",
+        "DisplayName": "Tennis365"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k98cv.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Travis Kelce debuts custom map-inspired Air Jordan 11 cleats tracing his football journey",
+      "Abstract": "The Kansas City Chiefs star wore a new pair of Jordans featuring places connected to his NFL career. Travis Kelce stepped onto the field at Arrowhead Stadium on Monday night wearing a new pair of Air Jordan 11 cleats. While the Kansas City Chiefs tight end has worn several exclusive versions of Michael Jordan's iconic sneakers over the years, his latest pair features a particularly interesting detail: a map with the names of places connected to...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/22/travis-kelce-debuts-custom-map-inspired-air-jordan-11-cleats-tracing-his-football-journey.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/22/travis-kelce-debuts-custom-map-inspired-air-jordan-11-cleats-tracing-his-football-journey.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/22/travis-kelce-debuts-custom-map-inspired-air-jordan-11-cleats-tracing-his-football-journey.html",
+      "PublishedDateTime": "2026-12-22T21:03:02Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Miles better? The running data that could help Premier League teams go the distance",
+      "Abstract": "There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are the go-to metric for accusing a club or player of not giving their all. If a side have lost badly and have poor physical data, a pundit will highlight this in their post-match analysis....",
+      "Url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "PublishedDateTime": "2026-12-22T19:00:11Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8Pxs.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Aaron Rodgers absence forces the Pittsburgh Steelers to turn to a national champion who never got his chance behind him",
+      "Abstract": "Since letting Rodgers go, the Steelers have had the worst offense, averaging only 12 points per game. It has been four games for the Pittsburgh Steelers without Aaron Rodgers, and while their 2-1-1 record during that stretch looks respectable enough to keep them right in the AFC playoff picture, the offense has quietly become the worst unit in football. Over those last four weeks, the Mason Rudolph-led offense has managed just 48 total points...",
+      "Url": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/22/aaron-rodgers-absence-forces-the-pittsburgh-steelers-to-turn-to-national-champion-who-never-got-his-chance-behind-him.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/22/aaron-rodgers-absence-forces-the-pittsburgh-steelers-to-turn-to-national-champion-who-never-got-his-chance-behind-him.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/22/aaron-rodgers-absence-forces-the-pittsburgh-steelers-to-turn-to-national-champion-who-never-got-his-chance-behind-him.html",
+      "PublishedDateTime": "2026-12-22T20:34:59Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "Abstract": "Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side. It was revealed on Monday that Chelsea were interested in bringing back the Australia striker, for whom she scored a club record-equalling 116 goals in all competitions during her six-and-a-half-year spell between 2020 and the summer of 2026. After just six months in the US, during which she helped Gotham...",
+      "Url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "PublishedDateTime": "2026-12-22T16:32:04Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8ncT.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Aberdeen's 16-year-old sensation Andrew Fasanya excited by future after committing to Pittodrie deal",
+      "Abstract": "Andrew Fasanya has signed his first professional contract with Aberdeen and branded life at Pittodrie as 'the perfect pathway' to regular first-team football.",
+      "Url": "https://www.dailymail.com/sport/football/article-16389261/Aberdeens-16-year-old-sensation-Andrew-Fasanya-excited-future-committing-new-Pittodrie-deal.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16389261/Aberdeens-16-year-old-sensation-Andrew-Fasanya-excited-future-committing-new-Pittodrie-deal.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16389261/Aberdeens-16-year-old-sensation-Andrew-Fasanya-excited-future-committing-new-Pittodrie-deal.html",
+      "PublishedDateTime": "2026-12-22T19:18:34Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8rpR.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8D1H.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "NFL steps in after Ravens star indicted by grand jury over alleged domestic violence incident",
+      "Abstract": "Bateman, who has played for the Ravens 13 times this year and was last on the field on Sunday, was indicted on criminal property damage, reckless conduct, battery and family violence.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16389045/nfl-rashod-bateman-domestic-violence-indictment.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16389045/nfl-rashod-bateman-domestic-violence-indictment.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16389045/nfl-rashod-bateman-domestic-violence-indictment.html",
+      "PublishedDateTime": "2026-12-22T17:47:30Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8Adf.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
