@@ -1,45 +1,20 @@
 {
-  "Updated": "2026-12-24T09:52:38.839Z",
+  "Updated": "2026-12-24T17:02:53.160Z",
   "Value": [
     {
-      "Title": "Régis Le Bris issues Sunderland team news update ahead of Everton clash and confirms Brian Brobbey blow",
-      "Abstract": "Sunderland are back in Premier League action when they face Everton on Boxing Day",
-      "Url": "https://www.shieldsgazette.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9525936",
-      "ArticleUrl": "https://www.shieldsgazette.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9525936",
-      "ExternalUrl": "https://www.shieldsgazette.com/sport/football/sunderland-afc/sunderland-team-news-regis-le-bris-everton-9525936",
-      "PublishedDateTime": "2026-12-24T09:35:46Z",
+      "Title": "Ten years of SEASON: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "Abstract": "“I ran my idea by a few people and they were like: ‘Fashion and football!?’ But, it just made so much sense to me,” says the founder and editor-in-chief of SEASON zine, Felicia Pennant. Conceived a decade ago by the diehard Chelsea fan Pennant – a creatively unfulfilled fashion industry intern at the time – the high-end, experimental and boundary-pushing zine this year reached its 10th anniversary. In that time 11 carefully crafted issues of the...",
+      "Url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "PublishedDateTime": "2026-12-22T12:25:34Z",
       "Provider": {
-        "Name": "Shields Gazette",
-        "DisplayName": "Shields Gazette"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2h0YJm.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Boxing"
-      ],
-      "Sport": "Boxing",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Hospital and hospice visits put football into perspective for Chesterfield players",
-      "Abstract": "‘It’s an eye opener to see what people are going through’",
-      "Url": "https://www.derbyshiretimes.co.uk/news/christmas-visits-put-football-into-perspective-for-footballers-9525048",
-      "ArticleUrl": "https://www.derbyshiretimes.co.uk/news/christmas-visits-put-football-into-perspective-for-footballers-9525048",
-      "ExternalUrl": "https://www.derbyshiretimes.co.uk/news/christmas-visits-put-football-into-perspective-for-footballers-9525048",
-      "PublishedDateTime": "2026-12-24T09:42:37Z",
-      "Provider": {
-        "Name": "Derbyshire Times",
-        "DisplayName": "Derbyshire Times"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kgcqf.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k7Gzl.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -52,44 +27,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Cricket-Australia's injury woes continue as Renshaw ruled out of Boxing Day test",
-      "Abstract": "By Aadi Nair Dec 24 (Reuters) - Australia opener Matt Renshaw will miss the Boxing Day test against New Zealand in Melbourne due to a hamstring injury and will be replaced by Jake Weatherald, Cricket Australia (CA) said on Thursday. Renshaw struggled with a hamstring issue in the field on day four of Australia's defeat by New Zealand in the second test, but returned to bat on day five. The 30-",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2kghqO",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kghqO",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kghqO",
-      "PublishedDateTime": "2026-12-24T09:39:22Z",
+      "Title": "Shaquille O'Neal called out by his own son for DMing girls nearly half his age on social media",
+      "Abstract": "The 7ft 1 four-time NBA champion is believed to be single. He was married from 2002 to 2011 to wife Shaunie Henderson and they had four children together, including 26-year-old Shareef.",
+      "Url": "https://www.dailymail.com/sport/nba/article-16392011/shaquille-oneal-shareef-oneal-social-media.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nba/article-16392011/shaquille-oneal-shareef-oneal-social-media.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nba/article-16392011/shaquille-oneal-shareef-oneal-social-media.html",
+      "PublishedDateTime": "2026-12-24T16:04:00Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kgeMX.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Cricket"
-      ],
-      "Sport": "Cricket",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "\"I'm obsessed\": Stephen Curry reveals personal goal as he chases historic NBA season",
-      "Abstract": "Stephen Curry is running the most efficient shooting season of his NBA career in his 18th year, with Steve Kerr calling him “a national treasure” as Golden State tries to climb out of the play-in bracket.",
-      "Url": "https://lentedesportiva.com/im-obsessed-stephen-curry-reveals-personal-goal-as-he-chases-historic-nba-season/?utm_source=msn&utm_medium=syndication",
-      "ArticleUrl": "https://lentedesportiva.com/im-obsessed-stephen-curry-reveals-personal-goal-as-he-chases-historic-nba-season/?utm_source=msn&utm_medium=syndication",
-      "ExternalUrl": "https://lentedesportiva.com/im-obsessed-stephen-curry-reveals-personal-goal-as-he-chases-historic-nba-season/?utm_source=msn&utm_medium=syndication",
-      "PublishedDateTime": "2026-12-24T09:30:00Z",
-      "Provider": {
-        "Name": "Lente Desportiva",
-        "DisplayName": "Lente Desportiva"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kfGdt.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kgVnz.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -102,19 +52,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Soccer-Capital gains beckon for Arsenal in Premier League's festive fixture pile-up",
-      "Abstract": "By Martyn Herman LONDON, Dec 24 (Reuters) - While many Premier League clubs will be racking up the miles over the busy Christmas period, Premier League leaders Arsenal will enjoy home comforts with their four games in 10 days not even requiring them to set foot outside London. The fixture computer has certainly been kind to Mikel Arteta's side, who go into the festive period with a comfortable",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2kfSdc",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kfSdc",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kfSdc",
-      "PublishedDateTime": "2026-12-24T09:05:41Z",
+      "Title": "Chelsea given positive update as key player reaches significant goal",
+      "Abstract": "Chelsea given positive update as key player reaches significant goal -",
+      "Url": "https://www.independent.co.uk/bulletin/sport/chelsea-cole-palmer-injury-update-b2890172.html",
+      "ArticleUrl": "https://www.independent.co.uk/bulletin/sport/chelsea-cole-palmer-injury-update-b2890172.html",
+      "ExternalUrl": "https://www.independent.co.uk/bulletin/sport/chelsea-cole-palmer-injury-update-b2890172.html",
+      "PublishedDateTime": "2025-12-24T15:24:29Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kgh8s.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SFgz6.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -127,44 +77,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Cricket-South Africa seamer Ngidi ruled out of test series against England",
-      "Abstract": "Dec 24 (Reuters) - South Africa will be without seamer Lungi Ngidi for the remainder of the test series against England after he was declared not match-ready, Cricket South Africa confirmed on Thursday. • Ngidi missed the 218-run first test defeat at the Wanderers with a viral infection • He has since recovered but, having lost preparation time for the series, will not be considered for the",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2kgm3F",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kgm3F",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kgm3F",
-      "PublishedDateTime": "2026-12-24T09:04:35Z",
+      "Title": "Anti-immigration protesters mistake police football drill for coaches full of migrants",
+      "Abstract": "",
+      "Url": "https://metro.co.uk/2026/12/24/anti-immigration-protestors-mistake-police-football-drill-coaches-full-migrants-29862911/?ITO=msn",
+      "ArticleUrl": "https://metro.co.uk/2026/12/24/anti-immigration-protestors-mistake-police-football-drill-coaches-full-migrants-29862911/?ITO=msn",
+      "ExternalUrl": "https://metro.co.uk/2026/12/24/anti-immigration-protestors-mistake-police-football-drill-coaches-full-migrants-29862911/?ITO=msn",
+      "PublishedDateTime": "2026-12-24T16:25:39Z",
       "Provider": {
-        "Name": "Reuters",
-        "DisplayName": "Reuters"
+        "Name": "Metro",
+        "DisplayName": "Metro"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kfpCP.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Cricket"
-      ],
-      "Sport": "Cricket",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Former Huddersfield Town defender leaves Crawley Town",
-      "Abstract": "Omari Mrisho has left Crawley Town Football Club.",
-      "Url": "https://www.sussexexpress.co.uk/sport/football/former-huddersfield-town-defender-leaves-crawley-town-9525790",
-      "ArticleUrl": "https://www.sussexexpress.co.uk/sport/football/former-huddersfield-town-defender-leaves-crawley-town-9525790",
-      "ExternalUrl": "https://www.sussexexpress.co.uk/sport/football/former-huddersfield-town-defender-leaves-crawley-town-9525790",
-      "PublishedDateTime": "2026-12-24T09:17:38Z",
-      "Provider": {
-        "Name": "SussexWorld",
-        "DisplayName": "SussexWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kffA0.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khK2G.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -177,19 +102,44 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "The insane XI of players to have been bottom of the Premier League at Christmas",
-      "Abstract": "Featuring two current Man Utd players and two former ones.",
-      "Url": "https://www.planetfootball.com/premier-league/best-xi-players-bottom-premier-league-christmas",
-      "ArticleUrl": "https://www.planetfootball.com/premier-league/best-xi-players-bottom-premier-league-christmas",
-      "ExternalUrl": "https://www.planetfootball.com/premier-league/best-xi-players-bottom-premier-league-christmas",
-      "PublishedDateTime": "2026-12-24T08:23:32Z",
+      "Title": "Reigning champions Ivory Coast seal narrow opening win over Mozambique",
+      "Abstract": "Ivory Coast v Mozambique live: Afcon 2025 result as reigning champions off to winning start - Ivory Coast 1-0 Mozambique: Man United’s Amad Diallo scores early in the second half to give the reigning champion Elephants all three points",
+      "Url": "https://www.independent.co.uk/sport/football/ivory-coast-mozambique-afcon-2025-live-updates-b2890079.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/ivory-coast-mozambique-afcon-2025-live-updates-b2890079.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/ivory-coast-mozambique-afcon-2025-live-updates-b2890079.html",
+      "PublishedDateTime": "2025-12-24T19:35:40Z",
       "Provider": {
-        "Name": "Planet Football",
-        "DisplayName": "Planet Football"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kfLbb.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SYyuv.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Champions League"
+      ],
+      "Sport": "Champions League",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "How can Manchester United still qualify for the Champions League if they are relegated?",
+      "Abstract": "The prospect of the Red Devils playing second-tier soccer next season has raised a rather unusual question about UEFA’s qualification rules.",
+      "Url": "https://en.as.com/soccer/how-can-manchester-united-still-qualify-for-the-champions-league-if-they-are-relegated-f202612-n/",
+      "ArticleUrl": "https://en.as.com/soccer/how-can-manchester-united-still-qualify-for-the-champions-league-if-they-are-relegated-f202612-n/",
+      "ExternalUrl": "https://en.as.com/soccer/how-can-manchester-united-still-qualify-for-the-champions-league-if-they-are-relegated-f202612-n/",
+      "PublishedDateTime": "2026-12-24T16:17:30Z",
+      "Provider": {
+        "Name": "AS UK (English)",
+        "DisplayName": "AS UK (English)"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kheqj.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -202,19 +152,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Jude Bellingham breaks down in tears as Real Madrid superstar receives emotional homecoming honour in England",
-      "Abstract": "Jude Bellingham was unable to hide his emotions as he returned to the West Midlands to receive a prestigious civic honour. The Real Madrid and England superstar was visibly moved during a homecoming ceremony that celebrated his meteoric rise from local talent to global football icon.",
-      "Url": "https://www.goal.com/en-gb/news/jude-bellingham-real-madrid-freedom-of-dudley/blte20417770d9a22bb?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/jude-bellingham-real-madrid-freedom-of-dudley/blte20417770d9a22bb?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/jude-bellingham-real-madrid-freedom-of-dudley/blte20417770d9a22bb?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-12-24T09:00:48Z",
+      "Title": "Amorim baffles his players but new-look Man Utd hold on for gutsy win",
+      "Abstract": "Ruben Amorim baffles his players but new-look Man United hold on for gutsy win - Manchester United 1-0 Newcastle: Casemiro was not only one to be surprised by Amorim’s substitutions but Patrick Dorgu was the hero with his match-winning volley",
+      "Url": "https://www.independent.co.uk/sport/football/man-utd-newcastle-premier-league-result-dorgu-goal-b2890819.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/man-utd-newcastle-premier-league-result-dorgu-goal-b2890819.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/man-utd-newcastle-premier-league-result-dorgu-goal-b2890819.html",
+      "PublishedDateTime": "2025-12-26T23:21:38Z",
       "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kgh5u.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1T5wr7.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -227,19 +177,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Pele's historic US club New York Cosmos cease operations for 2027 amid financial crisis and six weeks of unpaid wages",
-      "Abstract": "The New York Cosmos, the iconic American club where Pele played between 1975 and 1977, have ceased operations for the 2027 season amid a severe financial crisis. Following reports that players went six weeks without pay, the United Soccer League confirmed on Wednesday that the franchise will not compete in League One next term.",
-      "Url": "https://www.goal.com/en-gb/news/new-york-cosmos-cease-operations-2027-financial-crisis-unpaid-wages/blt18de56bf9d2b6079?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ArticleUrl": "https://www.goal.com/en-gb/news/new-york-cosmos-cease-operations-2027-financial-crisis-unpaid-wages/blt18de56bf9d2b6079?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "ExternalUrl": "https://www.goal.com/en-gb/news/new-york-cosmos-cease-operations-2027-financial-crisis-unpaid-wages/blt18de56bf9d2b6079?utm_medium=feed&utm_id=kp0y2tvoffhdawxg&utm_source_platform=msn&utm_source=msn_en",
-      "PublishedDateTime": "2026-12-24T09:00:15Z",
+      "Title": "Mount injury update as Amorim offers explanation for half-time change",
+      "Abstract": "Mason Mount injury update as Ruben Amorim offers explanation for half-time change - Manchester United will already be without Bruno Fernandes, Bryan Mbeumo and Amad Diallo when they host Wolves on Tuesday",
+      "Url": "https://www.independent.co.uk/sport/football/mason-mount-injury-update-man-utd-premier-league-b2890827.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/football/mason-mount-injury-update-man-utd-premier-league-b2890827.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/football/mason-mount-injury-update-man-utd-premier-league-b2890827.html",
+      "PublishedDateTime": "2025-12-26T23:03:10Z",
       "Provider": {
-        "Name": "GOAL",
-        "DisplayName": "GOAL"
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kg76b.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1T5SQd.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -252,144 +202,69 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Premier League Key Match Incident panel delivers verdict on controversial goal in Sunderland v Nottingham Forest",
-      "Abstract": "Sunderland were recently held to a 2-2 draw by Nottingham Forest in the Premier League",
-      "Url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883",
-      "ArticleUrl": "https://www.sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883",
-      "ExternalUrl": "https://www.sunderlandecho.com/sport/football/sunderland-afc/premier-league-var-nottingham-forest-sunderland-9525883",
-      "PublishedDateTime": "2026-12-24T08:54:45Z",
-      "Provider": {
-        "Name": "Sunderland Echo",
-        "DisplayName": "Sunderland Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jwY7k.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Leading expert warns tennis injury crisis could worsen after Alcaraz, Sinner, Raducanu led 2026 absentees",
-      "Abstract": "Exclusive - Leading injury expert Stephen Smith speaks to Tennis365 about the injury-plagued 2026 season.",
-      "Url": "https://www.tennis365.com/tennis-features/leading-expert-warns-tennis-injury-crisis-worse-interview-alcaraz-sinner-raducanu",
-      "ArticleUrl": "https://www.tennis365.com/tennis-features/leading-expert-warns-tennis-injury-crisis-worse-interview-alcaraz-sinner-raducanu",
-      "ExternalUrl": "https://www.tennis365.com/tennis-features/leading-expert-warns-tennis-injury-crisis-worse-interview-alcaraz-sinner-raducanu",
-      "PublishedDateTime": "2026-12-24T08:00:21Z",
-      "Provider": {
-        "Name": "Tennis365",
-        "DisplayName": "Tennis365"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA29sLPM.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Bognor Regis Town celebrates new sponsorship deal with Full Open Music",
-      "Abstract": "Bognor Regis Town bosses say an exciting new partnership that will benefit the football club and the local community is music to their ears.",
-      "Url": "https://www.sussexexpress.co.uk/sport/football/bognor-regis-town-celebrates-new-sponsorship-deal-with-full-open-music-9525865",
-      "ArticleUrl": "https://www.sussexexpress.co.uk/sport/football/bognor-regis-town-celebrates-new-sponsorship-deal-with-full-open-music-9525865",
-      "ExternalUrl": "https://www.sussexexpress.co.uk/sport/football/bognor-regis-town-celebrates-new-sponsorship-deal-with-full-open-music-9525865",
-      "PublishedDateTime": "2026-12-24T08:41:09Z",
-      "Provider": {
-        "Name": "SussexWorld",
-        "DisplayName": "SussexWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kfPF1.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Sky Sports darts host Emma Paton reveals which football team she supports",
-      "Abstract": "Emma Paton has been a regular fixture on screens throughout the PDC World Championship and is now a much-loved figure among darts fans",
-      "Url": "https://www.dailystar.co.uk/sport/darts/emma-paton-football-team-photo-38008303",
-      "ArticleUrl": "https://www.dailystar.co.uk/sport/darts/emma-paton-football-team-photo-38008303",
-      "ExternalUrl": "https://www.dailystar.co.uk/sport/darts/emma-paton-football-team-photo-38008303",
-      "PublishedDateTime": "2026-12-23T16:01:07Z",
-      "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jpkbR.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Ex-Premier League keeper Russell Hoult dies aged 54 as former clubs pay tribute",
-      "Abstract": "Former West Bromwich Albion and Derby County goalkeeper Russell Hoult has died after a long battle with cancer including living in palliative care for over a year",
-      "Url": "https://www.dailystar.co.uk/sport/football/ex-premier-league-keeper-russell-38009038",
-      "ArticleUrl": "https://www.dailystar.co.uk/sport/football/ex-premier-league-keeper-russell-38009038",
-      "ExternalUrl": "https://www.dailystar.co.uk/sport/football/ex-premier-league-keeper-russell-38009038",
-      "PublishedDateTime": "2026-12-24T07:25:05Z",
-      "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kdONK.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "The 100 best male footballers 2026: what we learned from the data",
-      "Abstract": "Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025, with its representation in the top 25 halving from six to...",
-      "Url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
-      "PublishedDateTime": "2026-12-24T08:05:56Z",
+      "Title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "Abstract": "When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham. When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in September have gathered. Everton may have reached a cup semi-final for the first time in 11 seasons since...",
+      "Url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "PublishedDateTime": "2026-12-24T16:00:27Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kg40O.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kgOuS.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Boxing"
+      ],
+      "Sport": "Boxing",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "NBA Christmas Day schedule – when and where to watch all five games",
+      "Abstract": "NBA Christmas Day schedule – when and where to watch all five games - The Thunder are an NBA-best 26-4 this season — 26-2 against every team but the Spurs, 0-2 against the Spurs",
+      "Url": "https://www.independent.co.uk/sport/us-sport/nba-christmas-schedule-thunder-lakers-basketball-b2890223.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/us-sport/nba-christmas-schedule-thunder-lakers-basketball-b2890223.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/us-sport/nba-christmas-schedule-thunder-lakers-basketball-b2890223.html",
+      "PublishedDateTime": "2025-12-24T16:49:46Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SYwbB.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Harvey Elliott ready to end nightmare loan as Liverpool face transfer headache",
+      "Abstract": "Liverpool star Harvey Elliott is yet to start a league game while on loan at Valencia and his spell in Spain looks set to come to an end in the January transfer window",
+      "Url": "https://www.mirror.co.uk/sport/football/news/harvey-elliott-valencia-liverpool-contract-38011305",
+      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/harvey-elliott-valencia-liverpool-contract-38011305",
+      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/harvey-elliott-valencia-liverpool-contract-38011305",
+      "PublishedDateTime": "2026-12-24T15:46:32Z",
+      "Provider": {
+        "Name": "Mirror",
+        "DisplayName": "Mirror"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khsIQ.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -402,19 +277,94 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "I stayed at Andy Murray's £410-a-night hotel - this is why it's one of the best I've seen",
-      "Abstract": "Andy Murray's Cromlix hotel in Scotland is a Victorian country house retreat offering fine dining, tennis courts, woodland walks and beautifully styled rooms.",
-      "Url": "https://www.express.co.uk/sport/tennis/2274969/Andy-Murray-Cromlix-Hotel-2274969",
-      "ArticleUrl": "https://www.express.co.uk/sport/tennis/2274969/Andy-Murray-Cromlix-Hotel-2274969",
-      "ExternalUrl": "https://www.express.co.uk/sport/tennis/2274969/Andy-Murray-Cromlix-Hotel-2274969",
-      "PublishedDateTime": "2026-12-24T08:00:00Z",
+      "Title": "Trai Hume makes frank Sunderland relegation admission and explains what needs to change",
+      "Abstract": "Trai Hume discusses Sunderland’s Premier League survival battle and the need for greater responsibility",
+      "Url": "https://www.shieldsgazette.com/sport/football/sunderland-afc/trai-hume-sunderland-relegation-admission-9525945",
+      "ArticleUrl": "https://www.shieldsgazette.com/sport/football/sunderland-afc/trai-hume-sunderland-relegation-admission-9525945",
+      "ExternalUrl": "https://www.shieldsgazette.com/sport/football/sunderland-afc/trai-hume-sunderland-relegation-admission-9525945",
+      "PublishedDateTime": "2026-12-24T16:30:58Z",
       "Provider": {
-        "Name": "Daily Express",
-        "DisplayName": "Daily Express"
+        "Name": "Shields Gazette",
+        "DisplayName": "Shields Gazette"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kg1oD.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2aFbiD.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Ruben Amorim urges Man Utd players to step up in absence of Bruno Fernandes",
+      "Abstract": "The Portugal international is set for a spell on the sidelines with a soft tissue injury sustained in the defeat to Aston Villa.",
+      "Url": "https://content.api.pressassociation.io/v1/item/4d412a1c-eb17-4386-be16-d832de1193fb",
+      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/4d412a1c-eb17-4386-be16-d832de1193fb",
+      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/4d412a1c-eb17-4386-be16-d832de1193fb",
+      "PublishedDateTime": "2025-12-24T15:58:59Z",
+      "Provider": {
+        "Name": "PA Sport",
+        "DisplayName": "PA Sport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1SYp0M.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Premier League"
+      ],
+      "Sport": "Premier League",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "LME further cuts aluminium backwardation cap in response to squeeze",
+      "Abstract": "Dec 24 (Reuters) - The London Metal Exchange on Thursday tightened its rules for the fourth time in a month in response to a weeks-long squeeze in the aluminium market, reducing its backwardation cap and delivery deferral mechanism by a further 50%. The LME, the world's oldest and largest marketplace for industrial metals, first took action in response to steep backwardation along its aluminium",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2khiKl",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2khiKl",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2khiKl",
+      "PublishedDateTime": "2026-12-24T16:10:14Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khMpD.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Formula 1"
+      ],
+      "Sport": "Formula 1",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "What tennis racket does Carlos Alcaraz use? Inside story on the frame that also that drove Rafael Nadal to glory",
+      "Abstract": "Nadal and Alcaraz use the same Babolat racket.",
+      "Url": "https://www.tennis365.com/atp-tour/what-tennis-racket-does-carlos-alcaraz-use-rafael-nadal",
+      "ArticleUrl": "https://www.tennis365.com/atp-tour/what-tennis-racket-does-carlos-alcaraz-use-rafael-nadal",
+      "ExternalUrl": "https://www.tennis365.com/atp-tour/what-tennis-racket-does-carlos-alcaraz-use-rafael-nadal",
+      "PublishedDateTime": "2026-12-24T15:15:22Z",
+      "Provider": {
+        "Name": "Tennis365",
+        "DisplayName": "Tennis365"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2bNVXc.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -424,6 +374,156 @@
         "Tennis"
       ],
       "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Mauricio Pochettino confirms the players he wants Man Utd to sign in January",
+      "Abstract": "Manchester United find themselves in the desperate position of being bottom of the Premier League at Christmas, with Mauricio Pochettino keen for new recruits",
+      "Url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-confirms-players-wants-38011176",
+      "ArticleUrl": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-confirms-players-wants-38011176",
+      "ExternalUrl": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-confirms-players-wants-38011176",
+      "PublishedDateTime": "2026-12-24T14:50:49Z",
+      "Provider": {
+        "Name": "Mirror",
+        "DisplayName": "Mirror"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khdtA.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "NFL star refuses to let his children believe in Santa and wants them to 'fear' him",
+      "Abstract": "As well as shutting down quarterbacks, Parsons, who joined Green Bay ahead of the 2025 season and signed a four-year deal worth $188 million, is actively dismissing talk of Santa at home.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16392937/micah-parsons-packers-santa-children.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16392937/micah-parsons-packers-santa-children.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16392937/micah-parsons-packers-santa-children.html",
+      "PublishedDateTime": "2026-12-24T15:03:13Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khdHq.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Top 10 Best NFL Christmas Day Games in History (Ranked)",
+      "Abstract": "Since 1971, there have been some great Christmas Day football games - here are the best ever",
+      "Url": "https://www.givemesport.com/the-five-greatest-nfl-games-on-christmas/",
+      "ArticleUrl": "https://www.givemesport.com/the-five-greatest-nfl-games-on-christmas/",
+      "ExternalUrl": "https://www.givemesport.com/the-five-greatest-nfl-games-on-christmas/",
+      "PublishedDateTime": "2026-12-24T13:00:14Z",
+      "Provider": {
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khF6d.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "12 players could miss Everton vs Sunderland as 'significant' new injury confirmed",
+      "Abstract": "A look at the Everton and Sunderland team news ahead of the Boxing Day Premier League clash between the clubs at Hill Dickinson Stadium",
+      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/12-players-could-miss-everton-35103020",
+      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/12-players-could-miss-everton-35103020",
+      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/12-players-could-miss-everton-35103020",
+      "PublishedDateTime": "2026-12-24T15:28:00Z",
+      "Provider": {
+        "Name": "Liverpool Echo",
+        "DisplayName": "Liverpool Echo"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khisq.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Boxing"
+      ],
+      "Sport": "Boxing",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "The 100 best footballers of 2026: our football team are answering your questions – live",
+      "Abstract": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack are answering your questions on the men’s and women’s lists.",
+      "Url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "PublishedDateTime": "2026-12-24T15:33:00Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kcjbc.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "LeBron James reveals why this year's Christmas Day game means more than most",
+      "Abstract": "Now wearing Philadelphia colours but still based in Los Angeles, LeBron James used his own podcast to thank the NBA commissioner for scheduling his first Christmas Day return at the Lakers’ home arena.",
+      "Url": "https://lentedesportiva.com/lebron-james-reveals-why-this-years-christmas-day-game-means-more-than-most/?utm_source=msn&utm_medium=syndication",
+      "ArticleUrl": "https://lentedesportiva.com/lebron-james-reveals-why-this-years-christmas-day-game-means-more-than-most/?utm_source=msn&utm_medium=syndication",
+      "ExternalUrl": "https://lentedesportiva.com/lebron-james-reveals-why-this-years-christmas-day-game-means-more-than-most/?utm_source=msn&utm_medium=syndication",
+      "PublishedDateTime": "2026-12-24T15:30:00Z",
+      "Provider": {
+        "Name": "Lente Desportiva",
+        "DisplayName": "Lente Desportiva"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khzWB.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
       "TagEvaluationGroups": []
     }
   ]
