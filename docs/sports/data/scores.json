@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-25T17:05:02.877Z",
+  "Updated": "2026-12-25T22:03:26.455Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -634,45 +634,19 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
       "events": [
         {
-          "id": "401873141",
-          "name": "Green Bay Packers at Chicago Bears",
-          "date": "2026-12-25T18:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 1:00 PM EST",
-          "state": "pre",
-          "completed": false,
-          "home": {
-            "name": "Chicago Bears",
-            "short": "Bears",
-            "abbreviation": "CHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "Green Bay Packers",
-            "short": "Packers",
-            "abbreviation": "GB",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-            "score": "0",
-            "winner": false
-          },
-          "venue": "Soldier Field"
-        },
-        {
           "id": "401873142",
           "name": "Buffalo Bills at Denver Broncos",
           "date": "2026-12-25T21:30Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 4:30 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "3:53 - 1st Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Denver Broncos",
             "short": "Broncos",
             "abbreviation": "DEN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "away": {
@@ -680,10 +654,36 @@
             "short": "Bills",
             "abbreviation": "BUF",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "venue": "Empower Field at Mile High"
+        },
+        {
+          "id": "401873141",
+          "name": "Green Bay Packers at Chicago Bears",
+          "date": "2026-12-25T18:00Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Chicago Bears",
+            "short": "Bears",
+            "abbreviation": "CHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+            "score": "21",
+            "winner": true
+          },
+          "away": {
+            "name": "Green Bay Packers",
+            "short": "Packers",
+            "abbreviation": "GB",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+            "score": "19",
+            "winner": false
+          },
+          "venue": "Soldier Field"
         },
         {
           "id": "401873143",
@@ -1063,16 +1063,16 @@
           "id": "401909097",
           "name": "San Antonio Spurs at New York Knicks",
           "date": "2026-12-25T17:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 12:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "New York Knicks",
             "short": "Knicks",
             "abbreviation": "NY",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-            "score": "0",
+            "score": "91",
             "winner": false
           },
           "away": {
@@ -1080,8 +1080,8 @@
             "short": "Spurs",
             "abbreviation": "SA",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-            "score": "0",
-            "winner": false
+            "score": "93",
+            "winner": true
           },
           "venue": "Madison Square Garden"
         },
@@ -1089,16 +1089,16 @@
           "id": "401909098",
           "name": "Miami Heat at Boston Celtics",
           "date": "2026-12-25T19:30Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 2:30 PM EST",
-          "state": "pre",
+          "status": "End of Period",
+          "detail": "End of 4th Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Boston Celtics",
             "short": "Celtics",
             "abbreviation": "BOS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-            "score": "0",
+            "score": "131",
             "winner": false
           },
           "away": {
@@ -1106,7 +1106,7 @@
             "short": "Heat",
             "abbreviation": "MIA",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-            "score": "0",
+            "score": "85",
             "winner": false
           },
           "venue": "TD Garden"
