@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-26T02:30:39.687Z",
+  "Updated": "2026-12-26T09:27:35.576Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -634,30 +634,82 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
       "events": [
         {
-          "id": "401873143",
-          "name": "Los Angeles Rams at Seattle Seahawks",
-          "date": "2026-12-26T01:15Z",
-          "status": "In Progress",
-          "detail": "1:18 - 2nd Quarter",
-          "state": "in",
+          "id": "401873145",
+          "name": "Cincinnati Bengals at Indianapolis Colts",
+          "date": "2026-12-26T21:30Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 26th at 4:30 PM EST",
+          "state": "pre",
           "completed": false,
           "home": {
-            "name": "Seattle Seahawks",
-            "short": "Seahawks",
-            "abbreviation": "SEA",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-            "score": "10",
+            "name": "Indianapolis Colts",
+            "short": "Colts",
+            "abbreviation": "IND",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+            "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Los Angeles Rams",
-            "short": "Rams",
-            "abbreviation": "LAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-            "score": "7",
+            "name": "Cincinnati Bengals",
+            "short": "Bengals",
+            "abbreviation": "CIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+            "score": "0",
             "winner": false
           },
-          "venue": "Lumen Field"
+          "venue": "Lucas Oil Stadium"
+        },
+        {
+          "id": "401873147",
+          "name": "Washington Commanders at Minnesota Vikings",
+          "date": "2026-12-27T01:00Z",
+          "status": "Scheduled",
+          "detail": "Sat, December 26th at 8:00 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Minnesota Vikings",
+            "short": "Vikings",
+            "abbreviation": "MIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Washington Commanders",
+            "short": "Commanders",
+            "abbreviation": "WSH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "U.S. Bank Stadium"
+        },
+        {
+          "id": "401873140",
+          "name": "Houston Texans at Philadelphia Eagles",
+          "date": "2026-12-25T01:15Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Philadelphia Eagles",
+            "short": "Eagles",
+            "abbreviation": "PHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+            "score": "13",
+            "winner": false
+          },
+          "away": {
+            "name": "Houston Texans",
+            "short": "Texans",
+            "abbreviation": "HOU",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+            "score": "17",
+            "winner": true
+          },
+          "venue": "Lincoln Financial Field"
         },
         {
           "id": "401873141",
@@ -712,82 +764,30 @@
           "venue": "Empower Field at Mile High"
         },
         {
-          "id": "401873140",
-          "name": "Houston Texans at Philadelphia Eagles",
-          "date": "2026-12-25T01:15Z",
+          "id": "401873143",
+          "name": "Los Angeles Rams at Seattle Seahawks",
+          "date": "2026-12-26T01:15Z",
           "status": "Final",
           "detail": "Final",
           "state": "post",
           "completed": true,
           "home": {
-            "name": "Philadelphia Eagles",
-            "short": "Eagles",
-            "abbreviation": "PHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+            "name": "Seattle Seahawks",
+            "short": "Seahawks",
+            "abbreviation": "SEA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+            "score": "20",
+            "winner": true
+          },
+          "away": {
+            "name": "Los Angeles Rams",
+            "short": "Rams",
+            "abbreviation": "LAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
             "score": "13",
             "winner": false
           },
-          "away": {
-            "name": "Houston Texans",
-            "short": "Texans",
-            "abbreviation": "HOU",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-            "score": "17",
-            "winner": true
-          },
-          "venue": "Lincoln Financial Field"
-        },
-        {
-          "id": "401873145",
-          "name": "Cincinnati Bengals at Indianapolis Colts",
-          "date": "2026-12-26T21:30Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 4:30 PM EST",
-          "state": "pre",
-          "completed": false,
-          "home": {
-            "name": "Indianapolis Colts",
-            "short": "Colts",
-            "abbreviation": "IND",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "Cincinnati Bengals",
-            "short": "Bengals",
-            "abbreviation": "CIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-            "score": "0",
-            "winner": false
-          },
-          "venue": "Lucas Oil Stadium"
-        },
-        {
-          "id": "401873147",
-          "name": "Washington Commanders at Minnesota Vikings",
-          "date": "2026-12-27T01:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 8:00 PM EST",
-          "state": "pre",
-          "completed": false,
-          "home": {
-            "name": "Minnesota Vikings",
-            "short": "Vikings",
-            "abbreviation": "MIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "Washington Commanders",
-            "short": "Commanders",
-            "abbreviation": "WSH",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-            "score": "0",
-            "winner": false
-          },
-          "venue": "U.S. Bank Stadium"
+          "venue": "Lumen Field"
         },
         {
           "id": "401873146",
@@ -1141,16 +1141,16 @@
           "id": "401909100",
           "name": "Oklahoma City Thunder at Minnesota Timberwolves",
           "date": "2026-12-26T01:00Z",
-          "status": "In Progress",
-          "detail": "8:55 - 3rd Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Minnesota Timberwolves",
             "short": "Timberwolves",
             "abbreviation": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-            "score": "62",
+            "score": "107",
             "winner": false
           },
           "away": {
@@ -1158,8 +1158,8 @@
             "short": "Thunder",
             "abbreviation": "OKC",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-            "score": "60",
-            "winner": false
+            "score": "114",
+            "winner": true
           },
           "venue": "Target Center"
         },
@@ -1167,16 +1167,16 @@
           "id": "401909101",
           "name": "Denver Nuggets at Golden State Warriors",
           "date": "2026-12-26T03:30Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 10:30 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Golden State Warriors",
             "short": "Warriors",
             "abbreviation": "GS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-            "score": "0",
+            "score": "108",
             "winner": false
           },
           "away": {
@@ -1184,8 +1184,8 @@
             "short": "Nuggets",
             "abbreviation": "DEN",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-            "score": "0",
-            "winner": false
+            "score": "116",
+            "winner": true
           },
           "venue": "Chase Center"
         }
