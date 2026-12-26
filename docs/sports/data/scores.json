@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-26T09:27:35.576Z",
+  "Updated": "2026-12-26T15:50:13.739Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -13,17 +13,17 @@
           "id": "401878737",
           "name": "Leeds United at Aston Villa",
           "date": "2026-12-26T12:30Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:30 AM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Full Time",
+          "detail": "FT",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Aston Villa",
             "short": "Aston Villa",
             "abbreviation": "AVL",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-            "score": "0",
-            "winner": false
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "Leeds United",
@@ -39,9 +39,9 @@
           "id": "401879197",
           "name": "Sunderland at Everton",
           "date": "2026-12-26T15:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 10:00 AM EST",
-          "state": "pre",
+          "status": "Halftime",
+          "detail": "HT",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Everton",
@@ -56,7 +56,7 @@
             "short": "Sunderland",
             "abbreviation": "SUN",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "Hill Dickinson Stadium"
@@ -65,9 +65,9 @@
           "id": "401878734",
           "name": "Brighton & Hove Albion at Fulham",
           "date": "2026-12-26T15:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 10:00 AM EST",
-          "state": "pre",
+          "status": "Halftime",
+          "detail": "HT",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Fulham",
@@ -82,7 +82,7 @@
             "short": "Brighton",
             "abbreviation": "BHA",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "Craven Cottage"
@@ -91,9 +91,9 @@
           "id": "401879196",
           "name": "Brentford at Ipswich Town",
           "date": "2026-12-26T15:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 10:00 AM EST",
-          "state": "pre",
+          "status": "Halftime",
+          "detail": "HT",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Ipswich Town",
@@ -117,16 +117,16 @@
           "id": "401878731",
           "name": "AFC Bournemouth at Tottenham Hotspur",
           "date": "2026-12-26T15:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 10:00 AM EST",
-          "state": "pre",
+          "status": "Halftime",
+          "detail": "HT",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Tottenham Hotspur",
             "short": "Spurs",
             "abbreviation": "TOT",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
