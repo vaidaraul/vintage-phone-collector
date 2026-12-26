@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-25T22:03:26.455Z",
+  "Updated": "2026-12-26T02:30:39.687Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -634,30 +634,30 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
       "events": [
         {
-          "id": "401873142",
-          "name": "Buffalo Bills at Denver Broncos",
-          "date": "2026-12-25T21:30Z",
+          "id": "401873143",
+          "name": "Los Angeles Rams at Seattle Seahawks",
+          "date": "2026-12-26T01:15Z",
           "status": "In Progress",
-          "detail": "3:53 - 1st Quarter",
+          "detail": "1:18 - 2nd Quarter",
           "state": "in",
           "completed": false,
           "home": {
-            "name": "Denver Broncos",
-            "short": "Broncos",
-            "abbreviation": "DEN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-            "score": "3",
+            "name": "Seattle Seahawks",
+            "short": "Seahawks",
+            "abbreviation": "SEA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+            "score": "10",
             "winner": false
           },
           "away": {
-            "name": "Buffalo Bills",
-            "short": "Bills",
-            "abbreviation": "BUF",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-            "score": "3",
+            "name": "Los Angeles Rams",
+            "short": "Rams",
+            "abbreviation": "LAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+            "score": "7",
             "winner": false
           },
-          "venue": "Empower Field at Mile High"
+          "venue": "Lumen Field"
         },
         {
           "id": "401873141",
@@ -686,30 +686,30 @@
           "venue": "Soldier Field"
         },
         {
-          "id": "401873143",
-          "name": "Los Angeles Rams at Seattle Seahawks",
-          "date": "2026-12-26T01:15Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 8:15 PM EST",
-          "state": "pre",
-          "completed": false,
+          "id": "401873142",
+          "name": "Buffalo Bills at Denver Broncos",
+          "date": "2026-12-25T21:30Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
-            "name": "Seattle Seahawks",
-            "short": "Seahawks",
-            "abbreviation": "SEA",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-            "score": "0",
+            "name": "Denver Broncos",
+            "short": "Broncos",
+            "abbreviation": "DEN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+            "score": "20",
             "winner": false
           },
           "away": {
-            "name": "Los Angeles Rams",
-            "short": "Rams",
-            "abbreviation": "LAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-            "score": "0",
-            "winner": false
+            "name": "Buffalo Bills",
+            "short": "Bills",
+            "abbreviation": "BUF",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+            "score": "24",
+            "winner": true
           },
-          "venue": "Lumen Field"
+          "venue": "Empower Field at Mile High"
         },
         {
           "id": "401873140",
@@ -1089,17 +1089,17 @@
           "id": "401909098",
           "name": "Miami Heat at Boston Celtics",
           "date": "2026-12-25T19:30Z",
-          "status": "End of Period",
-          "detail": "End of 4th Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Boston Celtics",
             "short": "Celtics",
             "abbreviation": "BOS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
             "score": "131",
-            "winner": false
+            "winner": true
           },
           "away": {
             "name": "Miami Heat",
@@ -1115,16 +1115,16 @@
           "id": "401909099",
           "name": "Philadelphia 76ers at Los Angeles Lakers",
           "date": "2026-12-25T22:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 5:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Los Angeles Lakers",
             "short": "Lakers",
             "abbreviation": "LAL",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-            "score": "0",
+            "score": "104",
             "winner": false
           },
           "away": {
@@ -1132,8 +1132,8 @@
             "short": "76ers",
             "abbreviation": "PHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-            "score": "0",
-            "winner": false
+            "score": "126",
+            "winner": true
           },
           "venue": "crypto.com Arena"
         },
@@ -1141,16 +1141,16 @@
           "id": "401909100",
           "name": "Oklahoma City Thunder at Minnesota Timberwolves",
           "date": "2026-12-26T01:00Z",
-          "status": "Scheduled",
-          "detail": "Fri, December 25th at 8:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "8:55 - 3rd Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Minnesota Timberwolves",
             "short": "Timberwolves",
             "abbreviation": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-            "score": "0",
+            "score": "62",
             "winner": false
           },
           "away": {
@@ -1158,7 +1158,7 @@
             "short": "Thunder",
             "abbreviation": "OKC",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-            "score": "0",
+            "score": "60",
             "winner": false
           },
           "venue": "Target Center"
