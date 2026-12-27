@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-26T23:25:57.040Z",
+  "Updated": "2026-12-27T02:43:56.538Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -634,45 +634,19 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
       "events": [
         {
-          "id": "401873145",
-          "name": "Cincinnati Bengals at Indianapolis Colts",
-          "date": "2026-12-26T21:30Z",
-          "status": "In Progress",
-          "detail": "9:52 - 3rd Quarter",
-          "state": "in",
-          "completed": false,
-          "home": {
-            "name": "Indianapolis Colts",
-            "short": "Colts",
-            "abbreviation": "IND",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-            "score": "16",
-            "winner": false
-          },
-          "away": {
-            "name": "Cincinnati Bengals",
-            "short": "Bengals",
-            "abbreviation": "CIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-            "score": "27",
-            "winner": false
-          },
-          "venue": "Lucas Oil Stadium"
-        },
-        {
           "id": "401873147",
           "name": "Washington Commanders at Minnesota Vikings",
           "date": "2026-12-27T01:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 8:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "13:51 - 3rd Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Minnesota Vikings",
             "short": "Vikings",
             "abbreviation": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-            "score": "0",
+            "score": "10",
             "winner": false
           },
           "away": {
@@ -680,10 +654,36 @@
             "short": "Commanders",
             "abbreviation": "WSH",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "venue": "U.S. Bank Stadium"
+        },
+        {
+          "id": "401873145",
+          "name": "Cincinnati Bengals at Indianapolis Colts",
+          "date": "2026-12-26T21:30Z",
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
+          "home": {
+            "name": "Indianapolis Colts",
+            "short": "Colts",
+            "abbreviation": "IND",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+            "score": "23",
+            "winner": false
+          },
+          "away": {
+            "name": "Cincinnati Bengals",
+            "short": "Bengals",
+            "abbreviation": "CIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+            "score": "41",
+            "winner": true
+          },
+          "venue": "Lucas Oil Stadium"
         },
         {
           "id": "401873140",
@@ -1115,16 +1115,16 @@
           "id": "401910189",
           "name": "Indiana Pacers at Utah Jazz",
           "date": "2026-12-26T22:00Z",
-          "status": "In Progress",
-          "detail": "10:56 - 3rd Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Utah Jazz",
             "short": "Jazz",
             "abbreviation": "UTAH",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-            "score": "49",
+            "score": "114",
             "winner": false
           },
           "away": {
@@ -1132,8 +1132,8 @@
             "short": "Pacers",
             "abbreviation": "IND",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-            "score": "67",
-            "winner": false
+            "score": "118",
+            "winner": true
           },
           "venue": "Delta Center"
         },
@@ -1141,24 +1141,24 @@
           "id": "401910190",
           "name": "New Orleans Pelicans at Brooklyn Nets",
           "date": "2026-12-26T23:00Z",
-          "status": "In Progress",
-          "detail": "4:04 - 1st Quarter",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Brooklyn Nets",
             "short": "Nets",
             "abbreviation": "BKN",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-            "score": "20",
-            "winner": false
+            "score": "113",
+            "winner": true
           },
           "away": {
             "name": "New Orleans Pelicans",
             "short": "Pelicans",
             "abbreviation": "NO",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-            "score": "13",
+            "score": "110",
             "winner": false
           },
           "venue": "Barclays Center"
@@ -1167,24 +1167,24 @@
           "id": "401910191",
           "name": "Toronto Raptors at Orlando Magic",
           "date": "2026-12-27T00:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Orlando Magic",
             "short": "Magic",
             "abbreviation": "ORL",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-            "score": "0",
-            "winner": false
+            "score": "94",
+            "winner": true
           },
           "away": {
             "name": "Toronto Raptors",
             "short": "Raptors",
             "abbreviation": "TOR",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-            "score": "0",
+            "score": "84",
             "winner": false
           },
           "venue": "Kia Center"
@@ -1193,16 +1193,16 @@
           "id": "401910192",
           "name": "Detroit Pistons at Chicago Bulls",
           "date": "2026-12-27T01:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 8:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "4:38 - 3rd Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Chicago Bulls",
             "short": "Bulls",
             "abbreviation": "CHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-            "score": "0",
+            "score": "71",
             "winner": false
           },
           "away": {
@@ -1210,7 +1210,7 @@
             "short": "Pistons",
             "abbreviation": "DET",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-            "score": "0",
+            "score": "79",
             "winner": false
           },
           "venue": "United Center"
@@ -1219,16 +1219,16 @@
           "id": "401910193",
           "name": "Phoenix Suns at Dallas Mavericks",
           "date": "2026-12-27T01:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 8:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "5:12 - 3rd Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Dallas Mavericks",
             "short": "Mavericks",
             "abbreviation": "DAL",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-            "score": "0",
+            "score": "73",
             "winner": false
           },
           "away": {
@@ -1236,7 +1236,7 @@
             "short": "Suns",
             "abbreviation": "PHX",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-            "score": "0",
+            "score": "75",
             "winner": false
           },
           "venue": "American Airlines Center"
@@ -1707,24 +1707,24 @@
           "id": "401892994",
           "name": "Tampa Bay Lightning at Florida Panthers",
           "date": "2026-12-26T23:00Z",
-          "status": "In Progress",
-          "detail": "8:47 - 1st Period",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Florida Panthers",
             "short": "Panthers",
             "abbreviation": "FLA",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-            "score": "0",
-            "winner": false
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Tampa Bay Lightning",
             "short": "Lightning",
             "abbreviation": "TB",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "Amerant Bank Arena"
@@ -1733,24 +1733,24 @@
           "id": "401892995",
           "name": "New York Islanders at Boston Bruins",
           "date": "2026-12-27T00:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Boston Bruins",
             "short": "Bruins",
             "abbreviation": "BOS",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-            "score": "0",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
           "away": {
             "name": "New York Islanders",
             "short": "Islanders",
             "abbreviation": "NYI",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "TD Garden"
@@ -1759,24 +1759,24 @@
           "id": "401892996",
           "name": "New Jersey Devils at Buffalo Sabres",
           "date": "2026-12-27T00:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Buffalo Sabres",
             "short": "Sabres",
             "abbreviation": "BUF",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-            "score": "0",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
           "away": {
             "name": "New Jersey Devils",
             "short": "Devils",
             "abbreviation": "NJ",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "KeyBank Center"
@@ -1785,16 +1785,16 @@
           "id": "401892997",
           "name": "Toronto Maple Leafs at Montreal Canadiens",
           "date": "2026-12-27T00:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "2:55 - 3rd Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Montreal Canadiens",
             "short": "Canadiens",
             "abbreviation": "MTL",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -1802,7 +1802,7 @@
             "short": "Maple Leafs",
             "abbreviation": "TOR",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "Bell Centre"
@@ -1811,24 +1811,24 @@
           "id": "401892999",
           "name": "Pittsburgh Penguins at Carolina Hurricanes",
           "date": "2026-12-27T00:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Carolina Hurricanes",
             "short": "Hurricanes",
             "abbreviation": "CAR",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
-            "score": "0",
-            "winner": false
+            "score": "8",
+            "winner": true
           },
           "away": {
             "name": "Pittsburgh Penguins",
             "short": "Penguins",
             "abbreviation": "PIT",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "Lenovo Center"
@@ -1837,24 +1837,24 @@
           "id": "401893000",
           "name": "Detroit Red Wings at Nashville Predators",
           "date": "2026-12-27T00:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Nashville Predators",
             "short": "Predators",
             "abbreviation": "NSH",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-            "score": "0",
-            "winner": false
+            "score": "3",
+            "winner": true
           },
           "away": {
             "name": "Detroit Red Wings",
             "short": "Red Wings",
             "abbreviation": "DET",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "venue": "Bridgestone Arena"
@@ -1863,16 +1863,16 @@
           "id": "401893001",
           "name": "Winnipeg Jets at Minnesota Wild",
           "date": "2026-12-27T00:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 7:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "1:32 - 3rd Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Minnesota Wild",
             "short": "Wild",
             "abbreviation": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -1880,7 +1880,7 @@
             "short": "Jets",
             "abbreviation": "WPG",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "venue": "Grand Casino Arena"
@@ -1889,16 +1889,16 @@
           "id": "401892998",
           "name": "Columbus Blue Jackets at Washington Capitals",
           "date": "2026-12-27T01:00Z",
-          "status": "Scheduled",
-          "detail": "Sat, December 26th at 8:00 PM EST",
-          "state": "pre",
+          "status": "End of Period",
+          "detail": "End of 2nd Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Washington Capitals",
             "short": "Capitals",
             "abbreviation": "WSH",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-            "score": "0",
+            "score": "5",
             "winner": false
           },
           "away": {
@@ -1906,7 +1906,7 @@
             "short": "Blue Jackets",
             "abbreviation": "CBJ",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "venue": "Capital One Arena"
