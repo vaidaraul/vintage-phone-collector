@@ -1,19 +1,107 @@
 {
   "Value": [
     {
-      "Title": "I can't use CAD, so I gave Claude my caliper measurements and printed what it designed",
-      "Abstract": "Good enough beats perfect for my mother's plants.",
-      "Url": "https://www.xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed/",
-      "ArticleUrl": "https://www.xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed/",
-      "ExternalUrl": "https://www.xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed/",
-      "PublishedDateTime": "2026-12-27T20:30:20Z",
+      "Title": "Ten-man YM draw a blank as Crawley Down take the points",
+      "Abstract": "YM were reduced to ten men after a reckless challenge with the elbow, and despite reaching half-time level, they failed to muster a meaningful challenge all afternoon.",
+      "Url": "https://www.sussexexpress.co.uk/your-world/ten-man-ym-draw-a-blank-as-crawley-down-take-the-points-9529542",
+      "ArticleUrl": "https://www.sussexexpress.co.uk/your-world/ten-man-ym-draw-a-blank-as-crawley-down-take-the-points-9529542",
+      "ExternalUrl": "https://www.sussexexpress.co.uk/your-world/ten-man-ym-draw-a-blank-as-crawley-down-take-the-points-9529542",
+      "PublishedDateTime": "2026-12-28T19:36:07Z",
+      "Provider": {
+        "Name": "SussexWorld",
+        "DisplayName": "SussexWorld"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuLiS.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "‘Scandalous’: Arsenal get new verdict on Crystal Palace controversy",
+      "Abstract": "‘Scandalous’: Arsenal get new verdict on Crystal Palace controversy - Both sides felt aggrieved after incident-packed London derby draw",
+      "Url": "https://www.standard.co.uk/sport/football/arsenal-fc-crystal-palace-goal-disasi-saliba-var-b1310438.html",
+      "ArticleUrl": "https://www.standard.co.uk/sport/football/arsenal-fc-crystal-palace-goal-disasi-saliba-var-b1310438.html",
+      "ExternalUrl": "https://www.standard.co.uk/sport/football/arsenal-fc-crystal-palace-goal-disasi-saliba-var-b1310438.html",
+      "PublishedDateTime": "2026-12-28T19:44:51Z",
+      "Provider": {
+        "Name": "Evening Standard",
+        "DisplayName": "Evening Standard"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuDNt.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Liverpool sent huge transfer decision after shock Man Utd U-turn",
+      "Abstract": "Liverpool sent huge transfer decision after shock Manchester United U-turn - An unexpected development in key January battle after decisive meeting",
+      "Url": "https://www.standard.co.uk/sport/football/liverpool-transfer-news-balde-man-utd-b1310436.html",
+      "ArticleUrl": "https://www.standard.co.uk/sport/football/liverpool-transfer-news-balde-man-utd-b1310436.html",
+      "ExternalUrl": "https://www.standard.co.uk/sport/football/liverpool-transfer-news-balde-man-utd-b1310436.html",
+      "PublishedDateTime": "2026-12-28T19:36:13Z",
+      "Provider": {
+        "Name": "Evening Standard",
+        "DisplayName": "Evening Standard"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ku6GD.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Putin apologises to Finnish president for rogue missile launch",
+      "Abstract": "Putin apologises to Finnish president for rogue missile launch",
+      "Url": "https://www.telegraph.co.uk/world-news/2026/12/28/putin-apologises-to-finnish-president-for-rogue-missile/",
+      "ArticleUrl": "https://www.telegraph.co.uk/world-news/2026/12/28/putin-apologises-to-finnish-president-for-rogue-missile/",
+      "ExternalUrl": "https://www.telegraph.co.uk/world-news/2026/12/28/putin-apologises-to-finnish-president-for-rogue-missile/",
+      "PublishedDateTime": "2026-12-28T18:35:20Z",
+      "Provider": {
+        "Name": "The Telegraph",
+        "DisplayName": "The Telegraph"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ku94p.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Someone used Claude and a LiDAR scanner to generate a 3D repair guide for their car",
+      "Abstract": "They still need to do the repairs themselves, though.",
+      "Url": "https://www.xda-developers.com/someone-used-claude-and-a-lidar-scanner-to-generate-a-3d-repair-guide-for-their-car/",
+      "ArticleUrl": "https://www.xda-developers.com/someone-used-claude-and-a-lidar-scanner-to-generate-a-3d-repair-guide-for-their-car/",
+      "ExternalUrl": "https://www.xda-developers.com/someone-used-claude-and-a-lidar-scanner-to-generate-a-3d-repair-guide-for-their-car/",
+      "PublishedDateTime": "2026-12-28T07:42:29Z",
       "Provider": {
         "Name": "XDA Developers",
         "DisplayName": "XDA Developers"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ksnwL.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kpfrC.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -23,19 +111,85 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "Abstract": "Bangladesh’s deposed prime minister Sheikh Hasina was denied entry into the country on Monday as she attempted to return from exile in India. Hasina made her first public appearance since 2024, at the border with India ⁠on Monday as violence flared across Bangladesh, leaving at least one person dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her Awami League government, tried to...",
-      "Url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "ArticleUrl": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "ExternalUrl": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "PublishedDateTime": "2026-12-28T08:24:07Z",
+      "Title": "Defense Secretary Pete Hegseth shares photos of Cuba's air and sea attack drones after strike",
+      "Abstract": "Hegseth rolled out a number of images showing a number of rudimentary drones being assembled which had caused the early morning attack on Havana.",
+      "Url": "https://www.dailymail.com/news/article-16397627/Pete-Hegseth-drones-attack-Cuba-communist-Trump.html",
+      "ArticleUrl": "https://www.dailymail.com/news/article-16397627/Pete-Hegseth-drones-attack-Cuba-communist-Trump.html",
+      "ExternalUrl": "https://www.dailymail.com/news/article-16397627/Pete-Hegseth-drones-attack-Cuba-communist-Trump.html",
+      "PublishedDateTime": "2026-12-28T16:16:06Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktTG3.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow",
+      "Abstract": "The U.S. Department of Defense issued a notice removing Chinese memory maker ChangXin Memory Technologies, or CXMT, from a list of Chinese military companies.",
+      "Url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+      "ArticleUrl": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+      "ExternalUrl": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+      "PublishedDateTime": "2026-12-28T17:15:00Z",
+      "Provider": {
+        "Name": "tom's Hardware",
+        "DisplayName": "tom's Hardware"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuyNu.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "The Endrick dilemma explained by the agent: \"Very major offers from Milan, he is not happy at Real\"",
+      "Abstract": "Giovanni Branchini, who works for Roc Nation, explains: \"The Rossoneri have made very major offers for a permanent transfer, not on loan. But at the moment Real's willingness is missing\"",
+      "Url": "https://www.gazzetta.it/en/football/teams/milan/transfer-market/28-12-2026/endrick-milan-branchini-s-assessment-and-negotiations-with-real-madrid.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/teams/milan/transfer-market/28-12-2026/endrick-milan-branchini-s-assessment-and-negotiations-with-real-madrid.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/teams/milan/transfer-market/28-12-2026/endrick-milan-branchini-s-assessment-and-negotiations-with-real-madrid.shtml",
+      "PublishedDateTime": "2026-12-28T19:39:41Z",
+      "Provider": {
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kum88.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "Abstract": "London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing costs outweighed the benefits of its higher...",
+      "Url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "ArticleUrl": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "ExternalUrl": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "PublishedDateTime": "2026-12-28T18:57:26Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ks0Im.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktKrG.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -45,19 +199,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Was Russia behind the Serbian explosives factory blast?",
+      "Title": "Gadi Eisenkot is the antithesis of Benjamin Netanyahu",
       "Abstract": "",
-      "Url": "https://spectator.com/article/was-russia-behind-the-serbian-explosives-factory-blast/",
-      "ArticleUrl": "https://spectator.com/article/was-russia-behind-the-serbian-explosives-factory-blast/",
-      "ExternalUrl": "https://spectator.com/article/was-russia-behind-the-serbian-explosives-factory-blast/",
-      "PublishedDateTime": "2026-12-14T12:13:04Z",
+      "Url": "https://spectator.com/article/gadi-eisenkot-is-the-antithesis-of-benjamin-netanyahu/",
+      "ArticleUrl": "https://spectator.com/article/gadi-eisenkot-is-the-antithesis-of-benjamin-netanyahu/",
+      "ExternalUrl": "https://spectator.com/article/gadi-eisenkot-is-the-antithesis-of-benjamin-netanyahu/",
+      "PublishedDateTime": "2026-12-14T11:39:45Z",
       "Provider": {
         "Name": "The Spectator",
         "DisplayName": "The Spectator"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ksOO0.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ku734.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -67,19 +221,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "How will Britain’s Prime Minister fare against Putin?",
+      "Title": "Should Marine Le Pen learn English?",
       "Abstract": "",
-      "Url": "https://spectator.com/article/how-will-britains-prime-minister-fare-against-putin/",
-      "ArticleUrl": "https://spectator.com/article/how-will-britains-prime-minister-fare-against-putin/",
-      "ExternalUrl": "https://spectator.com/article/how-will-britains-prime-minister-fare-against-putin/",
-      "PublishedDateTime": "2026-12-14T13:16:25Z",
+      "Url": "https://spectator.com/article/should-marine-le-pen-learn-english/",
+      "ArticleUrl": "https://spectator.com/article/should-marine-le-pen-learn-english/",
+      "ExternalUrl": "https://spectator.com/article/should-marine-le-pen-learn-english/",
+      "PublishedDateTime": "2026-12-11T11:42:49Z",
       "Provider": {
         "Name": "The Spectator",
         "DisplayName": "The Spectator"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ks5UB.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ku4pS.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -89,173 +243,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Burnham told to ‘tax wealth not work’ in 2027",
-      "Abstract": "Burnham told to ‘tax wealth not work’ in 2027 -",
-      "Url": "https://www.independent.co.uk/bulletin/news/burnham-tax-ai-tuc-paul-nowak-b3109011.html",
-      "ArticleUrl": "https://www.independent.co.uk/bulletin/news/burnham-tax-ai-tuc-paul-nowak-b3109011.html",
-      "ExternalUrl": "https://www.independent.co.uk/bulletin/news/burnham-tax-ai-tuc-paul-nowak-b3109011.html",
-      "PublishedDateTime": "2026-12-28T08:39:00Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ksA2f.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Can America keep fighting without the public’s support?",
+      "Title": "Can Trump end the budget stalemate?",
       "Abstract": "",
-      "Url": "https://spectator.com/article/can-america-keep-fighting-without-the-publics-support/?edition=us",
-      "ArticleUrl": "https://spectator.com/article/can-america-keep-fighting-without-the-publics-support/?edition=us",
-      "ExternalUrl": "https://spectator.com/article/can-america-keep-fighting-without-the-publics-support/?edition=us",
-      "PublishedDateTime": "2026-12-11T12:48:44Z",
+      "Url": "https://spectator.com/article/trump-has-no-plan-to-solve-the-congress-budget-crisis/",
+      "ArticleUrl": "https://spectator.com/article/trump-has-no-plan-to-solve-the-congress-budget-crisis/",
+      "ExternalUrl": "https://spectator.com/article/trump-has-no-plan-to-solve-the-congress-budget-crisis/",
+      "PublishedDateTime": "2026-12-10T12:28:09Z",
       "Provider": {
         "Name": "The Spectator",
         "DisplayName": "The Spectator"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ksOO1.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "2 beaten-down FTSE 100 shares primed for a comeback in 2027",
-      "Abstract": "While these FTSE 100 companies are worlds apart in terms of operations, I think both struggling shares could be poised for a turnaround. The post 2 beaten-down FTSE 100 shares primed for a comeback in 2027 appeared first on The Twelfth Magpie.",
-      "Url": "https://www.twelfthmagpie.com/2026/12/28/2-beaten-down-ftse-100-shares-primed-for-a-comeback-in-2027/?source=uc1401cs0010001",
-      "ArticleUrl": "https://www.twelfthmagpie.com/2026/12/28/2-beaten-down-ftse-100-shares-primed-for-a-comeback-in-2027/?source=uc1401cs0010001",
-      "ExternalUrl": "https://www.twelfthmagpie.com/2026/12/28/2-beaten-down-ftse-100-shares-primed-for-a-comeback-in-2027/?source=uc1401cs0010001",
-      "PublishedDateTime": "2026-12-28T08:35:08Z",
-      "Provider": {
-        "Name": "The Motley Fool",
-        "DisplayName": "The Motley Fool"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i7ZYi.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "3 reasons why Barclays shares could rise 39.7% and beat the FTSE 100 in 2027",
-      "Abstract": "Barclays' shares have slumped in 2026. Might rising interest rates, fresh cost-cutting and attraction from value investors drive them higher? The post 3 reasons why Barclays shares could rise 39.7% and beat the FTSE 100 in 2027 appeared first on The Twelfth Magpie.",
-      "Url": "https://www.twelfthmagpie.com/2026/12/28/3-reasons-why-barclays-shares-could-rise-25-1-and-beat-the-ftse-100-in-2027/?source=uc1401cs0010001",
-      "ArticleUrl": "https://www.twelfthmagpie.com/2026/12/28/3-reasons-why-barclays-shares-could-rise-25-1-and-beat-the-ftse-100-in-2027/?source=uc1401cs0010001",
-      "ExternalUrl": "https://www.twelfthmagpie.com/2026/12/28/3-reasons-why-barclays-shares-could-rise-25-1-and-beat-the-ftse-100-in-2027/?source=uc1401cs0010001",
-      "PublishedDateTime": "2026-12-28T08:31:00Z",
-      "Provider": {
-        "Name": "The Motley Fool",
-        "DisplayName": "The Motley Fool"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gg8aK.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Coronation Street star Sam Aston welcomes fourth child and shares adorable Christmas photo",
-      "Abstract": "Corrie's Chesney Brown actor Sam Aston has announced that he has welcomed his fourth child into the world and shared her name and first photos",
-      "Url": "https://www.manchestereveningnews.co.uk/news/showbiz-news/coronation-street-star-sam-aston-35110220",
-      "ArticleUrl": "https://www.manchestereveningnews.co.uk/news/showbiz-news/coronation-street-star-sam-aston-35110220",
-      "ExternalUrl": "https://www.manchestereveningnews.co.uk/news/showbiz-news/coronation-street-star-sam-aston-35110220",
-      "PublishedDateTime": "2026-12-28T08:36:33Z",
-      "Provider": {
-        "Name": "Manchester Evening News",
-        "DisplayName": "Manchester Evening News"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kspJU.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Russell Brand's wife looks back on 'trials and tribulations of 2026' as fans urge her to stop",
-      "Abstract": "Laura Gallacher has continued to share videos on her disgraced husband Russell Brand's social media",
-      "Url": "https://www.manchestereveningnews.co.uk/news/uk-news/russell-brands-wife-looks-back-35110182",
-      "ArticleUrl": "https://www.manchestereveningnews.co.uk/news/uk-news/russell-brands-wife-looks-back-35110182",
-      "ExternalUrl": "https://www.manchestereveningnews.co.uk/news/uk-news/russell-brands-wife-looks-back-35110182",
-      "PublishedDateTime": "2026-12-28T08:34:48Z",
-      "Provider": {
-        "Name": "Manchester Evening News",
-        "DisplayName": "Manchester Evening News"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ksTUr.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "JK Rowling turns her back on Harry Potter film franchise",
-      "Abstract": "JK Rowling takes swipe at original Harry Potter films while celebrating new series - Author candidly revealed she doesn’t like first blockbuster film adaptation",
-      "Url": "https://www.independent.co.uk/arts-entertainment/tv/news/jk-rowling-harry-potter-series-daniel-radcliffe-b3108987.html",
-      "ArticleUrl": "https://www.independent.co.uk/arts-entertainment/tv/news/jk-rowling-harry-potter-series-daniel-radcliffe-b3108987.html",
-      "ExternalUrl": "https://www.independent.co.uk/arts-entertainment/tv/news/jk-rowling-harry-potter-series-daniel-radcliffe-b3108987.html",
-      "PublishedDateTime": "2026-12-28T08:38:38Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kmYYW.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "FAA bans US airlines from Cuban airspace until Monday afternoon over risks of ‘ongoing military activity’",
-      "Abstract": "FAA bans US airlines from Cuban airspace until Monday afternoon over risks of ‘ongoing military activity’ - FAA bans US airlines from Cuban airspace until Monday afternoon over risks of ‘ongoing military activity’",
-      "Url": "https://www.independent.co.uk/news/donald-trump-cuban-fidel-castro-washington-faa-b3109012.html",
-      "ArticleUrl": "https://www.independent.co.uk/news/donald-trump-cuban-fidel-castro-washington-faa-b3109012.html",
-      "ExternalUrl": "https://www.independent.co.uk/news/donald-trump-cuban-fidel-castro-washington-faa-b3109012.html",
-      "PublishedDateTime": "2026-12-28T08:41:15Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kqGmS.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuNAX.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
