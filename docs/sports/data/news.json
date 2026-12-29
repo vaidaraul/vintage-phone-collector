@@ -1,120 +1,45 @@
 {
-  "Updated": "2026-12-28T19:46:40.436Z",
+  "Updated": "2026-12-29T02:46:17.655Z",
   "Value": [
     {
-      "Title": "Inter Milan explore summer move for under-fire Gianluigi Donnarumma, as keeper faces axe over errors",
-      "Abstract": "SIMON JONES: The Italian champions want a new goalkeeper for the summer and are exploring the idea of bringing the 27-year-old back to Milan.",
-      "Url": "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/football/article-16398073/Inter-Milan-exploring-summer-Man-City-goalkeeper-Gianluigi-Donnarumma.html",
-      "PublishedDateTime": "2026-12-28T18:35:23Z",
+      "Title": "'He could be the one': Rooney identifies dream signing to spearhead Man Utd revival",
+      "Abstract": "Manchester United legend Wayne Rooney believes Jude Bellingham could become the driving force behind the club’s return to the top of English football, despite the England international being settled at Real Madrid.",
+      "Url": "https://www.yardbarker.com/soccer/articles/he_could_be_the_one_rooney_identifies_dream_signing_to_spearhead_man_utd_revival/s1_15953_44771425",
+      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/he_could_be_the_one_rooney_identifies_dream_signing_to_spearhead_man_utd_revival/s1_15953_44771425",
+      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/he_could_be_the_one_rooney_identifies_dream_signing_to_spearhead_man_utd_revival/s1_15953_44771425",
+      "PublishedDateTime": "2026-12-29T02:29:43Z",
+      "Provider": {
+        "Name": "CaughtOffside",
+        "DisplayName": "CaughtOffside"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvudy.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Seething 49ers WAG suggests NFL is rigged in favor of Travis Kelce and the Chiefs",
+      "Abstract": "It comes after the Kansas City Chiefs star escaped punishment during his team's win over the 49ers 24 hours earlier, despite aiming an obscene gestured towards rival Nick Bosa.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16398615/49ers-wag-nfl-rigged-travis-kelce-chiefs.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16398615/49ers-wag-nfl-rigged-travis-kelce-chiefs.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16398615/49ers-wag-nfl-rigged-travis-kelce-chiefs.html",
+      "PublishedDateTime": "2026-12-29T01:15:26Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuUL5.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Champions League"
-      ],
-      "Sport": "Champions League",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man Utd explore move for 23-year-old La Liga ace with Premier League experience",
-      "Abstract": "Manchester United are reportedly keen to sign Villarreal defender Renato Veiga, with the Red Devils considering a move for the Portuguese international as they look to strengthen their defensive options ahead of the January transfer window.",
-      "Url": "https://www.yardbarker.com/soccer/articles/man_utd_explore_move_for_23_year_old_la_liga_ace_with_premier_league_experience/s1_15953_44770039",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_utd_explore_move_for_23_year_old_la_liga_ace_with_premier_league_experience/s1_15953_44770039",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_utd_explore_move_for_23_year_old_la_liga_ace_with_premier_league_experience/s1_15953_44770039",
-      "PublishedDateTime": "2026-12-28T19:21:12Z",
-      "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kueBV.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man United and Liverpool set for 2027 transfer battle for €40m-rated Ligue 1 sensation",
-      "Abstract": "Manchester United and Liverpool are reportedly keeping a close watch on Rennes left-back Mahamadou Nagida, with the French club demanding up to €40 million to consider selling the highly-rated defender.",
-      "Url": "https://www.yardbarker.com/soccer/articles/man_united_and_liverpool_set_for_2027_transfer_battle_for_40m_rated_ligue_1_sensation/s1_15953_44770040",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_united_and_liverpool_set_for_2027_transfer_battle_for_40m_rated_ligue_1_sensation/s1_15953_44770040",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_united_and_liverpool_set_for_2027_transfer_battle_for_40m_rated_ligue_1_sensation/s1_15953_44770040",
-      "PublishedDateTime": "2026-12-28T19:21:14Z",
-      "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izIRt.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man United eye surprise January move for six-time Premier League winner to help salvage their season",
-      "Abstract": "Manchester United have been linked with a shock January move to sign former Manchester City defender John Stones, who could be allowed to leave Inter Milan for free just four months after arriving at the San Siro.",
-      "Url": "https://www.yardbarker.com/soccer/articles/man_united_eye_surprise_january_move_for_six_time_premier_league_winner_to_help_salvage_their_season/s1_15953_44770043",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_united_eye_surprise_january_move_for_six_time_premier_league_winner_to_help_salvage_their_season/s1_15953_44770043",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_united_eye_surprise_january_move_for_six_time_premier_league_winner_to_help_salvage_their_season/s1_15953_44770043",
-      "PublishedDateTime": "2026-12-28T19:25:11Z",
-      "Provider": {
-        "Name": "CaughtOffside",
-        "DisplayName": "CaughtOffside"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuoLZ.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Kehlani called a ‘fake lesbian’ over dating rumours that CeeDee Lamb says are ‘fake news’",
-      "Abstract": "Kehlani is being called a “fake lesbian” online because of a rumour that they’re dating an NFL player. He says it isn’t true. Dallas Cowboys star CeeDee Lamb told Page Six the gossip was “fake news”. Kehlani is “not [his] woman, nor have we done anything”, he said. Where did the rumour come from? The pair were photographed walking to a Cartier shop in London on 12 December. Then fans started comparing their social media posts, down to the roof...",
-      "Url": "https://www.thepinknews.com/2026/12/28/kehlani-ceedee-lamb-fake-lesbian/",
-      "ArticleUrl": "https://www.thepinknews.com/2026/12/28/kehlani-ceedee-lamb-fake-lesbian/",
-      "ExternalUrl": "https://www.thepinknews.com/2026/12/28/kehlani-ceedee-lamb-fake-lesbian/",
-      "PublishedDateTime": "2026-12-28T18:35:37Z",
-      "Provider": {
-        "Name": "PinkNews",
-        "DisplayName": "PinkNews"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kulZ4.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvezV.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -127,19 +52,62 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Ian Wright accuses Max Dowman of not doing ‘the basics’ as Arsenal trio slammed",
-      "Abstract": "Ian Wright has hit out at three Arsenal stars for their displays in the 1-1 draw with Crystal Palace and accused teenager Max Dowman of failing to do \"the basics\".",
-      "Url": "https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed",
-      "ArticleUrl": "https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed",
-      "ExternalUrl": "https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed",
-      "PublishedDateTime": "2026-12-28T18:04:37Z",
+      "Title": "Cricket-Australia 91-1 at lunch, trail New Zealand by 55 runs in third test",
+      "Abstract": "MELBOURNE, Dec 29 (Reuters) - Australia were 91 for one at lunch on day four of the third test on Tuesday, having cut New Zealand's lead to 55 runs on a scorching day at the Melbourne Cricket Ground. • Opener Travis Head was 38 not out on his 33rd birthday, with number three Jack Clayton on 25, the pair having built an 45-run partnership in 34 degrees Celsius (93 Fahrenheit) heat. • Kyle",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2kvNxE",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kvNxE",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kvNxE",
+      "PublishedDateTime": "2026-12-29T01:49:31Z",
       "Provider": {
-        "Name": "Football365",
-        "DisplayName": "Football365"
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ku9lS.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvoOD.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Cricket"
+      ],
+      "Sport": "Cricket",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Cricket-Australia 91-1 at lunch, trail New Zealand by 55 runs in third test",
+      "Abstract": "MELBOURNE, Dec 29 (Reuters) - Australia were 91 for one at lunch on day four of the third test on Tuesday, having cut New Zealand's lead to 55 runs on a scorching day at the Melbourne Cricket Ground. • Opener Travis Head was 38 not out on his 33rd birthday, with number three Jack Clayton on 25, the pair having built an 45-run partnership in 34 degrees Celsius (93 Fahrenheit) heat. • Kyle",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2kveEY",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kveEY",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kveEY",
+      "PublishedDateTime": "2026-12-29T01:42:57Z",
+      "Provider": {
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
+      },
+      "Images": [],
+      "Categories": [
+        "Cricket"
+      ],
+      "Sport": "Cricket",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Cristiano Ronaldo delivers a powerful message to world leaders during the 2026 Globe Soccer Awards",
+      "Abstract": "The Portuguese star spoke out about an issue affecting the world.. On Monday, December 28, one of the events marking the end of the 2026 awards season took place: the Globe Soccer Awards, held in Dubai, United Arab Emirates. Among the major stars in attendance was Cristiano Ronaldo, who received the special “The Greatest” award. During the ceremony, the Portuguese forward also spoke about one of the biggest goals he still hopes to achieve in his...",
+      "Url": "https://www.marca.com/en/football/2026/12/29/cristiano-ronaldo-delivers-powerful-message-to-world-leaders-during-the-2026-globe-soccer-awards.html",
+      "ArticleUrl": "https://www.marca.com/en/football/2026/12/29/cristiano-ronaldo-delivers-powerful-message-to-world-leaders-during-the-2026-globe-soccer-awards.html",
+      "ExternalUrl": "https://www.marca.com/en/football/2026/12/29/cristiano-ronaldo-delivers-powerful-message-to-world-leaders-during-the-2026-globe-soccer-awards.html",
+      "PublishedDateTime": "2026-12-29T00:29:01Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kv3Z0.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -152,90 +120,33 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "De Zerbi identifies one Tottenham player nobody asks him about and delivers James Maddison doubt",
-      "Abstract": "Here's every single word the Tottenham Hotspur head coach said ahead of the Premier League match against Brighton & Hove Albion",
-      "Url": "https://www.football.london/tottenham-hotspur-fc/news/de-zerbi-mentions-one-tottenham-35111472",
-      "ArticleUrl": "https://www.football.london/tottenham-hotspur-fc/news/de-zerbi-mentions-one-tottenham-35111472",
-      "ExternalUrl": "https://www.football.london/tottenham-hotspur-fc/news/de-zerbi-mentions-one-tottenham-35111472",
-      "PublishedDateTime": "2026-12-28T14:46:29Z",
+      "Title": "Cowboys warned: George Pickens could become a bigger problem",
+      "Abstract": "George Pickens has the talent to be a game-changing star, but his recent drama has the Cowboys facing a difficult decision before a massive contract commitment.. With the Dallas Cowboys already eliminated from playoff contention, questions are beginning to pile up about the future of the franchise, especially regarding the star players who may or may not return wearing the team’s colors as Dallas continues to fall short of being a true Super...",
+      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/29/cowboys-warned-george-pickens-could-become-bigger-problem.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/29/cowboys-warned-george-pickens-could-become-bigger-problem.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/29/cowboys-warned-george-pickens-could-become-bigger-problem.html",
+      "PublishedDateTime": "2026-12-29T00:11:08Z",
       "Provider": {
-        "Name": "Football London",
-        "DisplayName": "Football London"
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
       },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ku09L.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
+      "Images": [],
       "Categories": [
-        "Football"
+        "NFL"
       ],
-      "Sport": "Football",
+      "Sport": "NFL",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Man Utd chief is ‘in love’ with ex-Liverpool star Jarell Quansah, who left for up to £35m",
-      "Abstract": "Manchester United chief Christopher Vivell is pushing for the Red Devils to sign Jarell Quansah. Fabrizio Romano reports that the German believes the former Liverpool defender would be a perfect fit for the struggling Premier League outfit.",
-      "Url": "https://www.yardbarker.com/soccer/articles/man_utd_chief_is_in_love_with_ex_liverpool_star_jarell_quansah_who_left_for_up_to_35m/s1_15959_44765281",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/man_utd_chief_is_in_love_with_ex_liverpool_star_jarell_quansah_who_left_for_up_to_35m/s1_15959_44765281",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/man_utd_chief_is_in_love_with_ex_liverpool_star_jarell_quansah_who_left_for_up_to_35m/s1_15959_44765281",
-      "PublishedDateTime": "2026-12-28T19:12:51Z",
+      "Title": "Brittany Mahomes takes matters into her own hands as she tries to steer Bronze toward soccer",
+      "Abstract": "Patrick Mahomes may be passing down his love for football, but Brittany is making sure soccer gets its place in the family, too.. Brittany Mahomes is the cool mom, but she also wants to make her presence felt at home. While there is no direct competition between her and Patrick Mahomes, there are small signs that both could be making their own efforts to get their children interested in the sports they grew up playing, without establishing one...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/brittany-mahomes-takes-matters-into-her-own-hands-as-she-tries-to-steer-bronze-toward-soccer.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/brittany-mahomes-takes-matters-into-her-own-hands-as-she-tries-to-steer-bronze-toward-soccer.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/brittany-mahomes-takes-matters-into-her-own-hands-as-she-tries-to-steer-bronze-toward-soccer.html",
+      "PublishedDateTime": "2026-12-29T00:12:56Z",
       "Provider": {
-        "Name": "Empire of the Kop",
-        "DisplayName": "Empire of the Kop"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuSpu.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Bobby Kerr will always be captain of Sunderland AFC says ‘devastated’ former team mate",
-      "Abstract": "“Bobby is not just a legend of Sunderland, but a legend of football”",
-      "Url": "https://www.sunderlandecho.com/news/people/bobby-kerr-will-always-be-captain-of-sunderland-afc-says-devastated-former-team-mate-9529305",
-      "ArticleUrl": "https://www.sunderlandecho.com/news/people/bobby-kerr-will-always-be-captain-of-sunderland-afc-says-devastated-former-team-mate-9529305",
-      "ExternalUrl": "https://www.sunderlandecho.com/news/people/bobby-kerr-will-always-be-captain-of-sunderland-afc-says-devastated-former-team-mate-9529305",
-      "PublishedDateTime": "2026-12-28T19:04:16Z",
-      "Provider": {
-        "Name": "Sunderland Echo",
-        "DisplayName": "Sunderland Echo"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ckCsg.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Serie A non-EU player quotas: how the rule works and who can still sign them",
-      "Abstract": "From the two-slot rule to freeing up spaces: here is how many non-EU players Serie A clubs can still register ahead of the January transfer window",
-      "Url": "https://www.gazzetta.it/en/football/transfer-market/storie/28-12-2026/serie-eu-players-who-can-still-sign-them-january.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/transfer-market/storie/28-12-2026/serie-eu-players-who-can-still-sign-them-january.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/transfer-market/storie/28-12-2026/serie-eu-players-who-can-still-sign-them-january.shtml",
-      "PublishedDateTime": "2026-12-28T18:59:00Z",
-      "Provider": {
-        "Name": "La Gazzetta dello Sport EN",
-        "DisplayName": "La Gazzetta dello Sport EN"
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
       },
       "Images": [],
       "Categories": [
@@ -245,137 +156,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "30 Best Football Teams in the World [Ranked]",
-      "Abstract": "Arsenal have dropped out of the top three, while PSG still aren't top despite retaining their Champions League title.",
-      "Url": "https://www.givemesport.com/best-football-teams-world-ranked/",
-      "ArticleUrl": "https://www.givemesport.com/best-football-teams-world-ranked/",
-      "ExternalUrl": "https://www.givemesport.com/best-football-teams-world-ranked/",
-      "PublishedDateTime": "2026-12-28T16:07:35Z",
+      "Title": "NFL: Guitarist Breaks Silence After Backlash For ‘Disrespectful’ US National Anthem",
+      "Abstract": "Guitarist Zakk Wylde has broken his silence after receiving huge criticism for a wordless performance of the US national anthem.",
+      "Url": "https://www.givemesport.com/nfl-guitarist-zakk-wylde-backlash-us-national-anthem/",
+      "ArticleUrl": "https://www.givemesport.com/nfl-guitarist-zakk-wylde-backlash-us-national-anthem/",
+      "ExternalUrl": "https://www.givemesport.com/nfl-guitarist-zakk-wylde-backlash-us-national-anthem/",
+      "PublishedDateTime": "2026-12-28T20:58:09Z",
       "Provider": {
         "Name": "GiveMeSport",
         "DisplayName": "GiveMeSport"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuNoQ.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Fabian Hurzeler makes Roberto De Zerbi admission ahead of Brighton’s Tottenham clash",
-      "Abstract": "Tottenham vs Brighton in the Premier League from the Tottenham Hotspur Stadium - Tuesday, 7.30pm",
-      "Url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-makes-clear-roberto-de-zerbi-point-ahead-of-tottenham-v-brighton-9529529",
-      "ArticleUrl": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-makes-clear-roberto-de-zerbi-point-ahead-of-tottenham-v-brighton-9529529",
-      "ExternalUrl": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-makes-clear-roberto-de-zerbi-point-ahead-of-tottenham-v-brighton-9529529",
-      "PublishedDateTime": "2026-12-28T18:47:43Z",
-      "Provider": {
-        "Name": "SussexWorld",
-        "DisplayName": "SussexWorld"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuUQn.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "The Chiefs have reasons to believe after top MVP candidates deliver their worst outings of the season against Kansas City",
-      "Abstract": "The Chiefs are expected to make the playoffs again, possibly facing the Bengals. The Kansas City Chiefs’ 20-9 victory over the San Francisco 49ers at Arrowhead Stadium lifted Kansas City to 10-5 on the 2026 NFL season, keeping the franchise mathematically alive in the AFC West race if the Denver Broncos stumble over their final two games. Beyond the standings, hitting double-digit wins also etched another milestone onto head coach Andy Reid’s...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/28/the-chiefs-have-reasons-to-believe-after-top-mvp-candidates-deliver-their-worst-outings-of-the-season-against-kansas-city.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/28/the-chiefs-have-reasons-to-believe-after-top-mvp-candidates-deliver-their-worst-outings-of-the-season-against-kansas-city.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/28/the-chiefs-have-reasons-to-believe-after-top-mvp-candidates-deliver-their-worst-outings-of-the-season-against-kansas-city.html",
-      "PublishedDateTime": "2026-12-28T18:50:07Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Tottenham line-ups vs Brighton decided as Omar Marmoush recalled and James Maddison rested",
-      "Abstract": "Here are our Tottenham reporter XIs against Brighton as Spurs return to Premier League action in N17",
-      "Url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-lineup-brighton-marmoush-maddison-35112079",
-      "ArticleUrl": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-lineup-brighton-marmoush-maddison-35112079",
-      "ExternalUrl": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-lineup-brighton-marmoush-maddison-35112079",
-      "PublishedDateTime": "2026-12-28T17:12:52Z",
-      "Provider": {
-        "Name": "Football London",
-        "DisplayName": "Football London"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuD4H.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "LaLiga honors Lamine Yamal and Flick in Dubai... but does not forget Real Madrid",
-      "Abstract": "The 25-26 LALIGA EA Sports Awards kicked off the \"Globe Soccer Awards\" Gala. The LALIGA EA Sports Awards for the 2025-2026 season kicked off in Dubai the now-famous Globe Soccer Awards in a ceremony that each year, around this time and in these parts, draws the cream of the football world. The main focus fell on FC Barcelona, winners of the last two league titles and the current clear leaders, with Lamine Yamal and his coach Hansi Flick...",
-      "Url": "https://www.marca.com/en/football/spanish-football/2026/12/28/laliga-honors-lamine-yamal-and-flick-in-dubai-but-does-not-forget-real-madrid.html",
-      "ArticleUrl": "https://www.marca.com/en/football/spanish-football/2026/12/28/laliga-honors-lamine-yamal-and-flick-in-dubai-but-does-not-forget-real-madrid.html",
-      "ExternalUrl": "https://www.marca.com/en/football/spanish-football/2026/12/28/laliga-honors-lamine-yamal-and-flick-in-dubai-but-does-not-forget-real-madrid.html",
-      "PublishedDateTime": "2026-12-28T18:27:07Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktRwH.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Patriots' Mike Vrabel shoots down NFL insider's report on quarterback Drake Maye's return",
-      "Abstract": "New England Patriots quarterback Drake Maye was reportedly set to return to practice this week after fracturing his right fibula on November 15, but that was all news to head coach Mike Vrabel.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16398069/New-England-Patriots-Mike-Vrabel-shoots-NFL-insiders-report-quarterback-Drake-Mayes-return-dont-talk-guys.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16398069/New-England-Patriots-Mike-Vrabel-shoots-NFL-insiders-report-quarterback-Drake-Mayes-return-dont-talk-guys.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16398069/New-England-Patriots-Mike-Vrabel-shoots-NFL-insiders-report-quarterback-Drake-Mayes-return-dont-talk-guys.html",
-      "PublishedDateTime": "2026-12-28T17:54:58Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kugb7.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvsUQ.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -388,44 +181,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Fabrizio Romano reveals the truth behind Arsenal’s interest in La Liga striker",
-      "Abstract": "Arsenal have been linked with a move for Espanyol striker Roberto Fernandez as Mikel Arteta considers ways to improve his attacking options. The forward has attracted attention for his performances in La Liga, with the Gunners reportedly viewing him as a potential addition to their squad.",
-      "Url": "https://www.yardbarker.com/soccer/articles/fabrizio_romano_reveals_the_truth_behind_arsenals_interest_in_la_liga_striker/s1_15968_44769745",
-      "ArticleUrl": "https://www.yardbarker.com/soccer/articles/fabrizio_romano_reveals_the_truth_behind_arsenals_interest_in_la_liga_striker/s1_15968_44769745",
-      "ExternalUrl": "https://www.yardbarker.com/soccer/articles/fabrizio_romano_reveals_the_truth_behind_arsenals_interest_in_la_liga_striker/s1_15968_44769745",
-      "PublishedDateTime": "2026-12-28T18:16:50Z",
-      "Provider": {
-        "Name": "Just Arsenal",
-        "DisplayName": "Just Arsenal"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktWMf.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "In the US, the 2026 World Cup already feels like little more than a moment in time",
-      "Abstract": "I know, logically, that the 2026 World Cup happened. Memories remain – of watching England v Mexico in a crowded bar in a raucous Pioneer Square, Seattle; of Country Roads; of writing and podcasting and all the uncomfortable and stressful places I did so; of excitedly fielding questions about soccer from friends who had never been interested in it before. I have a large and outstanding time debt to my family that I’m still in the process of...",
-      "Url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-      "PublishedDateTime": "2026-12-28T18:00:26Z",
+      "Title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+      "Abstract": "Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league games without a win and, although the Spaniard is expected to take charge of tomorrow’s home game against Arsenal, a change of manager is being considered by Fulham’s board. Pereira, who kept Nottingham Forest and Wolves in the Premier...",
+      "Url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "PublishedDateTime": "2026-12-28T23:18:38Z",
       "Provider": {
         "Name": "The Guardian",
         "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktExP.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvlbA.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -438,62 +206,12 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "British football legend dies as club mourns FA Cup-winning captain",
-      "Abstract": "Sunderland's 1973 FA Cup-winning captain Bobby Kerr has died at the age of 79, with the club paying tribute to the 'Little General' who made 433 appearances for the Wearsiders",
-      "Url": "https://www.dailystar.co.uk/sport/football/british-football-legend-dies-club-38018606",
-      "ArticleUrl": "https://www.dailystar.co.uk/sport/football/british-football-legend-dies-club-38018606",
-      "ExternalUrl": "https://www.dailystar.co.uk/sport/football/british-football-legend-dies-club-38018606",
-      "PublishedDateTime": "2026-12-28T17:56:51Z",
-      "Provider": {
-        "Name": "Daily Star",
-        "DisplayName": "Daily Star"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuHWW.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Steelers star sends brutal text from locker room slamming McCarthy's 'ego' just moments after loss",
-      "Abstract": "The Pittsburgh Steelers are still clinging on to an NFL playoff spot but all is not well in the locker room in the aftermath of Aaron Rodgers' explosive exit.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16396581/steelers-mike-mccarthy-locker-room-row.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16396581/steelers-mike-mccarthy-locker-room-row.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16396581/steelers-mike-mccarthy-locker-room-row.html",
-      "PublishedDateTime": "2026-12-28T15:33:20Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktQpS.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Cristiano Ronaldo and Mbappé's meeting: \"With Kylian's current speed, he would reach 2,000 goals\"",
-      "Abstract": "The Portuguese admits that his son Mateo is the biggest fan of Real Madrid's French forward at the Globe Soccer gala. one of the moments of the Globe Soccer gala was the meeting between Kylian Mbappé and Cristiano Ronaldo, with images of the Frenchman as a child superimposed alongside his idol Cristiano. “Kylian Mbappé will win the Ballon d'Or easily if he keeps this up”, Cristiano said about the Frenchman, runner-up in the latest edition behind...",
-      "Url": "https://www.marca.com/en/football/2026/12/28/cristiano-ronaldo-and-mbappe-s-meeting-with-kylian-s-current-speed-he-would-reach-2-000-goals.html",
-      "ArticleUrl": "https://www.marca.com/en/football/2026/12/28/cristiano-ronaldo-and-mbappe-s-meeting-with-kylian-s-current-speed-he-would-reach-2-000-goals.html",
-      "ExternalUrl": "https://www.marca.com/en/football/2026/12/28/cristiano-ronaldo-and-mbappe-s-meeting-with-kylian-s-current-speed-he-would-reach-2-000-goals.html",
-      "PublishedDateTime": "2026-12-28T17:41:15Z",
+      "Title": "How Julián Quiñones met his wife Ana Gabriela Amato before her tragic passing",
+      "Abstract": "Before her tragic passing, Ana Gabriela Amato shared years of memories with Julián Quiñones, from his Liga MX journey to his rise in Saudi Arabia.. Ana Gabriela Amato, the wife of Mexico national team striker Julián Quiñones, has died. Saudi Arabian club Al-Qadsiah announced the news on Monday, December 28, offering its condolences to the player and his family. No cause of death has been revealed. Amato was more than just the wife of a soccer...",
+      "Url": "https://www.marca.com/en/football/2026/12/29/how-julian-quinones-met-his-wife-ana-gabriela-amato-before-her-tragic-passing.html",
+      "ArticleUrl": "https://www.marca.com/en/football/2026/12/29/how-julian-quinones-met-his-wife-ana-gabriela-amato-before-her-tragic-passing.html",
+      "ExternalUrl": "https://www.marca.com/en/football/2026/12/29/how-julian-quinones-met-his-wife-ana-gabriela-amato-before-her-tragic-passing.html",
+      "PublishedDateTime": "2026-12-28T23:21:22Z",
       "Provider": {
         "Name": "MARCA",
         "DisplayName": "MARCA"
@@ -506,19 +224,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "Abstract": "Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replace Gary O’Neil, who was fired on 20 December, after negotiations with Anthony Barry collapsed before last Saturday’s home game against Brentford. Barry was Ipswich’s favoured choice but is to remain as Thomas Tuchel’s No 2 with England....",
-      "Url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-      "PublishedDateTime": "2026-12-28T17:54:04Z",
+      "Title": "Arsenal reach ‘very clear’ decision on signing Vinicius Junior from Real Madrid in January",
+      "Abstract": "The Spanish press reveals the defending Premier League champions’ plan regarding the Brazilian superstar",
+      "Url": "https://www.teamtalk.com/arsenal/vinicius-junior-arsenal-reach-final-decision-on-signing-real-madrid-superstar-in-january",
+      "ArticleUrl": "https://www.teamtalk.com/arsenal/vinicius-junior-arsenal-reach-final-decision-on-signing-real-madrid-superstar-in-january",
+      "ExternalUrl": "https://www.teamtalk.com/arsenal/vinicius-junior-arsenal-reach-final-decision-on-signing-real-madrid-superstar-in-january",
+      "PublishedDateTime": "2026-12-28T22:24:14Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "TEAMtalk",
+        "DisplayName": "TEAMtalk"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktHzO.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuho1.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -528,6 +246,242 @@
         "Football"
       ],
       "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Better Than Messi and Zidane: Paul Scholes Names His ‘Best Passer’ in Football History",
+      "Abstract": "Paul Scholes snubbed Lionel Messi and named a European icon as the greatest passer to grace a football pitch.",
+      "Url": "https://www.givemesport.com/paul-scholes-best-passer-football-soccer-messi-zidane-pirlo/",
+      "ArticleUrl": "https://www.givemesport.com/paul-scholes-best-passer-football-soccer-messi-zidane-pirlo/",
+      "ExternalUrl": "https://www.givemesport.com/paul-scholes-best-passer-football-soccer-messi-zidane-pirlo/",
+      "PublishedDateTime": "2026-12-28T20:00:19Z",
+      "Provider": {
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kus2d.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "​Waiting game goes on for Howe of Fife until first fixture card of 2027",
+      "Abstract": "​Howe of Fife will have to wait another week to get back on the ball in rugby’s Arnold Clark National League Division 2 as its first fixture card of 2027 isn’t until Saturday, January 9.",
+      "Url": "https://www.fifetoday.co.uk/sport/rugby-union/waiting-game-goes-on-for-howe-of-fife-until-first-fixture-card-of-2027-9529376",
+      "ArticleUrl": "https://www.fifetoday.co.uk/sport/rugby-union/waiting-game-goes-on-for-howe-of-fife-until-first-fixture-card-of-2027-9529376",
+      "ExternalUrl": "https://www.fifetoday.co.uk/sport/rugby-union/waiting-game-goes-on-for-howe-of-fife-until-first-fixture-card-of-2027-9529376",
+      "PublishedDateTime": "2026-12-28T23:00:00Z",
+      "Provider": {
+        "Name": "Fife Today",
+        "DisplayName": "Fife Today"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuTBW.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Rugby"
+      ],
+      "Sport": "Rugby",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "​Trip to top dogs next up for Tayport",
+      "Abstract": "​Tayport will be away to South Lanarkshire’s Cambuslang Rangers in round four of this football season’s Scottish Communities Cup after their 2-1 third-round home knockout of Renfrewshire’s Johnstone Burgh in December.",
+      "Url": "https://www.fifetoday.co.uk/sport/football/trip-to-top-dogs-next-up-for-tayport-9529447",
+      "ArticleUrl": "https://www.fifetoday.co.uk/sport/football/trip-to-top-dogs-next-up-for-tayport-9529447",
+      "ExternalUrl": "https://www.fifetoday.co.uk/sport/football/trip-to-top-dogs-next-up-for-tayport-9529447",
+      "PublishedDateTime": "2026-12-28T23:05:00Z",
+      "Provider": {
+        "Name": "Fife Today",
+        "DisplayName": "Fife Today"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuJCi.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Boxing"
+      ],
+      "Sport": "Boxing",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+      "Abstract": "Manchester United could see another transfer target snapped up by a Premier League rival",
+      "Url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+      "PublishedDateTime": "2026-12-28T22:48:58Z",
+      "Provider": {
+        "Name": "Manchester Evening News",
+        "DisplayName": "Manchester Evening News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvduY.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Ana Gabriela Quiñones cause of death: What happened to Julián Quiñones’ wife?",
+      "Abstract": "The couple and their two children celebrated Christmas in Monterrey, Nuevo León.. The soccer world in Mexico, Colombia, and Saudi Arabia is in shock after Al Qadsiah shared a message of condolence on social media following the death of striker Julián Quiñones’ wife, Ana Gabriela Quiñones Amato. She was a familiar presence throughout the rise of the former two-time Liga MX champion, who made his mark with both Atlas and Club América. The news...",
+      "Url": "https://www.marca.com/en/football/2026/12/28/ana-gabriela-quinones-cause-of-death-what-happened-to-julian-quinones-wife.html",
+      "ArticleUrl": "https://www.marca.com/en/football/2026/12/28/ana-gabriela-quinones-cause-of-death-what-happened-to-julian-quinones-wife.html",
+      "ExternalUrl": "https://www.marca.com/en/football/2026/12/28/ana-gabriela-quinones-cause-of-death-what-happened-to-julian-quinones-wife.html",
+      "PublishedDateTime": "2026-12-28T22:51:16Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+      "Abstract": "David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as Arsenal drew for the fifth time in seven league matches, putting their lead at the top over Manchester City at four points. Palace had kicked off bottom...",
+      "Url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+      "PublishedDateTime": "2026-12-28T13:00:20Z",
+      "Provider": {
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktMJO.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Ex-NFL star blasts 'psychos' Donald Trump and Peter Hegseth after strikes on Cuba",
+      "Abstract": "The US attacked a Cuba overnight in a dramatic escalation after months of threats to its government by Trump, who said he was using the airstrikes to target the island's drone and missile program.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16398385/donte-stallworth-donald-trump-cuba-strikes.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16398385/donte-stallworth-donald-trump-cuba-strikes.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16398385/donte-stallworth-donald-trump-cuba-strikes.html",
+      "PublishedDateTime": "2026-12-28T22:33:09Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kv8u4.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Jerry Jones is trapped with Dak Prescott as trade would cost Cowboys a fortune",
+      "Abstract": "A proposed blockbuster trade sounds tempting, but the Cowboys would have to absorb an eye-popping financial hit just to send Dak Prescott elsewhere.. Dak Prescott is putting together one of the best seasons of any quarterback in the NFL, yet the Dallas Cowboys have nothing to show for it after being eliminated from playoff contention. The veteran quarterback is living through a painful reality. Just look at his latest outing: Prescott threw...",
+      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/28/jerry-jones-is-trapped-with-dak-prescott-as-trade-would-cost-cowboys-fortune.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/28/jerry-jones-is-trapped-with-dak-prescott-as-trade-would-cost-cowboys-fortune.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/28/jerry-jones-is-trapped-with-dak-prescott-as-trade-would-cost-cowboys-fortune.html",
+      "PublishedDateTime": "2026-12-28T22:30:30Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Kyrgios warned over tennis future after Battle of the Sexes ‘gimmick’",
+      "Abstract": "Nick Kyrgios handed warning over tennis future after Battle of the Sexes ‘gimmick’ - The Australian prevailed in the Dubai exhibition, but could not escape criticism, with former US Open finalist Greg Rusedski unimpressed by the spectacle ahead of a planned ATP Tour comeback",
+      "Url": "https://www.independent.co.uk/sport/tennis/nick-kyrgios-battle-of-the-sexes-aryna-sabalenka-b2891480.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/tennis/nick-kyrgios-battle-of-the-sexes-aryna-sabalenka-b2891480.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/tennis/nick-kyrgios-battle-of-the-sexes-aryna-sabalenka-b2891480.html",
+      "PublishedDateTime": "2025-12-29T11:40:17Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Tdmcl.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "This ‘Battle of the Sexes’ was unwatchable – we do not need it again",
+      "Abstract": "This ‘Battle of the Sexes’ was completely unwatchable – we do not need it again - An unfit Nick Kyrgios defeated the women’s No 1 Aryna Sabalenka 6-3 6-3 and the immediate calls for a rematch should worry her rivals on the WTA Tour",
+      "Url": "https://www.independent.co.uk/sport/tennis/kyrgios-sabalenka-battle-of-the-sexes-result-b2891214.html",
+      "ArticleUrl": "https://www.independent.co.uk/sport/tennis/kyrgios-sabalenka-battle-of-the-sexes-result-b2891214.html",
+      "ExternalUrl": "https://www.independent.co.uk/sport/tennis/kyrgios-sabalenka-battle-of-the-sexes-result-b2891214.html",
+      "PublishedDateTime": "2025-12-28T20:22:25Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Tb1Wj.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Tennis"
+      ],
+      "Sport": "Tennis",
       "TagEvaluationGroups": []
     }
   ]

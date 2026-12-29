@@ -1,5 +1,5 @@
 {
-  "Updated": "2026-12-28T19:46:41.225Z",
+  "Updated": "2026-12-29T02:46:18.948Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -611,16 +611,16 @@
           "id": "401873155",
           "name": "New York Giants at Detroit Lions",
           "date": "2026-12-29T01:15Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 8:15 PM EST",
-          "state": "pre",
+          "status": "Halftime",
+          "detail": "Halftime",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Detroit Lions",
             "short": "Lions",
             "abbreviation": "DET",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-            "score": "0",
+            "score": "14",
             "winner": false
           },
           "away": {
@@ -1037,16 +1037,16 @@
           "id": "401910207",
           "name": "New Orleans Pelicans at Toronto Raptors",
           "date": "2026-12-29T00:30Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 7:30 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "5:24 - 4th Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Toronto Raptors",
             "short": "Raptors",
             "abbreviation": "TOR",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-            "score": "0",
+            "score": "96",
             "winner": false
           },
           "away": {
@@ -1054,7 +1054,7 @@
             "short": "Pelicans",
             "abbreviation": "NO",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-            "score": "0",
+            "score": "77",
             "winner": false
           },
           "venue": "Scotiabank Arena"
@@ -1063,16 +1063,16 @@
           "id": "401910208",
           "name": "Cleveland Cavaliers at Boston Celtics",
           "date": "2026-12-29T01:00Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 8:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "5:29 - 3rd Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Boston Celtics",
             "short": "Celtics",
             "abbreviation": "BOS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-            "score": "0",
+            "score": "75",
             "winner": false
           },
           "away": {
@@ -1080,7 +1080,7 @@
             "short": "Cavaliers",
             "abbreviation": "CLE",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-            "score": "0",
+            "score": "74",
             "winner": false
           },
           "venue": "TD Garden"
@@ -1089,16 +1089,16 @@
           "id": "401910209",
           "name": "Golden State Warriors at Phoenix Suns",
           "date": "2026-12-29T02:00Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 9:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "7:46 - 2nd Quarter",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Phoenix Suns",
             "short": "Suns",
             "abbreviation": "PHX",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-            "score": "0",
+            "score": "32",
             "winner": false
           },
           "away": {
@@ -1106,7 +1106,7 @@
             "short": "Warriors",
             "abbreviation": "GS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-            "score": "0",
+            "score": "31",
             "winner": false
           },
           "venue": "Mortgage Matchup Center"
@@ -1577,24 +1577,24 @@
           "id": "401893012",
           "name": "Vegas Golden Knights at Minnesota Wild",
           "date": "2026-12-28T19:00Z",
-          "status": "In Progress",
-          "detail": "1:14 - 1st Period",
-          "state": "in",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final/OT",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Minnesota Wild",
             "short": "Wild",
             "abbreviation": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-            "score": "1",
-            "winner": false
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Vegas Golden Knights",
             "short": "Golden Knights",
             "abbreviation": "VGK",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "venue": "Grand Casino Arena"
@@ -1603,16 +1603,16 @@
           "id": "401893013",
           "name": "Detroit Red Wings at Buffalo Sabres",
           "date": "2026-12-29T00:00Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Buffalo Sabres",
             "short": "Sabres",
             "abbreviation": "BUF",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -1620,8 +1620,8 @@
             "short": "Red Wings",
             "abbreviation": "DET",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
-            "score": "0",
-            "winner": false
+            "score": "6",
+            "winner": true
           },
           "venue": "KeyBank Center"
         },
@@ -1629,16 +1629,16 @@
           "id": "401893014",
           "name": "Nashville Predators at Florida Panthers",
           "date": "2026-12-29T00:00Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 7:00 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "End of 3rd Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Florida Panthers",
             "short": "Panthers",
             "abbreviation": "FLA",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -1646,7 +1646,7 @@
             "short": "Predators",
             "abbreviation": "NSH",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "Amerant Bank Arena"
@@ -1655,24 +1655,24 @@
           "id": "401893015",
           "name": "Edmonton Oilers at Washington Capitals",
           "date": "2026-12-29T00:00Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Washington Capitals",
             "short": "Capitals",
             "abbreviation": "WSH",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-            "score": "0",
-            "winner": false
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Edmonton Oilers",
             "short": "Oilers",
             "abbreviation": "EDM",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "Capital One Arena"
@@ -1681,24 +1681,24 @@
           "id": "401893016",
           "name": "Tampa Bay Lightning at Carolina Hurricanes",
           "date": "2026-12-29T00:00Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 7:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Carolina Hurricanes",
             "short": "Hurricanes",
             "abbreviation": "CAR",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
-            "score": "0",
-            "winner": false
+            "score": "6",
+            "winner": true
           },
           "away": {
             "name": "Tampa Bay Lightning",
             "short": "Lightning",
             "abbreviation": "TB",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "venue": "Lenovo Center"
@@ -1707,10 +1707,10 @@
           "id": "401893017",
           "name": "San Jose Sharks at Winnipeg Jets",
           "date": "2026-12-29T01:00Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 8:00 PM EST",
-          "state": "pre",
-          "completed": false,
+          "status": "Final",
+          "detail": "Final",
+          "state": "post",
+          "completed": true,
           "home": {
             "name": "Winnipeg Jets",
             "short": "Jets",
@@ -1724,8 +1724,8 @@
             "short": "Sharks",
             "abbreviation": "SJ",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-            "score": "0",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
           "venue": "Canada Life Centre"
         },
@@ -1733,9 +1733,9 @@
           "id": "401893018",
           "name": "Los Angeles Kings at Vancouver Canucks",
           "date": "2026-12-29T02:30Z",
-          "status": "Scheduled",
-          "detail": "Mon, December 28th at 9:30 PM EST",
-          "state": "pre",
+          "status": "In Progress",
+          "detail": "18:52 - 1st Period",
+          "state": "in",
           "completed": false,
           "home": {
             "name": "Vancouver Canucks",
