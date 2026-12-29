@@ -1,19 +1,19 @@
 {
   "Value": [
     {
-      "Title": "I visited Costco for the first time and have one absolutely essential piece of advice",
-      "Abstract": "I've spent years watching other people's Costco hauls on TikTok. Now I've finally got my hands on a membership card and realised Costco is less a supermarket and more a test of your financial self-control",
-      "Url": "https://www.walesonline.co.uk/lifestyle/lifestyle-opinion/visited-costco-first-time-one-35055083",
-      "ArticleUrl": "https://www.walesonline.co.uk/lifestyle/lifestyle-opinion/visited-costco-first-time-one-35055083",
-      "ExternalUrl": "https://www.walesonline.co.uk/lifestyle/lifestyle-opinion/visited-costco-first-time-one-35055083",
-      "PublishedDateTime": "2026-12-29T02:31:00Z",
+      "Title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+      "Abstract": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’",
+      "Url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "ArticleUrl": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "ExternalUrl": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "PublishedDateTime": "2026-12-29T10:27:00Z",
       "Provider": {
-        "Name": "Wales Online",
-        "DisplayName": "Wales Online"
+        "Name": "The Guardian",
+        "DisplayName": "The Guardian"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvQj2.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kwpA3.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -23,181 +23,19 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Beef will be perfectly 'glossy' and fall apart if 1 simple ingredient is added to the pot",
-      "Abstract": "A chef shared his favourite beef stew recipe that slow-cooks to a rich, sticky glaze and leaves the meat perfectly fall-apart tender",
-      "Url": "https://www.walesonline.co.uk/whats-on/food-drink-news/how-to-make-beef-tender-35070146",
-      "ArticleUrl": "https://www.walesonline.co.uk/whats-on/food-drink-news/how-to-make-beef-tender-35070146",
-      "ExternalUrl": "https://www.walesonline.co.uk/whats-on/food-drink-news/how-to-make-beef-tender-35070146",
-      "PublishedDateTime": "2026-12-29T02:27:00Z",
-      "Provider": {
-        "Name": "Wales Online",
-        "DisplayName": "Wales Online"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvws1.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "I cancelled my ChatGPT, Perplexity, and Gemini subscriptions for Claude — and I should have sooner",
-      "Abstract": "Wish I did this sooner.",
-      "Url": "https://www.xda-developers.com/i-cancelled-my-chatgpt-perplexity-and-gemini-subscriptions-for-claude-and-i-should-have-sooner/",
-      "ArticleUrl": "https://www.xda-developers.com/i-cancelled-my-chatgpt-perplexity-and-gemini-subscriptions-for-claude-and-i-should-have-sooner/",
-      "ExternalUrl": "https://www.xda-developers.com/i-cancelled-my-chatgpt-perplexity-and-gemini-subscriptions-for-claude-and-i-should-have-sooner/",
-      "PublishedDateTime": "2026-12-28T14:30:21Z",
-      "Provider": {
-        "Name": "XDA Developers",
-        "DisplayName": "XDA Developers"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvcyf.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Britain forecast -11C in 9 consecutive day spell below freezing - 101 areas affected",
-      "Abstract": "Snow is expected to come to the UK over the New Year period, with very cold temperatures set to make the start of 2027 particularly wintry for millions of Brits",
-      "Url": "https://www.mirror.co.uk/news/uk-news/cold-forecast-uk-january-11c-38019087",
-      "ArticleUrl": "https://www.mirror.co.uk/news/uk-news/cold-forecast-uk-january-11c-38019087",
-      "ExternalUrl": "https://www.mirror.co.uk/news/uk-news/cold-forecast-uk-january-11c-38019087",
-      "PublishedDateTime": "2026-12-29T02:39:47Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kv7jG.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Ukraine's ground robots are taking on a deadly new role",
-      "Abstract": "Ukraine is fighting off Russia's jam-proof fiber-optic drones with armed ground robots, and new footage shows one making a midair grab",
-      "Url": "https://www.techradar.com/pro/a-ukrainian-robot-was-able-to-take-down-a-russian-drone-with-a-net-gun",
-      "ArticleUrl": "https://www.techradar.com/pro/a-ukrainian-robot-was-able-to-take-down-a-russian-drone-with-a-net-gun",
-      "ExternalUrl": "https://www.techradar.com/pro/a-ukrainian-robot-was-able-to-take-down-a-russian-drone-with-a-net-gun",
-      "PublishedDateTime": "2026-12-29T00:10:00Z",
-      "Provider": {
-        "Name": "TechRadar Pro",
-        "DisplayName": "TechRadar Pro"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j93RP.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Two-time Super Bowl champion is officially back with the Kansas City Chiefs",
-      "Abstract": "With the playoffs approaching, Andy Reid is adding championship experience by reuniting with a former key piece of the Chiefs’ dynasty.. The Kansas City Chiefs are smiling again, and now they are looking to the past to secure their future. After defeating the San Francisco 49ers 20-9 in Week 16, the team decided to bring back a familiar face: Justin Reid. The victory had the classic Kansas City feel. The Chiefs once again defeated a team coached...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/two-time-super-bowl-champion-is-officially-back-with-the-kansas-city-chiefs.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/two-time-super-bowl-champion-is-officially-back-with-the-kansas-city-chiefs.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/two-time-super-bowl-champion-is-officially-back-with-the-kansas-city-chiefs.html",
-      "PublishedDateTime": "2026-12-29T00:59:55Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Did Nick Bosa bring Taylor Swift into the trash talk that made Travis Kelce flip him off?",
-      "Abstract": "The Chiefs beat the 49ers, but the biggest story came after a fiery Kelce-Bosa exchange, and one alleged comment has everyone talking.. The Kansas City Chiefs defeated the San Francisco 49ers 20-9, but much of the conversation centered around a different matchup: Travis Kelce vs. Nick Bosa. And now, some fans on social media are claiming Taylor Swift’s name may have fueled the confrontation. Cameras caught the Chiefs tight end appearing to flash...",
-      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/did-nick-bosa-bring-taylor-swift-into-the-trash-talk-that-made-travis-kelce-flip-him-off.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/did-nick-bosa-bring-taylor-swift-into-the-trash-talk-that-made-travis-kelce-flip-him-off.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/29/did-nick-bosa-bring-taylor-swift-into-the-trash-talk-that-made-travis-kelce-flip-him-off.html",
-      "PublishedDateTime": "2026-12-29T02:25:18Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Kyiv hits missile factory in Russia amid warning of more attacks- Live",
-      "Abstract": "Ukraine-Russia war latest: Kyiv strikes missile factory inside Russia amid warning of ‘another massive attack’ - Russian foreign minister Sergei Lavrov rules out permanent ceasefire with Ukraine",
-      "Url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
-      "ArticleUrl": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
-      "ExternalUrl": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
-      "PublishedDateTime": "2026-12-28T15:54:53Z",
-      "Provider": {
-        "Name": "The Independent",
-        "DisplayName": "The Independent"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ku7uR.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Trump picks team for new 'Super Intelligence Force' to lead the charge on AI",
-      "Abstract": "The new taskforce will be in charge of coordinating the government's engagement with religious organizations, providers, consumers and AI companies.",
-      "Url": "https://www.dailymail.com/news/article-16182119/Trump-Super-Intelligence-Force-lead-charge-AI.html",
-      "ArticleUrl": "https://www.dailymail.com/news/article-16182119/Trump-Super-Intelligence-Force-lead-charge-AI.html",
-      "ExternalUrl": "https://www.dailymail.com/news/article-16182119/Trump-Super-Intelligence-Force-lead-charge-AI.html",
-      "PublishedDateTime": "2026-10-04T16:03:38Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2dy3tU.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [],
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "‘Epic’ Lytham Festival in store next summer as Robbie Williams and Fatboy Slim among the headline acts",
-      "Abstract": "“Lytham Festival 2027 is going to be epic”",
-      "Url": "https://www.blackpoolgazette.co.uk/news/19-pictures-as-we-look-back-at-lytham-festival-2026-and-forward-to-robbie-williams-and-others-in-2027-9510841",
-      "ArticleUrl": "https://www.blackpoolgazette.co.uk/news/19-pictures-as-we-look-back-at-lytham-festival-2026-and-forward-to-robbie-williams-and-others-in-2027-9510841",
-      "ExternalUrl": "https://www.blackpoolgazette.co.uk/news/19-pictures-as-we-look-back-at-lytham-festival-2026-and-forward-to-robbie-williams-and-others-in-2027-9510841",
-      "PublishedDateTime": "2026-12-29T02:30:37Z",
+      "Title": "Converted 3-bed chalet-style Lytham home with quirky spacious design and private garden for sale",
+      "Abstract": "This place is lovely!",
+      "Url": "https://www.blackpoolgazette.co.uk/news/converted-3-bed-chalet-style-lytham-home-with-quirky-spacious-design-and-private-garden-for-sale-9508800",
+      "ArticleUrl": "https://www.blackpoolgazette.co.uk/news/converted-3-bed-chalet-style-lytham-home-with-quirky-spacious-design-and-private-garden-for-sale-9508800",
+      "ExternalUrl": "https://www.blackpoolgazette.co.uk/news/converted-3-bed-chalet-style-lytham-home-with-quirky-spacious-design-and-private-garden-for-sale-9508800",
+      "PublishedDateTime": "2026-12-29T10:16:42Z",
       "Provider": {
         "Name": "Blackpool Gazette",
         "DisplayName": "Blackpool Gazette"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gJO9r.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBTlU.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -207,19 +45,173 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Widow who discovered husband spent all his money now taking his ashes to do things he hated",
-      "Abstract": "Katie Maclean-Peters, 64, has taken her late husband Dave to a drag brunch, a gay bar, the gym and a musical after discovering he had left her without the savings he had promised her.",
-      "Url": "https://www.dailymail.com/news/article-16397967/Widow-discovered-husband-spent-money-died-heart-attack-taking-ashes-things-hated-punish-him.html",
-      "ArticleUrl": "https://www.dailymail.com/news/article-16397967/Widow-discovered-husband-spent-money-died-heart-attack-taking-ashes-things-hated-punish-him.html",
-      "ExternalUrl": "https://www.dailymail.com/news/article-16397967/Widow-discovered-husband-spent-money-died-heart-attack-taking-ashes-things-hated-punish-him.html",
-      "PublishedDateTime": "2026-12-29T01:59:00Z",
+      "Title": "Bank’s popular savings challenge returns for 2027 — but with new rules",
+      "Abstract": "Bank’s popular savings challenge returns for 2027 — but with new rules -",
+      "Url": "https://www.independent.co.uk/bulletin/news/monzo-challenge-2027-new-rules-b3109482.html",
+      "ArticleUrl": "https://www.independent.co.uk/bulletin/news/monzo-challenge-2027-new-rules-b3109482.html",
+      "ExternalUrl": "https://www.independent.co.uk/bulletin/news/monzo-challenge-2027-new-rules-b3109482.html",
+      "PublishedDateTime": "2026-12-29T10:24:06Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1U8dNZ.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "British woman, 25, missing in LA had lost passport and phone",
+      "Abstract": "British woman, 25, missing in LA had lost passport and phone -",
+      "Url": "https://www.independent.co.uk/bulletin/news/danielle-weightman-missing-santa-monica-b3109476.html",
+      "ArticleUrl": "https://www.independent.co.uk/bulletin/news/danielle-weightman-missing-santa-monica-b3109476.html",
+      "ExternalUrl": "https://www.independent.co.uk/bulletin/news/danielle-weightman-missing-santa-monica-b3109476.html",
+      "PublishedDateTime": "2026-12-29T10:24:02Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kxpi0.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Five things you can do now to improve your finances in 2027",
+      "Abstract": "Five things you can do right now to improve your finances in 2027 -",
+      "Url": "https://www.independent.co.uk/bulletin/news/pension-savings-debt-interest-rates-b3109488.html",
+      "ArticleUrl": "https://www.independent.co.uk/bulletin/news/pension-savings-debt-interest-rates-b3109488.html",
+      "ExternalUrl": "https://www.independent.co.uk/bulletin/news/pension-savings-debt-interest-rates-b3109488.html",
+      "PublishedDateTime": "2026-12-29T10:23:42Z",
+      "Provider": {
+        "Name": "The Independent",
+        "DisplayName": "The Independent"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kwHS5.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Aldi gives new update affecting all UK stores 'until Thursday'",
+      "Abstract": "Shoppers have just 48 hours",
+      "Url": "https://www.bristolpost.co.uk/news/uk-world-news/aldi-gives-new-update-affecting-11295136",
+      "ArticleUrl": "https://www.bristolpost.co.uk/news/uk-world-news/aldi-gives-new-update-affecting-11295136",
+      "ExternalUrl": "https://www.bristolpost.co.uk/news/uk-world-news/aldi-gives-new-update-affecting-11295136",
+      "PublishedDateTime": "2026-12-29T10:20:37Z",
+      "Provider": {
+        "Name": "Bristol Live",
+        "DisplayName": "Bristol Live"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kxrK7.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Letby defence expert demands ‘defamatory’ paper be retracted",
+      "Abstract": "Letby defence expert demands ‘defamatory’ paper be retracted",
+      "Url": "https://www.telegraph.co.uk/news/2026/12/28/letby-defence-expert-demands-defamatory-paper-be-retracted/",
+      "ArticleUrl": "https://www.telegraph.co.uk/news/2026/12/28/letby-defence-expert-demands-defamatory-paper-be-retracted/",
+      "ExternalUrl": "https://www.telegraph.co.uk/news/2026/12/28/letby-defence-expert-demands-defamatory-paper-be-retracted/",
+      "PublishedDateTime": "2026-12-28T16:19:14Z",
+      "Provider": {
+        "Name": "The Telegraph",
+        "DisplayName": "The Telegraph"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktJC5.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "PSG ramp up talks with record-breaking star amid Arsenal, Chelsea, Liverpool interest",
+      "Abstract": "Arsenal, Chelsea and Liverpool are all showing interest in the record-breaking PSG star, but Luis Enrique's side are fighting to keep hold of him",
+      "Url": "https://www.teamtalk.com/news/psg-push-warren-zaire-emery-contract-talks-arsenal-chelsea-liverpool-monitor-midfielder",
+      "ArticleUrl": "https://www.teamtalk.com/news/psg-push-warren-zaire-emery-contract-talks-arsenal-chelsea-liverpool-monitor-midfielder",
+      "ExternalUrl": "https://www.teamtalk.com/news/psg-push-warren-zaire-emery-contract-talks-arsenal-chelsea-liverpool-monitor-midfielder",
+      "PublishedDateTime": "2026-12-29T09:43:31Z",
+      "Provider": {
+        "Name": "TEAMtalk",
+        "DisplayName": "TEAMtalk"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kxhqc.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Man Utd reach final decision on Dorgu exit as Romano names two ‘priority’ signings",
+      "Abstract": "Fabrizio Romano has confirmed whether United will let Patrick Dorgu leave in January, while also revealing their two 'priority' signings",
+      "Url": "https://www.teamtalk.com/manchester-united/man-utd-transfers-fabrizio-romano-reach-final-decision-patrick-dorgu-exit-priority-signings",
+      "ArticleUrl": "https://www.teamtalk.com/manchester-united/man-utd-transfers-fabrizio-romano-reach-final-decision-patrick-dorgu-exit-priority-signings",
+      "ExternalUrl": "https://www.teamtalk.com/manchester-united/man-utd-transfers-fabrizio-romano-reach-final-decision-patrick-dorgu-exit-priority-signings",
+      "PublishedDateTime": "2026-12-29T09:32:56Z",
+      "Provider": {
+        "Name": "TEAMtalk",
+        "DisplayName": "TEAMtalk"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kxk6Q.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Will this rein in Oxford Street's reckless riders? Sadiq Khan to unveil cycle lane in latest revamp",
+      "Abstract": "More than 250 reckless riders a week are ignoring requests to stop from Transport for London (TfL) enforcement officers, the Daily Mail revealed last week.",
+      "Url": "https://www.dailymail.com/news/article-16399061/Will-rein-Oxford-Streets-reckless-riders-Sadiq-Khan-unveil-cycle-lane-shopping-hubs-latest-revamp-following-150m-pedestrian-zone.html",
+      "ArticleUrl": "https://www.dailymail.com/news/article-16399061/Will-rein-Oxford-Streets-reckless-riders-Sadiq-Khan-unveil-cycle-lane-shopping-hubs-latest-revamp-following-150m-pedestrian-zone.html",
+      "ExternalUrl": "https://www.dailymail.com/news/article-16399061/Will-rein-Oxford-Streets-reckless-riders-Sadiq-Khan-unveil-cycle-lane-shopping-hubs-latest-revamp-following-150m-pedestrian-zone.html",
+      "PublishedDateTime": "2026-12-29T09:49:39Z",
       "Provider": {
         "Name": "Daily Mail",
         "DisplayName": "Daily Mail"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvoSK.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kxoYL.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -229,19 +221,41 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Thousands protest river pollution from Chile copper mine",
-      "Abstract": "Thousands of protesters gathered in the Chilean capital on Monday to demonstrate against global mining company Anglo American over river pollution from a massive copper mine, according to AFP journalists at the scene. Anglo American's global director, Duncan Wanblad, said on Monday that they \"fully recognize the seriousness of this incident\" and \"its impact on people.\"",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2kvu34",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kvu34",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kvu34",
-      "PublishedDateTime": "2026-12-29T02:19:41Z",
+      "Title": "Poundstretcher on brink as 3,000 jobs and 300 UK stores at risk",
+      "Abstract": "It is reportedly in trouble",
+      "Url": "https://www.bristolpost.co.uk/news/uk-world-news/poundstretcher-brink-3000-jobs-300-11295007",
+      "ArticleUrl": "https://www.bristolpost.co.uk/news/uk-world-news/poundstretcher-brink-3000-jobs-300-11295007",
+      "ExternalUrl": "https://www.bristolpost.co.uk/news/uk-world-news/poundstretcher-brink-3000-jobs-300-11295007",
+      "PublishedDateTime": "2026-12-29T09:03:56Z",
       "Provider": {
-        "Name": "AFP",
-        "DisplayName": "AFP"
+        "Name": "Bristol Live",
+        "DisplayName": "Bristol Live"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvQcR.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kwTzO.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [],
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "New laws come into force for all workers including 'six month rule' on Friday",
+      "Abstract": "A new law comes into force on 1 January 2027 that will impact all workers in the UK, including compensation",
+      "Url": "https://www.bristolpost.co.uk/news/uk-world-news/new-laws-come-force-workers-11294965",
+      "ArticleUrl": "https://www.bristolpost.co.uk/news/uk-world-news/new-laws-come-force-workers-11294965",
+      "ExternalUrl": "https://www.bristolpost.co.uk/news/uk-world-news/new-laws-come-force-workers-11294965",
+      "PublishedDateTime": "2026-12-29T07:47:49Z",
+      "Provider": {
+        "Name": "Bristol Live",
+        "DisplayName": "Bristol Live"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kwkom.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
