@@ -1,29 +1,290 @@
 {
-  "Updated": "2026-12-29T23:52:24.055Z",
+  "Updated": "2026-12-30T05:02:07.787Z",
   "Value": [
     {
-      "Title": "Cambridge extend unbeaten league run to nine matches with win at Chesterfield",
-      "Abstract": "Shane McLoughlin’s goal just before the interval gave the visitors the points.",
-      "Url": "https://content.api.pressassociation.io/v1/item/006ebbf2-9cd8-4d06-aafe-2171ebc3af6d",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/006ebbf2-9cd8-4d06-aafe-2171ebc3af6d",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/006ebbf2-9cd8-4d06-aafe-2171ebc3af6d",
-      "PublishedDateTime": "2025-12-29T22:09:24Z",
+      "Title": "Cricket-New Zealand to chase 201 runs for victory in third test v Australia",
+      "Abstract": "MELBOURNE, Dec 30 (Reuters) - Australia set New Zealand a chase of 201 runs to claim a series-sealing win in the third test in Melbourne on Wednesday after being bowled out for 346 in their second innings before tea on day five. • New Zealand, who lead the series 1-0, have 45 overs to reach the victory target, needing a run-rate of nearly 4.5 runs an over. A rain-break straight after lunch",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2kAl1a",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kAl1a",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kAl1a",
+      "PublishedDateTime": "2026-12-30T04:17:49Z",
       "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
+        "Name": "Reuters",
+        "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Tf4CS.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzQhc.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Premier League"
+        "Cricket"
       ],
-      "Sport": "Premier League",
+      "Sport": "Cricket",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Troubled NFL star Bucky Irving teases 2027 return after waffling on retirement",
+      "Abstract": "Talented running back and NFL star Bucky Irving may be done with the Tampa Bay Buccaneers, but he's not finished with football, according to his latest Instagram post.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16401131/Troubled-NFL-star-Bucky-Irving-teases-2027-return-waffling-retirement-saying-playing-Buccaneers.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16401131/Troubled-NFL-star-Bucky-Irving-teases-2027-return-waffling-retirement-saying-playing-Buccaneers.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16401131/Troubled-NFL-star-Bucky-Irving-teases-2027-return-waffling-retirement-saying-playing-Buccaneers.html",
+      "PublishedDateTime": "2026-12-30T04:26:53Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kAqfW.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Why eight Manchester United players could be missing from squad vs Sunderland",
+      "Abstract": "Man United play Sunderland in the Premier League tonight and they will be without a host of first-team stars.",
+      "Url": "https://www.manchestereveningnews.co.uk/sport/football/eight-manchester-united-players-could-35116175",
+      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/eight-manchester-united-players-could-35116175",
+      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/eight-manchester-united-players-could-35116175",
+      "PublishedDateTime": "2026-12-30T04:15:00Z",
+      "Provider": {
+        "Name": "Manchester Evening News",
+        "DisplayName": "Manchester Evening News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzRzI.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "De Zerbi claims two Tottenham stars had a great game but he didn't like one thing",
+      "Abstract": "Here's every word the Tottenham Hotspur head coach said after the draw against Brighton in the Premier League on Tuesday",
+      "Url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/de-zerbi-claims-two-tottenham-35116619",
+      "ArticleUrl": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/de-zerbi-claims-two-tottenham-35116619",
+      "ExternalUrl": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/de-zerbi-claims-two-tottenham-35116619",
+      "PublishedDateTime": "2026-12-29T22:21:50Z",
+      "Provider": {
+        "Name": "Football London",
+        "DisplayName": "Football London"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kyTzC.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Manchester United predicted line-up vs Sunderland as Mauricio Pochettino forced into change",
+      "Abstract": "Man United will look to end the year on a high tonight when they face Sunderland at Old Trafford in the Premier League.",
+      "Url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-predicted-line-up-35113547",
+      "ArticleUrl": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-predicted-line-up-35113547",
+      "ExternalUrl": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-predicted-line-up-35113547",
+      "PublishedDateTime": "2026-12-30T04:00:00Z",
+      "Provider": {
+        "Name": "Manchester Evening News",
+        "DisplayName": "Manchester Evening News"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kA12t.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "LeBron James fires back with zero hesitation after critics come after Savannah James",
+      "Abstract": "The “King” came to his wife’s defense with a brutal response after Savannah became the center of controversy.. You can criticize plenty of things about LeBron James, but going after his family is a different game. The Philadelphia 76ers star came to the defense of Savannah James with a message that left little room for interpretation. “No one outside this family gets to decide who we are. Their ignorance is loud,” James wrote. “Our love is...",
+      "Url": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/30/lebron-james-fires-back-with-zero-hesitation-after-critics-come-after-savannah-james.html",
+      "ArticleUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/30/lebron-james-fires-back-with-zero-hesitation-after-critics-come-after-savannah-james.html",
+      "ExternalUrl": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/12/30/lebron-james-fires-back-with-zero-hesitation-after-critics-come-after-savannah-james.html",
+      "PublishedDateTime": "2026-12-30T04:06:44Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NBA"
+      ],
+      "Sport": "NBA",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Colin Cowherd predicts a nightmare for the Pittsburgh Steelers after Aaron Rodgers’ drama",
+      "Abstract": "Colin Cowherd issued a frightening Steelers prediction, claiming the franchise could disappear from relevance for years.. In Pittsburgh, the pain is no longer just about the present — the future is starting to become a real concern. Another chaotic week under Mike McCarthy has led Colin Cowherd to paint a troubling picture for the Steelers. Sunday’s 16-6 loss to the Carolina Panthers made the team look completely lost. Quarterback Will Howard...",
+      "Url": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/30/colin-cowherd-predicts-nightmare-for-the-pittsburgh-steelers-after-aaron-rodgers-drama.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/30/colin-cowherd-predicts-nightmare-for-the-pittsburgh-steelers-after-aaron-rodgers-drama.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/pittsburgh-steelers/2026/12/30/colin-cowherd-predicts-nightmare-for-the-pittsburgh-steelers-after-aaron-rodgers-drama.html",
+      "PublishedDateTime": "2026-12-30T02:54:58Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Former NFL player dead at 38 as the Atlanta Falcons pay tribute",
+      "Abstract": "Born in Liberia, the linebacker was drafted by the Falcons in 2012. They selected him in the fifth round out of Troy.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16400857/jonathan-massaquoi-atlanta-falcons-death.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16400857/jonathan-massaquoi-atlanta-falcons-death.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16400857/jonathan-massaquoi-atlanta-falcons-death.html",
+      "PublishedDateTime": "2026-12-30T00:25:56Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kAmTz.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Angry Bears coach Ben Johnson begs NFL to 'do what's right' after Packers star's controversial act",
+      "Abstract": "Chicago Bears coach Ben Johnson has implored the NFL to 'do what's right' after it emerged Green Bay Packers star Zaire Franklin will not be suspended for his controversial act on Kyle Monangai.",
+      "Url": "https://www.dailymail.com/sport/nfl/article-16400703/Angry-Bears-coach-Ben-Johnson-begs-NFL-whats-right-Packers-stars-controversial-act-left-key-player-injured.html",
+      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16400703/Angry-Bears-coach-Ben-Johnson-begs-NFL-whats-right-Packers-stars-controversial-act-left-key-player-injured.html",
+      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16400703/Angry-Bears-coach-Ben-Johnson-begs-NFL-whats-right-Packers-stars-controversial-act-left-key-player-injured.html",
+      "PublishedDateTime": "2026-12-30T00:04:53Z",
+      "Provider": {
+        "Name": "Daily Mail",
+        "DisplayName": "Daily Mail"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzAMS.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "NFL"
+      ],
+      "Sport": "NFL",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Travis Kelce predicted to cut ties with the Chiefs and walk straight into the broadcast booth",
+      "Abstract": "Travis Kelce could be preparing for life after football, with a shocking prediction sending him straight from the Chiefs to ESPN’s broadcast booth.. Travis Kelce’s next big battle could happen away from the field: stay with the Kansas City Chiefs or fully embrace a future in the media. Retirement is a real possibility for 2027, and the offers waiting for him could become increasingly difficult to ignore. The success of New Heights, the podcast...",
+      "Url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/30/travis-kelce-predicted-to-cut-ties-with-the-chiefs-and-walk-straight-into-the-broadcast-booth.html",
+      "ArticleUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/30/travis-kelce-predicted-to-cut-ties-with-the-chiefs-and-walk-straight-into-the-broadcast-booth.html",
+      "ExternalUrl": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/30/travis-kelce-predicted-to-cut-ties-with-the-chiefs-and-walk-straight-into-the-broadcast-booth.html",
+      "PublishedDateTime": "2026-12-30T01:52:39Z",
+      "Provider": {
+        "Name": "MARCA",
+        "DisplayName": "MARCA"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k5ILr.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Supercomputer Predicts Full 2026-27 Premier League Table",
+      "Abstract": "The Supercomputer has crunched the numbers and predicted the entire 2026-27 Premier League table in full",
+      "Url": "https://www.givemesport.com/supercomputer-predicts-2026-27-premier-league-table/",
+      "ArticleUrl": "https://www.givemesport.com/supercomputer-predicts-2026-27-premier-league-table/",
+      "ExternalUrl": "https://www.givemesport.com/supercomputer-predicts-2026-27-premier-league-table/",
+      "PublishedDateTime": "2026-12-29T22:45:50Z",
+      "Provider": {
+        "Name": "GiveMeSport",
+        "DisplayName": "GiveMeSport"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jq9aS.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
+      "TagEvaluationGroups": []
+    },
+    {
+      "Title": "Everton player ratings as Charly Alcaraz and three others 8/10 in impressive Man City draw",
+      "Abstract": "Everton player ratings from the 0-0 Premier League draw with Manchester City at Hill Dickinson Stadium",
+      "Url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-player-ratings-man-city-35116518",
+      "ArticleUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-player-ratings-man-city-35116518",
+      "ExternalUrl": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-player-ratings-man-city-35116518",
+      "PublishedDateTime": "2026-12-29T22:19:30Z",
+      "Provider": {
+        "Name": "Liverpool Echo",
+        "DisplayName": "Liverpool Echo"
+      },
+      "Images": [
+        {
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kz0Pt.img?w=1200&h=675&q=80",
+          "Width": 1200,
+          "Height": 675,
+          "Quality": 80
+        }
+      ],
+      "Categories": [
+        "Football"
+      ],
+      "Sport": "Football",
       "TagEvaluationGroups": []
     },
     {
@@ -52,94 +313,37 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Callum Paterson scores second-half equaliser as MK Dons earn Notts County point",
-      "Abstract": "Tom Iorpenda put Notts County ahead late in the first half, before Paterson’s 70th-minute strike earned a point.",
-      "Url": "https://content.api.pressassociation.io/v1/item/899d9ff5-740f-4be8-961e-2358ace9db73",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/899d9ff5-740f-4be8-961e-2358ace9db73",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/899d9ff5-740f-4be8-961e-2358ace9db73",
-      "PublishedDateTime": "2025-12-29T22:25:10Z",
+      "Title": "Freak waves, two boats involved: 25-year-old Santos goalkeeper Diogenes Vinicius missing at sea",
+      "Abstract": "Tragedy in Brazil and moments of anxiety for the club: two women and a newborn baby have died, 25 people involved and injured",
+      "Url": "https://www.gazzetta.it/en/football/international-football/30-12-2026/santos-goalkeeper-diogenes-vinicius-missing-at-sea.shtml",
+      "ArticleUrl": "https://www.gazzetta.it/en/football/international-football/30-12-2026/santos-goalkeeper-diogenes-vinicius-missing-at-sea.shtml",
+      "ExternalUrl": "https://www.gazzetta.it/en/football/international-football/30-12-2026/santos-goalkeeper-diogenes-vinicius-missing-at-sea.shtml",
+      "PublishedDateTime": "2026-12-30T00:36:46Z",
       "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
+        "Name": "La Gazzetta dello Sport EN",
+        "DisplayName": "La Gazzetta dello Sport EN"
       },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Tf1Mu.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
+      "Images": [],
       "Categories": [
-        "Premier League"
+        "La Liga"
       ],
-      "Sport": "Premier League",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Martin Paterson admits ‘football can be cruel’ after Wigan’s late leveller",
-      "Abstract": "Notts County were pegged back in the fifth minute of stoppage time.",
-      "Url": "https://content.api.pressassociation.io/v1/item/6d0f1a0d-8e5d-4a52-8bdf-adc17dd85cc8",
-      "ArticleUrl": "https://content.api.pressassociation.io/v1/item/6d0f1a0d-8e5d-4a52-8bdf-adc17dd85cc8",
-      "ExternalUrl": "https://content.api.pressassociation.io/v1/item/6d0f1a0d-8e5d-4a52-8bdf-adc17dd85cc8",
-      "PublishedDateTime": "2026-12-29T23:34:17Z",
-      "Provider": {
-        "Name": "PA Sport",
-        "DisplayName": "PA Sport"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzxX8.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Man City open door for Arsenal with Everton stalemate as Gianluigi Donnarumma axed",
-      "Abstract": "EVERTON 0-0 MANCHESTER CITY: The former Premier League champions failed to put pressure on Arsenal ahead of their showdown with Fulham on Wednesday night",
-      "Url": "https://www.mirror.co.uk/sport/football/match-reports/man-city-everton-highlights-donnarumma-38022018",
-      "ArticleUrl": "https://www.mirror.co.uk/sport/football/match-reports/man-city-everton-highlights-donnarumma-38022018",
-      "ExternalUrl": "https://www.mirror.co.uk/sport/football/match-reports/man-city-everton-highlights-donnarumma-38022018",
-      "PublishedDateTime": "2026-12-29T23:07:22Z",
-      "Provider": {
-        "Name": "Mirror",
-        "DisplayName": "Mirror"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kz12c.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
+      "Sport": "La Liga",
       "TagEvaluationGroups": []
     },
     {
       "Title": "Soccer-Man City held by Everton after goalkeeper Donnarumma dropped",
       "Abstract": "LIVERPOOL, England, Dec 29 (Reuters) - Manchester City missed the chance to close to within one point of Premier League leaders Arsenal as they drew 0-0 at Everton on Tuesday after first-choice goalkeeper Gianluigi Donnarumma was dropped to the bench. Italian Donnarumma, guilty of a spate of costly errors recently, was replaced by Geronimo Rulli, who made his Premier League debut and was kept",
-      "Url": "https://www.msn.com/en-gb/news/ar-AA2kyYGJ",
-      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kyYGJ",
-      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kyYGJ",
-      "PublishedDateTime": "2026-12-29T23:00:28Z",
+      "Url": "https://www.msn.com/en-gb/news/ar-AA2kzbwF",
+      "ArticleUrl": "https://www.msn.com/en-gb/news/ar-AA2kzbwF",
+      "ExternalUrl": "https://www.msn.com/en-gb/news/ar-AA2kzbwF",
+      "PublishedDateTime": "2026-12-30T00:29:42Z",
       "Provider": {
         "Name": "Reuters",
         "DisplayName": "Reuters"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kyvbT.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzKIR.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
@@ -152,235 +356,49 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Two boyfriends got hate for a stadium kiss. Their football club had the perfect answer",
-      "Abstract": "Alejandro Vigara and Álvaro Cabezas love each other and they love Athletic Club, the football team from Bilbao. So on their first trip together to its stadium, San Mamés, they had a kiss and posted the photo. “I thought, ‘He’s my partner, so come on, a kiss at San Mamés,’” Alejandro told C5N, speaking in Spanish. That was in May 2025. The picture reached about a million people, and on X it brought “a flood of hatred and insults”. By his count,...",
-      "Url": "https://www.thepinknews.com/2026/12/29/athletic-club-couple-stadium-kiss/",
-      "ArticleUrl": "https://www.thepinknews.com/2026/12/29/athletic-club-couple-stadium-kiss/",
-      "ExternalUrl": "https://www.thepinknews.com/2026/12/29/athletic-club-couple-stadium-kiss/",
-      "PublishedDateTime": "2026-12-29T22:55:50Z",
-      "Provider": {
-        "Name": "PinkNews",
-        "DisplayName": "PinkNews"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzxT0.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-      "Abstract": "What a career Anthony Davis has had. Only a few dozen players in the history of the NBA can claim to be better than him, but even fewer can match his time in the league for twists and turns. He began as a much-hyped prodigy, sporting such a remarkable unibrow that it spawned a nickname. He began his career on the New Orleans Hornets. (Not a typo!) Somewhere in there, Charles Barkley gave him the additional moniker “Street Clothes”, for how often...",
-      "Url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
-      "ArticleUrl": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
-      "ExternalUrl": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
-      "PublishedDateTime": "2026-12-29T21:59:32Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzHrM.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NBA"
-      ],
-      "Sport": "NBA",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "George Pickens benching reportedly tied to sneaking women into team hotel",
-      "Abstract": "George Pickens denied the report, but a wild allegation about his Cowboys benchings has sparked a major controversy in Dallas.. The mystery surrounding George Pickens exploded beyond the walls of The Star. The Dallas Cowboys had kept the details behind his disciplinary issues private, but a new report placed the wide receiver at the center of controversy — and he quickly fired back. NFL Network reporter Jane Slater claimed Tuesday on The Rich...",
-      "Url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/30/george-pickens-benching-reportedly-tied-to-sneaking-women-into-team-hotel.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/30/george-pickens-benching-reportedly-tied-to-sneaking-women-into-team-hotel.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/30/george-pickens-benching-reportedly-tied-to-sneaking-women-into-team-hotel.html",
-      "PublishedDateTime": "2026-12-29T23:08:59Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "Abstract": "Arteta says more game-time will help Dowman Max Dowman’s chances of playing a significant role in Arsenal’s title defence have been boosted after Mikel Arteta predicted the talented teenager would flourish if given more opportunities. Dowman will celebrate his 17th birthday on New Year’s Eve, when a pre-agreement for his first professional contract comes into effect. He made his second Premier League start in the draw against Crystal Palace on...",
-      "Url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "PublishedDateTime": "2026-12-29T23:15:20Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kyvMw.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
-      "Abstract": "Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style. Leeds are sitting in the Champions League places and are coping with that pressure. James Justin and Nico Elvedi added goals before the break, before Anton...",
-      "Url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
-      "PublishedDateTime": "2026-12-29T21:37:02Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzFjx.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "NFL insider: Cowboys' George Pickens was benched for 'sneaking women into team hotel'",
-      "Abstract": "George Pickens's mysterious benching to start Dallas' Week 15 game against the Los Angeles Rams was punishment, in part, for sneaking out the hotel, an NFL insider is reporting.",
-      "Url": "https://www.dailymail.com/sport/nfl/article-16400501/Cowboys-star-George-Pickens-snuck-women-hotel-NFL.html",
-      "ArticleUrl": "https://www.dailymail.com/sport/nfl/article-16400501/Cowboys-star-George-Pickens-snuck-women-hotel-NFL.html",
-      "ExternalUrl": "https://www.dailymail.com/sport/nfl/article-16400501/Cowboys-star-George-Pickens-snuck-women-hotel-NFL.html",
-      "PublishedDateTime": "2026-12-29T22:46:41Z",
-      "Provider": {
-        "Name": "Daily Mail",
-        "DisplayName": "Daily Mail"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kziGe.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
-      "Abstract": "A man has been arrested on suspicion of murdering a woman who was found dead at a home in southeast London.",
-      "Url": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
-      "ArticleUrl": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
-      "ExternalUrl": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
-      "PublishedDateTime": "2026-12-29T09:18:00Z",
+      "Title": "'Wonderful and humbling': Stars react to New Year Honours - as Idris Elba among those knighted",
+      "Abstract": "Idris Elba, ice dancers Jayne Torvill and Christopher Dean, as well as England's victorious women's football and rugby teams, are among 1,157 people recognised in the New Year Honours list.",
+      "Url": "https://news.sky.com/story/new-year-honours-idris-elba-torvill-and-dean-and-lionesses-among-those-recognised-in-latest-list-13488303",
+      "ArticleUrl": "https://news.sky.com/story/new-year-honours-idris-elba-torvill-and-dean-and-lionesses-among-those-recognised-in-latest-list-13488303",
+      "ExternalUrl": "https://news.sky.com/story/new-year-honours-idris-elba-torvill-and-dean-and-lionesses-among-those-recognised-in-latest-list-13488303",
+      "PublishedDateTime": "2025-12-29T14:16:00Z",
       "Provider": {
         "Name": "Sky News",
         "DisplayName": "Sky News"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kyNtZ.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Thc81.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
       "Categories": [
-        "Tennis"
+        "Rugby"
       ],
-      "Sport": "Tennis",
+      "Sport": "Rugby",
       "TagEvaluationGroups": []
     },
     {
-      "Title": "The Premier League table since Daniel Farke changed Leeds’ formation to 3-5-2",
-      "Abstract": "What a run Leeds United have been on.",
-      "Url": "https://www.planetfootball.com/leeds-united/premier-league-table-leeds-changed-3-5-2-formation",
-      "ArticleUrl": "https://www.planetfootball.com/leeds-united/premier-league-table-leeds-changed-3-5-2-formation",
-      "ExternalUrl": "https://www.planetfootball.com/leeds-united/premier-league-table-leeds-changed-3-5-2-formation",
-      "PublishedDateTime": "2026-12-29T22:15:00Z",
-      "Provider": {
-        "Name": "Planet Football",
-        "DisplayName": "Planet Football"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ceHGH.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Tributes paid to tennis chairperson, 69, found dead at home",
-      "Abstract": "Tributes paid to tennis chairperson found dead as man, 43, arrested on suspicion of murder -",
-      "Url": "https://www.independent.co.uk/bulletin/news/dulwich-melanie-carew-death-murder-arrest-b3109843.html",
-      "ArticleUrl": "https://www.independent.co.uk/bulletin/news/dulwich-melanie-carew-death-murder-arrest-b3109843.html",
-      "ExternalUrl": "https://www.independent.co.uk/bulletin/news/dulwich-melanie-carew-death-murder-arrest-b3109843.html",
-      "PublishedDateTime": "2026-12-29T23:06:35Z",
+      "Title": "NI nationalist footballers told to have a British passport to play for province",
+      "Abstract": "NI nationalist footballers told to have a British passport to play for province - Comments by the world government football body Fifa alarmed officials",
+      "Url": "https://www.independent.co.uk/news/uk/home-news/fifa-peter-hain-northern-ireland-british-minister-b3109871.html",
+      "ArticleUrl": "https://www.independent.co.uk/news/uk/home-news/fifa-peter-hain-northern-ireland-british-minister-b3109871.html",
+      "ExternalUrl": "https://www.independent.co.uk/news/uk/home-news/fifa-peter-hain-northern-ireland-british-minister-b3109871.html",
+      "PublishedDateTime": "2026-12-30T00:01:00Z",
       "Provider": {
         "Name": "The Independent",
         "DisplayName": "The Independent"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kyTLq.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzPr9.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
-      "Categories": [
-        "Tennis"
-      ],
-      "Sport": "Tennis",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "City held as Arsenal can pull clear: Leeds hit five, Spurs entertain but draw with Brighton",
-      "Abstract": "Premier League matchday 18 early matches: Donnarumma benched, Rulli stops everything in 0-0 with Everton. De Zerbi pleased with the performance, but it ends 1-1 against third-placed Brighton. Hull swept aside at home",
-      "Url": "https://www.gazzetta.it/en/football/premier-league/29-12-2026/premier-league-everton-0-0-man-city-tottenham-1-1-brighton.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/premier-league/29-12-2026/premier-league-everton-0-0-man-city-tottenham-1-1-brighton.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/premier-league/29-12-2026/premier-league-everton-0-0-man-city-tottenham-1-1-brighton.shtml",
-      "PublishedDateTime": "2026-12-29T22:53:24Z",
-      "Provider": {
-        "Name": "La Gazzetta dello Sport EN",
-        "DisplayName": "La Gazzetta dello Sport EN"
-      },
-      "Images": [],
       "Categories": [
         "Football"
       ],
@@ -388,85 +406,24 @@
       "TagEvaluationGroups": []
     },
     {
-      "Title": "Manchester City drop Donnarumma then two points at improved Everton",
-      "Abstract": "A stalemate suited neither Manchester City’s nor Everton’s immediate aims at opposite ends of the Premier League but, amid the most testing time of his second spell in charge, there was some respite for David Moyes. An overdue show of fight, resilience and creativity against Enzo Maresca’s team eased some of the mounting pressure on the Everton manager. Everton’s winless run extends to eight matches but there was encouragement in their...",
-      "Url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-      "ArticleUrl": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-      "ExternalUrl": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-      "PublishedDateTime": "2026-12-29T22:22:14Z",
+      "Title": "NI nationalist footballers told to have a British passport to play for province",
+      "Abstract": "NI nationalist footballers told to have a British passport to play for province - Comments by the world government football body Fifa alarmed officials",
+      "Url": "https://www.standard.co.uk/news/uk/fifa-peter-hain-irish-football-association-northern-ireland-british-b1310568.html",
+      "ArticleUrl": "https://www.standard.co.uk/news/uk/fifa-peter-hain-irish-football-association-northern-ireland-british-b1310568.html",
+      "ExternalUrl": "https://www.standard.co.uk/news/uk/fifa-peter-hain-irish-football-association-northern-ireland-british-b1310568.html",
+      "PublishedDateTime": "2026-12-30T00:01:00Z",
       "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
+        "Name": "Evening Standard",
+        "DisplayName": "Evening Standard"
       },
       "Images": [
         {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzA9r.img?w=1200&h=675&q=80",
+          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kz6EC.img?w=1200&h=675&q=80",
           "Width": 1200,
           "Height": 675,
           "Quality": 80
         }
       ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Everton 0-0 Manchester City: Premier League – live reaction",
-      "Abstract": "Minute-by-minute report: Everton’s run of poor performances ended with a staunch display against City. Scott Murray was watching",
-      "Url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "ArticleUrl": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "ExternalUrl": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "PublishedDateTime": "2026-12-29T22:44:00Z",
-      "Provider": {
-        "Name": "The Guardian",
-        "DisplayName": "The Guardian"
-      },
-      "Images": [
-        {
-          "Url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kz5Ei.img?w=1200&h=675&q=80",
-          "Width": 1200,
-          "Height": 675,
-          "Quality": 80
-        }
-      ],
-      "Categories": [
-        "Football"
-      ],
-      "Sport": "Football",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "NFL insider destroys the case for Dolphins taking Jeremiah Smith No. 1",
-      "Abstract": "Miami is about to own the top pick in the 2027 NFL Draft, but an insider says fans should forget about Jeremiah Smith.. The Miami Dolphins are one loss away from securing the No. 1 overall pick in the 2027 NFL Draft, and that could put the franchise in position to make a massive decision that changes its future. Miami’s 22-20 loss to the Los Angeles Chargers at Hard Rock Stadium dropped the Dolphins to a 1-14 record and brought them closer than...",
-      "Url": "https://www.marca.com/en/nfl/miami-dolphins/2026/12/29/nfl-insider-destroys-the-case-for-dolphins-taking-jeremiah-smith-1.html",
-      "ArticleUrl": "https://www.marca.com/en/nfl/miami-dolphins/2026/12/29/nfl-insider-destroys-the-case-for-dolphins-taking-jeremiah-smith-1.html",
-      "ExternalUrl": "https://www.marca.com/en/nfl/miami-dolphins/2026/12/29/nfl-insider-destroys-the-case-for-dolphins-taking-jeremiah-smith-1.html",
-      "PublishedDateTime": "2026-12-29T22:19:56Z",
-      "Provider": {
-        "Name": "MARCA",
-        "DisplayName": "MARCA"
-      },
-      "Images": [],
-      "Categories": [
-        "NFL"
-      ],
-      "Sport": "NFL",
-      "TagEvaluationGroups": []
-    },
-    {
-      "Title": "Del Piero's proposal: \"Football has become boring, better to play 10 against 10. I haven't gone mad\"",
-      "Abstract": "The Juventus icon spoke from the stage of the World Sports Summit: \"Modern football is not working, some matches are really boring, too tactical. Something needs to change\"",
-      "Url": "https://www.gazzetta.it/en/football/italian-football/serie-a/29-12-2026/piero-s-proposal-teams-should-play-with-ten-men.shtml",
-      "ArticleUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/29-12-2026/piero-s-proposal-teams-should-play-with-ten-men.shtml",
-      "ExternalUrl": "https://www.gazzetta.it/en/football/italian-football/serie-a/29-12-2026/piero-s-proposal-teams-should-play-with-ten-men.shtml",
-      "PublishedDateTime": "2026-12-29T21:43:37Z",
-      "Provider": {
-        "Name": "La Gazzetta dello Sport EN",
-        "DisplayName": "La Gazzetta dello Sport EN"
-      },
-      "Images": [],
       "Categories": [
         "Football"
       ],
