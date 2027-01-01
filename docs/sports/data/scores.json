@@ -1,5 +1,5 @@
 {
-  "Updated": "2027-01-01T11:39:09.427Z",
+  "Updated": "2027-01-01T19:29:09.411Z",
   "Leagues": [
     {
       "id": "eng.1",
@@ -932,19 +932,19 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "events": [
         {
-          "id": "401910226",
-          "name": "San Antonio Spurs at Charlotte Hornets",
-          "date": "2026-12-31T18:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
+          "id": "401910235",
+          "name": "San Antonio Spurs at Washington Wizards",
+          "date": "2027-01-01T22:00Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 5:00 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Charlotte Hornets",
-            "short": "Hornets",
-            "abbreviation": "CHA",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-            "score": "93",
+            "name": "Washington Wizards",
+            "short": "Wizards",
+            "abbreviation": "WSH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+            "score": "0",
             "winner": false
           },
           "away": {
@@ -952,77 +952,25 @@
             "short": "Spurs",
             "abbreviation": "SA",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-            "score": "115",
-            "winner": true
-          },
-          "venue": "Spectrum Center"
-        },
-        {
-          "id": "401910227",
-          "name": "Milwaukee Bucks at Atlanta Hawks",
-          "date": "2026-12-31T20:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Atlanta Hawks",
-            "short": "Hawks",
-            "abbreviation": "ATL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-            "score": "128",
-            "winner": true
-          },
-          "away": {
-            "name": "Milwaukee Bucks",
-            "short": "Bucks",
-            "abbreviation": "MIL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-            "score": "111",
+            "score": "0",
             "winner": false
           },
-          "venue": "State Farm Arena"
+          "venue": "Capital One Arena"
         },
         {
-          "id": "401910228",
-          "name": "LA Clippers at Cleveland Cavaliers",
-          "date": "2026-12-31T20:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
+          "id": "401910236",
+          "name": "Orlando Magic at Detroit Pistons",
+          "date": "2027-01-02T00:30Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 7:30 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Cleveland Cavaliers",
-            "short": "Cavaliers",
-            "abbreviation": "CLE",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-            "score": "135",
-            "winner": true
-          },
-          "away": {
-            "name": "LA Clippers",
-            "short": "Clippers",
-            "abbreviation": "LAC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-            "score": "123",
-            "winner": false
-          },
-          "venue": "Rocket Arena"
-        },
-        {
-          "id": "401910229",
-          "name": "Orlando Magic at Indiana Pacers",
-          "date": "2026-12-31T20:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Indiana Pacers",
-            "short": "Pacers",
-            "abbreviation": "IND",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-            "score": "110",
+            "name": "Detroit Pistons",
+            "short": "Pistons",
+            "abbreviation": "DET",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+            "score": "0",
             "winner": false
           },
           "away": {
@@ -1030,140 +978,114 @@
             "short": "Magic",
             "abbreviation": "ORL",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-            "score": "135",
-            "winner": true
+            "score": "0",
+            "winner": false
           },
-          "venue": "Gainbridge Fieldhouse"
+          "venue": "Little Caesars Arena"
         },
         {
-          "id": "401910230",
-          "name": "Denver Nuggets at Minnesota Timberwolves",
-          "date": "2026-12-31T21:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
+          "id": "401910237",
+          "name": "LA Clippers at Toronto Raptors",
+          "date": "2027-01-02T00:30Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 7:30 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Minnesota Timberwolves",
-            "short": "Timberwolves",
-            "abbreviation": "MIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-            "score": "114",
+            "name": "Toronto Raptors",
+            "short": "Raptors",
+            "abbreviation": "TOR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+            "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Denver Nuggets",
-            "short": "Nuggets",
-            "abbreviation": "DEN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-            "score": "123",
-            "winner": true
+            "name": "LA Clippers",
+            "short": "Clippers",
+            "abbreviation": "LAC",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+            "score": "0",
+            "winner": false
           },
-          "venue": "Target Center"
+          "venue": "Scotiabank Arena"
         },
         {
-          "id": "401910231",
-          "name": "Brooklyn Nets at Sacramento Kings",
-          "date": "2026-12-31T23:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
+          "id": "401910238",
+          "name": "Philadelphia 76ers at Milwaukee Bucks",
+          "date": "2027-01-02T01:00Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 8:00 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Sacramento Kings",
-            "short": "Kings",
-            "abbreviation": "SAC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-            "score": "105",
+            "name": "Milwaukee Bucks",
+            "short": "Bucks",
+            "abbreviation": "MIL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+            "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Brooklyn Nets",
-            "short": "Nets",
-            "abbreviation": "BKN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-            "score": "129",
-            "winner": true
+            "name": "Philadelphia 76ers",
+            "short": "76ers",
+            "abbreviation": "PHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+            "score": "0",
+            "winner": false
           },
-          "venue": "Golden 1 Center"
+          "venue": "Fiserv Forum"
         },
         {
-          "id": "401910232",
-          "name": "Los Angeles Lakers at New Orleans Pelicans",
-          "date": "2027-01-01T01:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
+          "id": "401910239",
+          "name": "Dallas Mavericks at Houston Rockets",
+          "date": "2027-01-02T01:30Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 8:30 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "New Orleans Pelicans",
-            "short": "Pelicans",
-            "abbreviation": "NO",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-            "score": "111",
+            "name": "Houston Rockets",
+            "short": "Rockets",
+            "abbreviation": "HOU",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+            "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Los Angeles Lakers",
-            "short": "Lakers",
-            "abbreviation": "LAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-            "score": "116",
-            "winner": true
-          },
-          "venue": "Smoothie King Center"
-        },
-        {
-          "id": "401910233",
-          "name": "Miami Heat at Oklahoma City Thunder",
-          "date": "2027-01-01T01:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Oklahoma City Thunder",
-            "short": "Thunder",
-            "abbreviation": "OKC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-            "score": "114",
-            "winner": true
-          },
-          "away": {
-            "name": "Miami Heat",
-            "short": "Heat",
-            "abbreviation": "MIA",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-            "score": "109",
+            "name": "Dallas Mavericks",
+            "short": "Mavericks",
+            "abbreviation": "DAL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+            "score": "0",
             "winner": false
           },
-          "venue": "Paycom Center"
+          "venue": "Toyota Center (Houston)"
         },
         {
-          "id": "401910234",
-          "name": "New York Knicks at Phoenix Suns",
-          "date": "2027-01-01T02:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
+          "id": "401910240",
+          "name": "Boston Celtics at Utah Jazz",
+          "date": "2027-01-02T02:30Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 9:30 PM EST",
+          "state": "pre",
+          "completed": false,
           "home": {
-            "name": "Phoenix Suns",
-            "short": "Suns",
-            "abbreviation": "PHX",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-            "score": "121",
-            "winner": true
-          },
-          "away": {
-            "name": "New York Knicks",
-            "short": "Knicks",
-            "abbreviation": "NY",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-            "score": "102",
+            "name": "Utah Jazz",
+            "short": "Jazz",
+            "abbreviation": "UTAH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+            "score": "0",
             "winner": false
           },
-          "venue": "Mortgage Matchup Center"
+          "away": {
+            "name": "Boston Celtics",
+            "short": "Celtics",
+            "abbreviation": "BOS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Delta Center"
         }
       ]
     },
@@ -1602,212 +1524,134 @@
       "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
       "events": [
         {
-          "id": "401893035",
-          "name": "Pittsburgh Penguins at Ottawa Senators",
-          "date": "2026-12-31T19:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
+          "id": "401893042",
+          "name": "Florida Panthers at Nashville Predators",
+          "date": "2027-01-01T19:00Z",
+          "status": "In Progress",
+          "detail": "9:40 - 1st Period",
+          "state": "in",
+          "completed": false,
           "home": {
-            "name": "Ottawa Senators",
-            "short": "Senators",
-            "abbreviation": "OTT",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-            "score": "6",
-            "winner": true
+            "name": "Nashville Predators",
+            "short": "Predators",
+            "abbreviation": "NSH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+            "score": "2",
+            "winner": false
           },
           "away": {
+            "name": "Florida Panthers",
+            "short": "Panthers",
+            "abbreviation": "FLA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+            "score": "1",
+            "winner": false
+          },
+          "venue": "Bridgestone Arena"
+        },
+        {
+          "id": "401893043",
+          "name": "Boston Bruins at Chicago Blackhawks",
+          "date": "2027-01-01T20:00Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 3:00 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Chicago Blackhawks",
+            "short": "Blackhawks",
+            "abbreviation": "CHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Boston Bruins",
+            "short": "Bruins",
+            "abbreviation": "BOS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "United Center"
+        },
+        {
+          "id": "401893044",
+          "name": "New Jersey Devils at Anaheim Ducks",
+          "date": "2027-01-01T21:00Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 4:00 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "Anaheim Ducks",
+            "short": "Ducks",
+            "abbreviation": "ANA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "New Jersey Devils",
+            "short": "Devils",
+            "abbreviation": "NJ",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "Honda Center"
+        },
+        {
+          "id": "401893045",
+          "name": "Philadelphia Flyers at San Jose Sharks",
+          "date": "2027-01-01T21:00Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 4:00 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
+            "name": "San Jose Sharks",
+            "short": "Sharks",
+            "abbreviation": "SJ",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Philadelphia Flyers",
+            "short": "Flyers",
+            "abbreviation": "PHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+            "score": "0",
+            "winner": false
+          },
+          "venue": "SAP Center at San Jose"
+        },
+        {
+          "id": "401893046",
+          "name": "Minnesota Wild at Pittsburgh Penguins",
+          "date": "2027-01-01T23:00Z",
+          "status": "Scheduled",
+          "detail": "Fri, January 1st at 6:00 PM EST",
+          "state": "pre",
+          "completed": false,
+          "home": {
             "name": "Pittsburgh Penguins",
             "short": "Penguins",
             "abbreviation": "PIT",
             "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-            "score": "3",
-            "winner": false
-          },
-          "venue": "Canadian Tire Centre"
-        },
-        {
-          "id": "401893036",
-          "name": "Carolina Hurricanes at Detroit Red Wings",
-          "date": "2026-12-31T19:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Detroit Red Wings",
-            "short": "Red Wings",
-            "abbreviation": "DET",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
-            "score": "3",
+            "score": "0",
             "winner": false
           },
           "away": {
-            "name": "Carolina Hurricanes",
-            "short": "Hurricanes",
-            "abbreviation": "CAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
-            "score": "5",
-            "winner": true
-          },
-          "venue": "Little Caesars Arena"
-        },
-        {
-          "id": "401893037",
-          "name": "Montreal Canadiens at Tampa Bay Lightning",
-          "date": "2026-12-31T19:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Tampa Bay Lightning",
-            "short": "Lightning",
-            "abbreviation": "TB",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-            "score": "1",
+            "name": "Minnesota Wild",
+            "short": "Wild",
+            "abbreviation": "MIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+            "score": "0",
             "winner": false
           },
-          "away": {
-            "name": "Montreal Canadiens",
-            "short": "Canadiens",
-            "abbreviation": "MTL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-            "score": "4",
-            "winner": true
-          },
-          "venue": "Benchmark International Arena"
-        },
-        {
-          "id": "401893038",
-          "name": "Washington Capitals at Columbus Blue Jackets",
-          "date": "2026-12-31T19:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Columbus Blue Jackets",
-            "short": "Blue Jackets",
-            "abbreviation": "CBJ",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-            "score": "3",
-            "winner": false
-          },
-          "away": {
-            "name": "Washington Capitals",
-            "short": "Capitals",
-            "abbreviation": "WSH",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-            "score": "8",
-            "winner": true
-          },
-          "venue": "Nationwide Arena"
-        },
-        {
-          "id": "401893039",
-          "name": "St. Louis Blues at Vegas Golden Knights",
-          "date": "2026-12-31T20:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Vegas Golden Knights",
-            "short": "Golden Knights",
-            "abbreviation": "VGK",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-            "score": "2",
-            "winner": false
-          },
-          "away": {
-            "name": "St. Louis Blues",
-            "short": "Blues",
-            "abbreviation": "STL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-            "score": "4",
-            "winner": true
-          },
-          "venue": "T-Mobile Arena"
-        },
-        {
-          "id": "401891812",
-          "name": "Colorado Avalanche at Utah Mammoth",
-          "date": "2026-12-31T23:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Utah Mammoth",
-            "short": "Mammoth",
-            "abbreviation": "UTA",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-            "score": "2",
-            "winner": true
-          },
-          "away": {
-            "name": "Colorado Avalanche",
-            "short": "Avalanche",
-            "abbreviation": "COL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
-            "score": "1",
-            "winner": false
-          },
-          "venue": "Rice-Eccles Stadium"
-        },
-        {
-          "id": "401893040",
-          "name": "Winnipeg Jets at Calgary Flames",
-          "date": "2027-01-01T01:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Calgary Flames",
-            "short": "Flames",
-            "abbreviation": "CGY",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-            "score": "5",
-            "winner": true
-          },
-          "away": {
-            "name": "Winnipeg Jets",
-            "short": "Jets",
-            "abbreviation": "WPG",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-            "score": "2",
-            "winner": false
-          },
-          "venue": "Scotiabank Saddledome"
-        },
-        {
-          "id": "401893041",
-          "name": "New York Rangers at Dallas Stars",
-          "date": "2027-01-01T02:00Z",
-          "status": "Final",
-          "detail": "Final",
-          "state": "post",
-          "completed": true,
-          "home": {
-            "name": "Dallas Stars",
-            "short": "Stars",
-            "abbreviation": "DAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-            "score": "4",
-            "winner": false
-          },
-          "away": {
-            "name": "New York Rangers",
-            "short": "Rangers",
-            "abbreviation": "NYR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
-            "score": "5",
-            "winner": true
-          },
-          "venue": "American Airlines Center"
+          "venue": "PPG Paints Arena"
         }
       ]
     }
